@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 797
-ht-degree: 67%
+source-wordcount: 1170
+ht-degree: 46%
 
 ---
 
@@ -38,11 +38,57 @@ Prima di impostare le regole di Gestione proprietà Akamai, assicurati di dispor
 * Chiave API di ottimizzazione Edge recuperata dall’interfaccia utente di Adobe Brand Visibility. Per la procedura, consulta [Recuperare le chiavi API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Facoltativo) Per verificare l’indirizzamento in fase di staging, consulta [Chiave API di staging](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
+## Opzioni di configurazione
+
+Esistono due modi per configurare Akamai per l’ottimizzazione in Edge:
+
+* [**Opzione 1: installazione guidata in Adobe Brand Visibility (scelta consigliata)**](#option-1-guided-setup-in-adobe-brand-visibility). Utilizzare Adobe Brand Visibility per distribuire la configurazione di routing.
+* [**Opzione 2: configurazione manuale**](#option-2-manual-setup) — configurare il routing in Akamai Property Manager.
+
+## Opzione 1: configurazione guidata in Adobe Brand Visibility
+
+La configurazione guidata richiede un client API Akamai EdgeGrid nel tuo account Akamai, con accesso **Gestione proprietà (PAPI) - READ-WRITE** al gruppo della proprietà di destinazione e il contratto e l&#39;autorizzazione per attivare le versioni delle proprietà in Akamai Staging e Produzione. Adobe Brand Visibility utilizza queste credenziali solo per l&#39;installazione e non le memorizza.
+
+### Preparare il client API Akamai EdgeGrid
+
+Se non disponi già di un client API appropriato, creane uno in Akamai Control Center:
+
+1. Apri **Amministrazione > Identità e accesso**.
+2. In **Utenti e client API**, selezionare **Crea client API**.
+3. Seleziona **Io**, quindi **Avanzate**. Limitare il client a **Gestione proprietà (PAPI) - LETTURA-SCRITTURA**, mantenere solo il gruppo di destinazione e il contratto e confermare l&#39;autorizzazione per l&#39;attivazione in staging e produzione.
+4. Crea il client, quindi scarica o copia immediatamente il file delle credenziali. Sono necessari il segreto client, l’host API, il token di accesso e il token client. Il segreto client viene visualizzato una sola volta.
+
+![Creare un client API in Akamai Identity and Access Management](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
+
+![Limitare il client API a Property Manager (PAPI) READ-WRITE](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
+
+>[!NOTE]
+>
+>Memorizza il file delle credenziali nel gestore dei segreti approvato dall&#39;organizzazione. Adobe Brand Visibility non memorizza queste credenziali, che rimangono nella sessione del browser e vengono cancellate quando chiudi il dashboard di distribuzione.
+
+### Distribuire la configurazione di indirizzamento
+
+1. Aprire **Configurazione CDN** per l&#39;URL che si desidera configurare.
+2. In **Distribuisci ottimizzazioni agli agenti di intelligenza artificiale**, se necessario, seleziona **Abilita**.
+3. Selezionare **Distribuisci routing in Akamai (Beta)**.
+4. Incolla il file delle credenziali EdgeGrid oppure immetti singolarmente il segreto client, l’host API, il token di accesso e il token client, quindi connettiti.
+5. Seleziona la proprietà Akamai, rivedi le modifiche proposte e segui i passaggi guidati per la distribuzione. Ottieni l’approvazione prima di attivare la nuova versione della proprietà.
+
+![Distribuisci routing in Akamai da Adobe Brand Visibility](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
+>
+>La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull&#39;onboarding, contatta il team del tuo account Adobe o invia un messaggio e-mail a [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+
+## Opzione 2: configurazione manuale
+
+Per configurare manualmente le regole di Gestione proprietà Akamai, effettua le seguenti operazioni.
+
 **Configurazione**
 
 La seguente regola di Akamai Property Manager indirizza il traffico della pagina HTML da IA agentica verso il servizio Edge Optimize. La configurazione include i seguenti passaggi:
 
-## &#x200B;1. Impostare i criteri di routing (corrispondenza traffico agente utente e HTML)
+### &#x200B;1. Impostare i criteri di routing (corrispondenza traffico agente utente e HTML)
 
 Imposta l’indirizzamento per i seguenti agenti utente:
 
@@ -64,7 +110,7 @@ Imposta l’indirizzamento per i seguenti agenti utente:
 
 ![Imposta i criteri di indirizzamento](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
-## &#x200B;2. Impostare il comportamento di Origin e SSL
+### &#x200B;2. Impostare il comportamento di Origin e SSL
 
 Imposta l’origine come `live.edgeoptimize.net` e abbina SAN a `*.edgeoptimize.net`
 
@@ -74,17 +120,17 @@ Imposta l’origine come `live.edgeoptimize.net` e abbina SAN a `*.edgeoptimize.
 
 ![Imposta il comportamento di origine e SSL](/help/assets/optimize-at-edge/akamai-step2-origin.png)
 
-## &#x200B;3. Imposta variabile chiave cache
+### &#x200B;3. Imposta variabile chiave cache
 
 Imposta la variabile della chiave della cache `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` su `LLMCLIENT=TRUE;X_FORWARDED_HOST={{builtin.AK_HOST}}`
 
 ![Imposta la variabile chiave della cache](/help/assets/optimize-at-edge/akamai-step3-cachekey.png)
 
-## &#x200B;4. Regole di memorizzazione in cache
+### &#x200B;4. Regole di memorizzazione in cache
 
 ![Regole di memorizzazione in cache](/help/assets/optimize-at-edge/akamai-step4-rules.png)
 
-## &#x200B;5. Modifica intestazioni richieste in ingresso
+### &#x200B;5. Modifica intestazioni richieste in ingresso
 
 Imposta le seguenti intestazioni per le richieste in entrata:
 `x-edgeoptimize-api-key` verso la chiave API recuperata da LLMO
@@ -93,7 +139,7 @@ Imposta le seguenti intestazioni per le richieste in entrata:
 
 ![Modifica le intestazioni delle richieste in ingresso](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-## Consenti ottimizzazione in Edge tramite regole firewall (facoltativo)
+### Consenti ottimizzazione in Edge tramite regole firewall (facoltativo)
 
 {{waf-allowlist-setup}}
 
@@ -103,25 +149,25 @@ Imposta le seguenti intestazioni per le richieste in entrata:
 >
 >Inoltre, inserisci l’agente utente `*AdobeEdgeOptimize/1.0*` e l’intestazione `x-edgeoptimize-fetcher-key` all’elenco Consentiti in Akamai Bot Manager.
 
-## &#x200B;6. Modifica intestazioni di risposta in ingresso
+### &#x200B;6. Modifica intestazioni di risposta in ingresso
 
 ![Modifica le intestazioni delle risposte in ingresso](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
-## &#x200B;7. Modifica ID cache
+### &#x200B;7. Modifica ID cache
 
 ![Modifica l’ID cache](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
-## &#x200B;8. Modifica intestazioni richieste in uscita
+### &#x200B;8. Modifica intestazioni richieste in uscita
 
 Imposta l’intestazione `x-forwarded-host` su `{{builtin.AK_HOST}}`
 
 ![Modifica le intestazioni delle richieste in uscita](/help/assets/optimize-at-edge/akamai-step8-outgoing-request.png)
 
-## &#x200B;9. Failover del sito
+### &#x200B;9. Failover del sito
 
 La configurazione del failover del sito è composta da due parti: un comportamento di failover all’interno della regola principale di routing Optimize at Edge e una regola di pari livello che aggiunge un’intestazione di risposta quando si verifica il fallback.
 
-### 9 bis. Configurare il comportamento di failover del sito
+#### 9 bis. Configurare il comportamento di failover del sito
 
 All&#39;interno della regola di routing principale Ottimizza in Edge, creare una regola figlio denominata **Comportamento failover sito**. Impostalo su **Corrispondenza con qualsiasi** e aggiungi i seguenti criteri:
 
@@ -132,7 +178,7 @@ All&#39;interno della regola di routing principale Ottimizza in Edge, creare una
 
 ![Configurare il comportamento di failover del sito](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
 
-### 9 ter. Configurare la regola di intestazione della risposta di failover
+#### 9 ter. Configurare la regola di intestazione della risposta di failover
 
 >[!IMPORTANT]
 >

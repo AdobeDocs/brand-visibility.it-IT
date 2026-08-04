@@ -20,10 +20,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 1921
-ht-degree: 91%
+source-wordcount: 1706
+ht-degree: 75%
 
 ---
 
@@ -70,46 +70,27 @@ Le seguenti intestazioni devono essere impostate sulle richieste al back-end del
 
 ## Opzioni di configurazione
 
-Sono disponibili due modi per configurare Cloudflare Worker per l’Ottimizzazione sulla rete Edge:
+Sono disponibili due modi per configurare Cloudflare per l’ottimizzazione in Edge:
 
-* [**Opzione 1: implementazione in Cloudflare (scelta consigliata)**](#option-1-deploy-to-cloudflare): crea automaticamente un nuovo processo di lavoro e richiede di specificare le variabili di ambiente e i segreti richiesti. Utilizza questa opzione se per questo dominio non disponi di un processo di lavoro Cloudflare esistente.
-* [**Opzione 2: configurazione manuale**](#option-2-manual-setup): istruzioni dettagliate per la creazione e la configurazione del processo di lavoro. Utilizza questa opzione se nel dominio è già configurato un Cloudflare Worker. Sarà necessario unire il codice di Ottimizzazione sulla rete Edge nel processo di lavoro esistente (consulta [Passaggio 2: aggiungere il codice del processo di lavoro](#option-2-manual-setup)) oppure se si preferisce il controllo completo sulla distribuzione.
+* [**Opzione 1: installazione guidata in Adobe Brand Visibility (scelta consigliata)**](#option-1-guided-setup-in-adobe-brand-visibility): utilizza Adobe Brand Visibility per distribuire il processo di lavoro, aggiungere la route e verificare la configurazione.
+* [**Opzione 2: configurazione manuale**](#option-2-manual-setup) - Fornisce istruzioni dettagliate per la creazione e la configurazione del worker. Utilizza questa opzione se disponi già di un Cloud Worker per il dominio e devi unire in esso il codice Edge Optimize oppure se preferisci un controllo completo sulla distribuzione.
 
-Indipendentemente dall’opzione scelta, è necessario collegare manualmente il processo di lavoro al dominio. Consulta [Passaggio: aggiungere un indirizzamento al dominio](#add-a-route-to-your-domain).
+Per la configurazione manuale, è necessario collegare manualmente il Worker al dominio. Vedi [Aggiungere una route al tuo dominio](#add-a-route-to-your-domain).
 
-## Opzione 1: implementazione in Cloudflare
+## Opzione 1: configurazione guidata in Adobe Brand Visibility
 
-Questa opzione utilizza il pulsante **Implementazione in Cloudflare** per creare automaticamente il processo di lavoro e configurare le variabili di ambiente e i segreti richiesti nell’account Cloudflare. Questo è il modo più rapido per iniziare se si sta configurando un nuovo processo di lavoro.
+1. Aprire **Configurazione CDN** per l&#39;URL che si desidera configurare.
+2. In **Distribuisci ottimizzazioni agli agenti di intelligenza artificiale**, se necessario, seleziona **Abilita**.
+3. Selezionare **Distribuisci routing in Cloudflare**.
+4. Seleziona **Connetti con Cloud OAuth**. Accedi con un utente Cloudflare che possa gestire le route dei lavoratori e dei lavoratori, quindi approva l’accesso all’account e all’area corretti. Non è necessario immettere un token API in Adobe Brand Visibility.
+5. Selezionare la zona Cloudflare per il sito. Verificare che il nome host di destinazione disponga di un record DNS proxy e non sia gestito da un processo di lavoro personalizzato esistente o da una route di lavoro sovrapposta.
+6. Seguire i passaggi guidati per distribuire il Worker dedicato, aggiungere il percorso e verificare la configurazione.
 
->[!IMPORTANT]
+![Distribuisci routing in Cloudflare da Adobe Brand Visibility](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
 >
->Utilizza questa opzione solo se **non** disponi di un Cloudflare Worker esistente nel dominio. Se disponi già di un processo di lavoro, utilizza [Opzione 2: configurazione manuale](#option-2-manual-setup) per aggiungere la logica di indirizzamento dell’Ottimizzazione sulla rete Edge al processo di lavoro esistente.
-
-### Passaggio 1: distribuire il lavoratore
-
-Fai clic sul pulsante seguente per implementare il processo di lavoro dell’Ottimizzazione sulla rete Edge nell’account Cloudflare:
-
-[![Implementazione in Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/adobe/llmo-code-samples/tree/main/optimize-at-edge/cloudflare/automation)
-
-### Passaggio 2: compilare il modulo di distribuzione
-
-Facendo clic sul pulsante, si apre la pagina di configurazione dei processi di lavoro. Compila il modulo come segue:
-
-![Pagina di configurazione di Cloudflare Workers](/help/assets/optimize-at-edge/cloudflare-deploy-form.png)
-
-1. **Account Git** - Seleziona l’account GitHub o GitLab dal menu a discesa. Cloudflare effettua il fork del codice del processo di lavoro in un archivio nel tuo account. Se nessun account è elencato, puoi aggiungere una nuova connessione direttamente dal menu a discesa selezionando **+ Nuova connessione GitHub** o **+ Nuova connessione GitLab**. Per ulteriori informazioni, consulta [Guida all’integrazione di Cloudflare con Git](https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/github-integration/).
-
-   ![Menu a discesa dell’account Git che mostra le opzioni Nuova connessione GitHub e Nuova connessione GitLab](/help/assets/optimize-at-edge/cloudflare-git-connection.png)
-2. **Creare archivio Git privato** - Lascia questa opzione selezionata (impostazione predefinita).
-3. **Nome del progetto** - Lascia `edge-optimize-router` o inserisci un nome a tua scelta.
-4. **EDGE_OPTIMIZE_API_KEY** - Incolla la chiave API del servizio di Ottimizzazione sulla rete Edge fornita da Adobe. Questo valore viene memorizzato come segreto crittografato.
-5. **EDGE_OPTIMIZE_TARGET_HOST** - Inserisci il dominio del tuo sito senza il protocollo (ad esempio,`www.example.com`).
-6. **Comando di compilazione** - Lascia vuoto questo campo.
-7. **Comando di implementazione** - Lascia `npm run deploy` (precompilato).
-8. **Compila per rami non di produzione** - Non selezionare questo campo. Questa è una funzionalità del flusso di lavoro degli sviluppatori e non è necessaria per questa implementazione.
-9. Fai clic su **Crea e implementa**.
-
-Dopo aver implementato il processo di lavoro, procedi con [Aggiungere un indirizzamento al dominio](#add-a-route-to-your-domain) per collegare il processo di lavoro al dominio. L’indirizzamento non viene configurato automaticamente e deve essere completato manualmente.
+>La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull&#39;onboarding, contatta il team del tuo account Adobe o invia un messaggio e-mail a [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
 
 ## Opzione 2: configurazione manuale
 
@@ -151,7 +132,7 @@ Le variabili di ambiente memorizzano in modo sicuro le configurazioni sensibili,
 
 ## Aggiungere un indirizzamento al dominio {#add-a-route-to-your-domain}
 
-Indipendentemente dall’opzione di configurazione utilizzata, devi collegare manualmente il processo di lavoro al tuo dominio. Questo passaggio attiva il processo di lavoro sul tuo traffico.
+Se è stata utilizzata la configurazione manuale, collegare manualmente il Worker al dominio. Questo passaggio attiva il lavoratore nel traffico.
 
 1. Per il tuo processo di lavoro, passa a **Settings** > **Triggers** (Impostazioni > Trigger).
 2. In **Routes** (Indirizzamenti), fai clic su **Add route** (Aggiungi indirizzamento).
