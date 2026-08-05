@@ -16,19 +16,15 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: 9b80e909c713f8103988743ed3e0bb2181e44d6b
 workflow-type: tm+mt
-source-wordcount: 659
+source-wordcount: 626
 ht-degree: 9%
 
 ---
 
 
 # Aggiungi sommario
-
->[!NOTE]
->
-> **Accesso anticipato** — questa funzionalità è disponibile in Accesso anticipato. La disponibilità, l’idoneità e parti del flusso di lavoro possono cambiare con la maturazione della funzionalità. Se hai domande sull’accesso, contatta il team del tuo account di Adobe.
 
 L&#39;opportunità Aggiungi sommario identifica le pagine a traffico elevato prive di un **sommario** chiaro e di una guida strutturale, rendendo più difficile per gli agenti di IA analizzare la pagina e mappare le query utente alle sezioni giuste. Introduce un sommario strutturato con **intestazioni collegate ad ancoraggio** che riflettono le sezioni principali della pagina. Questa struttura aiuta gli agenti a estrarre, mappare e citare in modo più affidabile i passaggi rilevanti.
 
