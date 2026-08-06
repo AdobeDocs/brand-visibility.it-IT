@@ -4,20 +4,12 @@ description: Scopri come Adobe Brand Visibility identifica le pagine di prodotto
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:18.330Z'
 TQID: 'https://experienceleague.adobe.com/UINqU57uqqbNJE3cV6zK56hxCcAmRrMMv-esNEfxqKI'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: a6256a78-8814-462c-9627-86699b39cee1
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dcid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 1216
 ht-degree: 7%
@@ -38,7 +30,7 @@ Mostra le seguenti metriche chiave a colpo d’occhio:
 
 ![Arricchisci dashboard pagine dettagli prodotto](/help/dashboards/opportunities/assets/enrich-product-detail-pages-overview.png)
 
-Questa opportunità può essere ottimizzata mediante l’[ottimizzazione nella rete edge](https://experienceleague.adobe.com/it/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge). Le ottimizzazioni vengono distribuite esclusivamente agli agenti di intelligenza artificiale senza alcun impatto sui visitatori umani (consegna solo bot), vengono applicate a livello di CDN senza la necessità di modifiche a CMS o catalogo e possono avere effetto in pochi minuti senza il coinvolgimento degli sviluppatori, rendendolo un percorso di distribuzione veloce e a basso rischio per cataloghi di prodotti di grandi dimensioni.
+Questa opportunità può essere ottimizzata mediante l’[ottimizzazione nella rete edge](https://experienceleague.adobe.com/en/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge). Le ottimizzazioni vengono distribuite esclusivamente agli agenti di intelligenza artificiale senza alcun impatto sui visitatori umani (consegna solo bot), vengono applicate a livello di CDN senza la necessità di modifiche a CMS o catalogo e possono avere effetto in pochi minuti senza il coinvolgimento degli sviluppatori, rendendolo un percorso di distribuzione veloce e a basso rischio per cataloghi di prodotti di grandi dimensioni.
 
 ## Come funziona
 
@@ -48,7 +40,7 @@ Per ogni pagina di prodotto interessata, Adobe Brand Visibility fornisce:
 
 - **Anteprima analisi IA**: elenco completo delle informazioni del catalogo mancanti nella visualizzazione dell&#39;agente di IA e del motivo per cui sono importanti per l&#39;individuazione dei prodotti basata su LLM, incluso un elenco di punti dati recuperabili quali varianti di prodotto, opzioni di dimensione, specifiche del materiale e dettagli di compatibilità, tra gli altri.
 
-La correzione viene applicata utilizzando [Ottimizza in Edge](https://experienceleague.adobe.com/it/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge), la funzionalità di distribuzione di Adobe basata su Edge che fornisce uno snapshot HTML completamente pre-renderizzato e compatibile con l&#39;intelligenza artificiale agli agenti utente LLM a livello CDN. In questo modo vengono recuperati tutti i dati del catalogo precedentemente nascosti (comprese le varianti di prodotto, le specifiche tecniche e i dettagli delle funzioni) senza toccare il catalogo Commerce o l’interfaccia utente visibile della vetrina.
+La correzione viene applicata utilizzando [Ottimizza in Edge](https://experienceleague.adobe.com/en/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge), la funzionalità di distribuzione di Adobe basata su Edge che fornisce uno snapshot HTML completamente pre-renderizzato e compatibile con l&#39;intelligenza artificiale agli agenti utente LLM a livello CDN. In questo modo vengono recuperati tutti i dati del catalogo precedentemente nascosti (comprese le varianti di prodotto, le specifiche tecniche e i dettagli delle funzioni) senza toccare il catalogo Commerce o l’interfaccia utente visibile della vetrina.
 
 ![URL con tabella dei suggerimenti](/help/dashboards/opportunities/assets/enrich-product-detail-pages-suggestions.png)
 
@@ -74,7 +66,7 @@ L’ottimizzazione viene fornita esclusivamente agli agenti utente AI tramite il
 
 Se l’istanza Commerce non è ancora connessa a Adobe Brand Visibility, prima di poter applicare gli arricchimenti verrai indirizzato alla configurazione della connessione.
 
-Se non hai ancora effettuato l’onboarding, facendo clic su **Implementa ottimizzazioni** ti consentirà di passare al processo di onboarding. Per informazioni complete sul funzionamento di Ottimizza su Edge, sui provider CDN supportati e sul processo di onboarding, consulta la pagina [Ottimizza su Edge](https://experienceleague.adobe.com/it/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge).
+Se non hai ancora effettuato l’onboarding, facendo clic su **Implementa ottimizzazioni** ti consentirà di passare al processo di onboarding. Per informazioni complete sul funzionamento di Ottimizza su Edge, sui provider CDN supportati e sul processo di onboarding, consulta la pagina [Ottimizza su Edge](https://experienceleague.adobe.com/en/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge).
 
 ![Finestra di dialogo Ottimizza su Edge](/help/dashboards/opportunities/assets/enrich-product-detail-pages-deploy.png)
 
