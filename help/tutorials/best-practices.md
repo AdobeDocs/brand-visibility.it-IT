@@ -4,23 +4,12 @@ description: Scopri le best practice per l’ottimizzazione degli LLM per miglio
 feature: Best Practices, Agentic Traffic, Brand Presence
 autotag-review: '2026-07-15T17:43:32.482Z'
 TQID: 'https://experienceleague.adobe.com/-6jlC0LzPlLvJwhl07pgeT3BDbzeP-K7LrfyhepJ5UA'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: c898dfb2-0885-42fb-b2af-b2d756752646
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
 workflow-type: tm+mt
 source-wordcount: 1725
 ht-degree: 87%
@@ -179,7 +168,7 @@ Di seguito sono riportati i passaggi da seguire per monitorare l’avanzamento:
    * Analizza i prompt dove appare il brand e dove non appare.
    * Confronta la visibilità rispetto ad altri marchi, inclusa la concorrenza, in **Tracciamento altri** nella [dashboard Configurazione cliente](/help/dashboards/customer-configuration.md).
    * Rivedi la visibilità su piattaforme generate dagli utenti come Reddit, Quora e Wikipedia. Segmenta per piattaforma: ChatGPT, modalità IA di Google e così via
-   * Monitora il traffico da IA agentica per comprendere quali pagine visitano gli LLM. Il traffico da IA agentica spesso **non** accede alla pagina Home ma ad altre pagine più in basso nella gerarchia. Consulta la dashboard [Traffico da IA agentica](/help/assets/overview/agentic-traffic-card.png).
+   * Monitora il traffico da IA agentica per comprendere quali pagine visitano gli LLM. Il traffico da IA agentica spesso **non** accede alla pagina Home ma ad altre pagine più in basso nella gerarchia. Consulta la dashboard [Traffico da IA agentica](/help/assets/overview/agentic-traffic-card0.png).
 1. Monitora le modifiche nel tempo.
    * Utilizza i filtri temporali per tenere traccia degli spostamenti settimanali e mensili.
    * Presta attenzione ai picchi o ai cali nel punteggio di visibilità.
