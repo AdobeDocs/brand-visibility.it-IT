@@ -21,10 +21,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: c23d1a55ec58a9285d12d39d362610c2a13e72d3
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 822
-ht-degree: 80%
+source-wordcount: 843
+ht-degree: 84%
 
 ---
 
@@ -37,9 +37,9 @@ Questa configurazione indirizza il traffico da IA agentica (richieste da bot IA 
 
 Per accedere a questa funzione:
 
-- I clienti a pagamento devono avere accesso al profilo di prodotto IMS **Utenti Adobe LLM Optimizer**. Contatta l’amministratore della tua organizzazione per richiedere l’accesso.
+- I clienti a pagamento devono disporre dell’accesso al profilo di prodotto IMS **Utenti Adobe LLM Optimizer**. Contatta l’amministratore della tua organizzazione per richiedere l’accesso.
   ![Aggiungere utenti a un profilo di prodotto](/help/assets/optimize-at-edge/cs-fastly-user-product-profiles.png)
-- I clienti di prova devono far parte del gruppo IMS **LLMO Admin**. Se il gruppo non esiste, l’amministratore dell’organizzazione può crearlo e aggiungerti.
+- I clienti di prova devono far parte del gruppo IMS **LLMO Admin**. Se il gruppo non esiste, l’amministratore della tua organizzazione può crearlo e aggiungerti.
   ![Creare un gruppo IMS LLMO Admin](/help/assets/optimize-at-edge/cs-fastly-create-ims-group.png)
 
 >[!NOTE]
