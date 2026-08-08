@@ -20,7 +20,7 @@ topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
 workflow-type: tm+mt
 source-wordcount: 1725
 ht-degree: 87%
@@ -179,7 +179,7 @@ Di seguito sono riportati i passaggi da seguire per monitorare l’avanzamento:
    * Analizza i prompt dove appare il brand e dove non appare.
    * Confronta la visibilità rispetto ad altri marchi, inclusa la concorrenza, in **Tracciamento altri** nella [dashboard Configurazione cliente](/help/dashboards/customer-configuration.md).
    * Rivedi la visibilità su piattaforme generate dagli utenti come Reddit, Quora e Wikipedia. Segmenta per piattaforma: ChatGPT, modalità IA di Google e così via
-   * Monitora il traffico da IA agentica per comprendere quali pagine visitano gli LLM. Il traffico da IA agentica spesso **non** accede alla pagina Home ma ad altre pagine più in basso nella gerarchia. Consulta la dashboard [Traffico da IA agentica](/help/assets/overview/agentic-traffic-card.png).
+   * Monitora il traffico da IA agentica per comprendere quali pagine visitano gli LLM. Il traffico da IA agentica spesso **non** accede alla pagina Home ma ad altre pagine più in basso nella gerarchia. Consulta la dashboard [Traffico da IA agentica](/help/assets/overview/agentic-traffic-card0.png).
 1. Monitora le modifiche nel tempo.
    * Utilizza i filtri temporali per tenere traccia degli spostamenti settimanali e mensili.
    * Presta attenzione ai picchi o ai cali nel punteggio di visibilità.
