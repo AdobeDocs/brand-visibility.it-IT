@@ -16,10 +16,10 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: 711
-ht-degree: 83%
+source-wordcount: 741
+ht-degree: 92%
 
 ---
 
@@ -28,12 +28,17 @@ ht-degree: 83%
 
 Traffico da referral mostra come i visitatori accedono al tuo sito da piattaforme esterne, citazioni IA e collegamenti di referral. Tieni traccia e analizza le origini del traffico, i pattern di referral e le metriche di conversione da siti web e piattaforme esterni. Ti aiuterà a capire da quali origini, aree geografiche e pagine proviene il traffico con maggior coinvolgimento. <!--Data is sourced from the CDN logs, a privacy-preserving source that does not capture personal user data.--> Sono inoltre disponibili filtri personalizzabili per aiutarti a perfezionare i dati visualizzati.
 
-Passare a **Traffico da referral** e selezionare il sito per il quale si desidera visualizzare le informazioni sul Traffico da referral LLM.
+Passa a **Traffico da referral** e seleziona il sito di cui vuoi visualizzare gli insight sul traffico da referral LLM.
 
 ![Traffico da referral: selettore siti (esperienza incentrata sul brand)](/help/assets/brand-centric-experience/referral-traffic-dashboard.png)
 
 >[!NOTE]
->Per impostazione predefinita, questa dashboard crea insight sul traffico dai **registri CDN**. Se la tua organizzazione è su un&#39;offerta a pagamento, puoi connettere **Adobe Analytics** o **Google Analytics 4**(GA4) per aggiungere dati che misurino l&#39;individuazione basata sull&#39;intelligenza artificiale e il coinvolgimento del sito. Questi dati sono disponibili nella scheda **Impatto aziendale**. Tieni presente che senza l’integrazione con Adobe Analytics o GA4, la scheda non viene compilata. Per ulteriori dettagli, vedere [Integrazione Adobe Analytics](/help/dashboards/adobe-analytics-integration.md) o [Integrazione Google Analytics](/help/dashboards/google-analytics-integration.md).
+>Per impostazione predefinita, questa dashboard crea insight sul traffico dai **registri CDN**. Se la tua organizzazione utilizza un’offerta a pagamento, puoi connettere **Adobe Analytics** o **Google Analytics 4**(GA4) per aggiungere dati con cui vengono misurati l’individuazione basata sull’IA e il livello di coinvolgimento nel sito. Questi dati sono disponibili nella scheda **Impatto aziendale**. Tieni presente che senza l’integrazione con Adobe Analytics o GA4, la scheda non viene popolata. A tal proposito, consulta [Integrazione con Adobe Analytics](/help/dashboards/adobe-analytics-integration.md) o [Integrazione con Google Analytics](/help/dashboards/google-analytics-integration.md) per ulteriori dettagli.
+
+<!-- -->
+
+>[!NOTE]
+>Puoi anche connettere **Customer Journey Analytics** (CJA) per popolare la scheda **Business Impact**, una volta che CJA è stato abilitato per la tua organizzazione. Per ulteriori dettagli, consulta [Integrazione Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md).
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
@@ -49,7 +54,7 @@ Questa pagina descrive quanto segue:
 
 Al primo accesso, la dashboard Traffico da referral potrebbe apparire vuota. Per visualizzare i dati, devi configurare l’inoltro del registro CDN.
 
-Per aggiungere le informazioni di inoltro del registro CDN, vai a **Gestione marchi** e fai clic sull&#39;etichetta **CDN**.
+Per aggiungere le informazioni di inoltro del registro CDN passa a **Gestione dei brand** e fai clic sull’etichetta **CDN**.
 
 <!-- **Customer Configuration (classic experience):** Configure [CDN log forwarding](/help/dashboards/customer-configuration.md#cdn-configuration) by selecting **Go To Configuration**.-->
 
