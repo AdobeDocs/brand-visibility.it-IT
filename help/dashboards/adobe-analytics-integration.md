@@ -4,23 +4,15 @@ description: Scopri come collegare Adobe Analytics a Adobe Brand Visibility per 
 feature: Referral Traffic
 autotag-review: '2026-07-15T16:46:49.693Z'
 TQID: 'https://experienceleague.adobe.com/H0p8HV2bf1KuKYqF1ByAF2BpGlb4YScsWDQU5mMkTRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: e69d5a42-0217-4ca5-9396-a9a826a170da
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c2be0313-b3ae-45e0-b454-d20bf54b23f2id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
 workflow-type: tm+mt
-source-wordcount: 958
-ht-degree: 64%
+source-wordcount: 1175
+ht-degree: 43%
 
 ---
 
@@ -47,6 +39,15 @@ Questa integrazione colma il divario tra la misurazione della visibilità dell�
 
 Il flusso di connessione inizia dalla dashboard [Traffico da referral](/help/dashboards/referral-traffic.md) come segue:
 
+### Prima di iniziare {#before-you-start}
+
+* L’integrazione di Adobe Analytics richiede l’offerta Adobe Brand Visibility a pagamento.
+* Accedi con un account Adobe che abbia accesso ad Adobe Analytics nella stessa organizzazione IMS del sito che stai configurando.
+* L’accesso al prodotto Adobe Analytics deve includere la suite di rapporti che desideri connettere.
+* Devi disporre dell&#39;autorizzazione per gestire la configurazione in Adobe Brand Visibility.
+
+Non è necessario creare un progetto Adobe Developer Console o fornire un account tecnico, un ID client o un segreto client. Adobe Brand Visibility utilizza l’accesso Adobe esistente per scoprire le aziende Adobe Analytics e le suite di rapporti a cui hai già accesso.
+
 1. Apri la dashboard [Traffico da referral](/help/dashboards/referral-traffic.md). La vista predefinita è **Insight sul traffico**.
 
 1. Seleziona la scheda **Impatto aziendale**. Se nessun fornitore della soluzione di analisi è connesso, viene visualizzato un banner: **Connettiti per visualizzare l’impatto aziendale** con **Connetti ad Analytics**.
@@ -57,22 +58,33 @@ Il flusso di connessione inizia dalla dashboard [Traffico da referral](/help/das
 
    ![Selettore provider di Analytics in Gestione marchi, con Adobe Analytics, Google Analytics 4 e Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. In **Credenziali**, immetti l’**ID client** e il **Segreto client**, quindi seleziona **Verifica e continua**. Nota:
+1. Seleziona **Connetti con Adobe Analytics**. Se richiesto, accedi con l’account Adobe che ha accesso all’organizzazione IMS del sito e alle suite di rapporti di Adobe Analytics.
 
-   * **Verifica e continua** è disponibile solo quando entrambi i campi sono compilati.
-   * Dopo una verifica corretta, le suite di rapporti vengono caricate.
-   * Utilizza **ID client** e **Segreto client** di un [account tecnico](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/) che ha accesso alla suite di rapporti necessaria.
+   ![Passaggio di connessione ad Adobe Analytics con il pulsante Connetti ad Adobe Analytics](/help/dashboards/assets/brands-management-analytics-connect.png)
 
-1. In **Configurazione** scegli una **Suite di rapporti**.
+1. Se attraverso il tuo account sono disponibili più società di Adobe Analytics, seleziona la società proprietaria della suite di rapporti necessaria, quindi seleziona **Continua**. Se è disponibile solo una società idonea, Adobe Brand Visibility salta questo passaggio.
 
-   Quando è selezionata una suite di rapporti, Adobe Brand Visibility carica le opzioni dell&#39;**URL pagina Dimension** disponibili per tale suite.
+   ![Selezione società di Adobe Analytics con le società disponibili](/help/dashboards/assets/brands-management-analytics-choose-company.png)
 
-1. Scegli una **Dimensione URL pagina** (elenco di dimensioni specifiche della suite), quindi seleziona **Salva e abilita**.
+1. Rivedi la **suite di rapporti** e l&#39;URL di **pagina Dimension** suggeriti, quindi seleziona **Salva e abilita**. Nota:
 
-   * La **Dimensione URL della pagina** rimane disabilitata finché non viene selezionata una suite di rapporti e finché le dimensioni non vengono caricate.
-   * **Salva e abilita** è disponibile solo dopo aver selezionato una dimensione URL pagina.
+   * Adobe Brand Visibility preseleziona i valori consigliati quando possibile; puoi modificare entrambe le selezioni.
+   * La dimensione standard **Pagina** è disponibile come predefinita.
+   * Se scegli una suite di rapporti diversa, Adobe Brand Visibility carica le opzioni di dimensione pagina disponibili per tale suite.
 
-1. Dopo il salvataggio, la configurazione dovrebbe mostrare lo stato **Connesso**. Puoi tornare alla dashboard Traffico da referral tramite **Passa alla dashboard Traffico da referral**. In **Traffico da referral** nella scheda **Impatto aziendale**, lo stato dovrebbe essere **Connesso ad Adobe Analytics**.
+   ![Schermata di revisione della suite di rapporti e della dimensione dell&#39;URL della pagina con Salva e abilita](/help/dashboards/assets/brands-management-analytics-review-settings.png)
+
+1. Dopo il salvataggio, nella configurazione viene visualizzato lo stato **Connesso**. Puoi tornare alla dashboard Traffico da referral tramite **Passa alla dashboard Traffico da referral**. In **Traffico da referral** nella scheda **Impatto aziendale**, lo stato dovrebbe essere **Connesso ad Adobe Analytics**.
+
+   ![Configurazione di Adobe Analytics che mostra lo stato Connesso, la suite di rapporti e la dimensione URL pagina](/help/dashboards/assets/brands-management-analytics-connected.png)
+
+### Se la società o la suite di rapporti non è presente {#troubleshooting}
+
+Il flusso di connessione riflette l&#39;accesso Adobe Analytics esistente dell&#39;utente connesso e non concede accesso aggiuntivo.
+
+* Conferma di aver effettuato l’accesso con l’account Adobe e l’organizzazione IMS corretti.
+* Chiedi a un amministratore di prodotto o di sistema di Adobe Analytics di verificare l’assegnazione del prodotto, le autorizzazioni per il profilo di prodotto e l’accesso alla suite di rapporti.
+* Dopo aver modificato l&#39;accesso, disconnettiti e accedi di nuovo se necessario, quindi seleziona **Connetti di nuovo con Adobe Analytics**.
 
 ### Dopo la connessione {#after-connect}
 
@@ -89,7 +101,7 @@ La visibilità basata sull’intelligenza artificiale è solo una parte della st
 
 Questo video introduce la vista **Impatto aziendale**, che combina Adobe Brand Visibility con Adobe Analytics per mostrare come il traffico con riferimento all&#39;intelligenza artificiale si traduce in coinvolgimento, conversioni e ricavi, aiutandoti a misurare il valore effettivo della tua presenza all&#39;intelligenza artificiale.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492511/?captions=ita&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
 
 ## Come funziona {#how-it-works}
 
