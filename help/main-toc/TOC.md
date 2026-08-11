@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Rafforzate il vostro marchio con Adobe Brand Visibility. Tieni traccia delle menzioni, scopri insight e domina la ricerca basata sull’IA. Assumi il controllo della visibilità e inizia subito a ottimizzarla.
 nudge: purple
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: '211'
-ht-degree: 70%
+source-wordcount: '215'
+ht-degree: 80%
 
 ---
 
@@ -37,17 +37,17 @@ ht-degree: 70%
     + [Errori relativi al traffico da IA agentica](/help/dashboards/opportunities/agentic-traffic-errors.md)
     + [Traffico bloccato da robots.txt](/help/dashboards/opportunities/traffic-blocked-by-robots.md)
     + [Recupera visibilità dei contenuti](/help/dashboards/opportunities/recover-content-visibility.md)
-    + [Aggiungi riepiloghi compatibili con LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
+    + [Aggiungere riepiloghi ottimizzati per LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
     + [Aggiungi domande frequenti pertinenti](/help/dashboards/opportunities/add-relevant-faqs.md)
-    + [Aggiungi riepiloghi di trascrizioni multimediali](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
-    + [Aggiungi sommario](/help/dashboards/opportunities/add-table-of-contents.md)
+    + [Aggiungere riepiloghi delle trascrizioni multimediali](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
+    + [Aggiungere un sommario](/help/dashboards/opportunities/add-table-of-contents.md)
     + [Semplifica contenuti complessi](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Analisi Wikipedia](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [Analisi del sentiment YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
     + [Analisi del sentiment Reddit](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
     + [Analisi del sentiment delle citazioni](/help/dashboards/opportunities/cited-sentiment-analysis.md)
-    + [Arricchisci catalogo prodotti](/help/dashboards/opportunities/enrich-product-catalog.md)
-    + [Arricchisci pagine dettagli prodotto](/help/dashboards/opportunities/enrich-product-detail-pages.md)
+    + [Arricchire il catalogo prodotti](/help/dashboards/opportunities/enrich-product-catalog.md)
+    + [Arricchire le pagine dettagli prodotto](/help/dashboards/opportunities/enrich-product-detail-pages.md)
   + [Gestione dei brand](/help/dashboards/brands-management.md)
   + [Configurazione cliente](/help/dashboards/customer-configuration.md)
   + [Collaborazione](/help/dashboards/collaboration.md)
@@ -61,20 +61,21 @@ ht-degree: 70%
   + [Imperva](/help/overview/log-forwarding/imperva.md)
   + [Altro (caricamento manuale)](/help/overview/log-forwarding/other.md)
 + Risorse aggiuntive{#resources}
-  + Ottimizza su rete Edge{#optimize-at-edge}
-    + [Panoramica sull’ottimizzazione nella rete Edge](/help/dashboards/optimize-at-edge/overview.md)
+  + Ottimizzazione nella rete edge{#optimize-at-edge}
+    + [Panoramica sull’ottimizzazione nella rete edge](/help/dashboards/optimize-at-edge/overview.md)
     + [Recupero delle chiavi API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md)
     + [CDN gestita da AEM Cloud Service (Fastly)](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md)
     + [Fastly (BYOCDN)](/help/dashboards/optimize-at-edge/fastly-byocdn.md)
     + [Akamai (BYOCDN)](/help/dashboards/optimize-at-edge/akamai-byocdn.md)
     + [Cloudflare (BYOCDN)](/help/dashboards/optimize-at-edge/cloudflare-byocdn.md)
     + [CloudFront (BYOCDN)](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md)
-    + [Porta anteriore Azure (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
+    + [Azure Front Door (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
     + [Apache HTTP Server](/help/dashboards/optimize-at-edge/apache-http-server.md)
   + [Motore di misurazione dell&#39;impatto](/help/dashboards/opportunities/impact-measurement-engine.md)
   + [Controllo degli accessi](/help/dashboards/access-control.md)
   + [Integrazione con Adobe Analytics](/help/dashboards/adobe-analytics-integration.md)
   + [Integrazione con Google Analytics](/help/dashboards/google-analytics-integration.md)
+  + [Integrazione con Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md)
   + [Suggerimenti Semrush](/help/dashboards/semrush-suggestions.md)
   + [Tentativo di citazione](/help/dashboards/citation-attempt.md)
   + [Utenti tipo sintetici](/help/dashboards/synthetic-personas.md)
