@@ -1,5 +1,5 @@
 ---
-source-git-commit: 66f8e4ab4959905042692ca9a89a2e223e52f6b8
+source-git-commit: 8f1c777d176e7d30de2dbcb81773c45842e29bed
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -62,4 +62,3 @@ Nell’archivio pubblico, alle richieste pull vengono assegnate etichette automa
 
 * **Modifica inviata all&#39;autore**: l&#39;autore ha ricevuto una notifica della richiesta di pull in sospeso.
 * **ready-to-merge**: pronta per la revisione da parte del team di revisione delle richieste di pull.
-
