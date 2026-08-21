@@ -5,18 +5,14 @@ feature: Onboarding
 jira: KT-22200
 autotag-review: '2026-07-30T20:08:00.803Z'
 TQID: 'https://experienceleague.adobe.com/6U9z42S6oCyMI3Jg8rgUGmpbTxgaOw10jAe7HyaC9l8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
 usetq: true
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-source-git-commit: 6fc2735b94b4240b5e797fb5b154a55d7b1b2a67
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+source-git-commit: 996d3f49558b5955667946722be051805039634f
 workflow-type: tm+mt
-source-wordcount: 553
-ht-degree: 0%
+source-wordcount: 459
+ht-degree: 1%
 
 ---
 
@@ -25,7 +21,7 @@ ht-degree: 0%
 
 Scopri come LLM Optimizer si è evoluta in Adobe Brand Visibility, combinando le funzionalità di ottimizzazione di Adobe con le analisi di mercato di Semrush in un unico flusso di lavoro. Ora i clienti possono passare senza problemi dalla comprensione dei punti in cui presentano lacune di visibilità AI all’assegnazione di priorità alle opportunità e all’implementazione di ottimizzazioni che migliorano la visibilità dei brand.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496521/?captions=ita&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3496515/?learn=on){transcript=true}
 
 ## Domande frequenti
 
@@ -55,9 +51,11 @@ Sì. Adobe Brand Visibility ora tiene traccia della metrica Visibilità Source, 
 
 Sì, probabilmente diverso. Share of voice ora riflette la tua visibilità ponderata in base alla domanda di ricerca e alla posizione di classificazione: una misura più orientata al traffico di una semplice condivisione di menzione.
 
-### Le mie menzioni o il conteggio delle citazioni sembrano diversi?
+<!--
+### Do my mentions or citation counts look different?
 
-Sì, e probabilmente più in alto. L’esperienza migliorata introduce due nuove metriche, Menzioni e Citazioni, che contano ogni occorrenza del brand o del sito web all’interno di una risposta generata dall’intelligenza artificiale, non solo nel caso in cui siano comparse. Le metriche Menzioni dei brand e Citazioni esistenti sono state rinominate Risposte con menzioni e risposte con citazioni e continuano a utilizzare la stessa metodologia di prima: ogni risposta viene conteggiata una volta. Per un confronto più simile ai dati storici, utilizza le metriche rinominate e concentra l’attenzione sulle tendenze generali anziché sui confronti diretti.
+No. Your existing Brand Mentions metric is now called Mentions, and your existing Citations metric keeps its name. Both continue to use the same methodology as before - each response is counted once if your brand is mentioned or your website is cited.
+-->
 
 ### Cambia qualcosa con le opportunità esistenti?
 
