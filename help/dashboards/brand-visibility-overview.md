@@ -1,9 +1,9 @@
 ---
 title: Panoramica di Brand Visibility
 description: Scopri come Brand Visibility misura la visibilità AI della tua organizzazione rispetto alla strategia di prompt configurata.
-source-git-commit: 5fb5d2d783b8cab0ba25846f10f35d42c8c312e7
+source-git-commit: 996d3f49558b5955667946722be051805039634f
 workflow-type: tm+mt
-source-wordcount: '801'
+source-wordcount: '771'
 ht-degree: 1%
 
 ---
@@ -75,10 +75,8 @@ La tabella seguente riepiloga le modifiche apportate alle metriche delle Presenz
 | Prova | Avanzato | Note |
 |---|---|---|
 | **Punteggio di visibilità** | **Visibilità dei brand** | Rinominato. Visibilità dei brand misura la percentuale di prompt in cui viene menzionato il brand. |
-| **Menzioni dei brand** | **Risposte con menzioni** | Rinominato. Calcolato utilizzando la stessa metodologia dell’esperienza di prova: ogni risposta viene conteggiata una volta se il brand è menzionato. |
-| **Citazioni** | **Risposte con citazioni** | Rinominato. Calcolata utilizzando la stessa metodologia dell’esperienza di prova: ogni risposta viene conteggiata una volta se il sito web viene citato. |
-| - | **Menzioni** | **Nuovo.** Conta ogni occorrenza del brand nelle risposte generate dall’intelligenza artificiale. |
-| - | **Citazioni** | **Nuovo.** Conta ogni occorrenza di citazione nelle risposte generate dall’intelligenza artificiale. |
+| **Menzioni dei brand** | **Menzioni** | Rinominato. Calcolato utilizzando la stessa metodologia dell’esperienza di prova: ogni risposta viene conteggiata una volta se il brand è menzionato. |
+| **Citazioni** | **Citazioni** | Rinominato. Calcolata utilizzando la stessa metodologia dell’esperienza di prova: ogni risposta viene conteggiata una volta se il sito web viene citato. |
 | - | **Visibilità Source** | **Nuovo.** Misura la frequenza con cui il sito web viene utilizzato come origine nelle risposte generate dall’intelligenza artificiale. |
 | **Popolarità** | **Volume argomento** | Sostituito con il volume di ricerca effettivo per un argomento invece di una classificazione Alta, Medium o Bassa. |
 | **Quota di voce** | **Quota di voce** | Metodologia aggiornata che incorpora la domanda di ricerca e la posizione di classificazione per fornire una misura più rappresentativa della visibilità del brand. |
@@ -95,4 +93,4 @@ L’organizzazione dei prompt è stata aggiornata anche nell’esperienza avanza
 
 >[!NOTE]
 >
->Alcune metriche nell’esperienza avanzata utilizzano metodologie aggiornate e origini dati aggiuntive. Di conseguenza, i valori possono differire da quelli mostrati durante l’esperienza di prova. Quando si confrontano le prestazioni cronologiche, utilizzare **Risposte con menzioni** e **Risposte con citazioni** per il confronto più simile alle metriche di prova e concentrarsi sulle tendenze generali piuttosto che su confronti diretti tra metriche uno a uno.
+>Alcune metriche nell’esperienza avanzata utilizzano metodologie aggiornate e origini dati aggiuntive. Di conseguenza, i valori possono differire da quelli mostrati durante l’esperienza di prova. Quando si confrontano le prestazioni storiche, utilizzare **Menzioni** e **Citazioni** per il confronto più simile alle metriche di prova e concentrarsi sulle tendenze generali anziché sui confronti diretti delle metriche uno a uno.
