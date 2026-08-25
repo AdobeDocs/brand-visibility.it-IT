@@ -20,10 +20,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 1706
-ht-degree: 75%
+ht-degree: 79%
 
 ---
 
@@ -34,7 +34,7 @@ Questa configurazione indirizza il traffico da IA agentica (richieste da bot IA 
 
 **Prerequisiti**
 
-Prima di impostare le regole di instradamento di Cloud Worker, verificare di disporre dei seguenti elementi:
+Prima configurare le regole di indirizzamento di un processo di lavoro Cloudflare, assicurati di:
 
 * disporre di un account Cloudflare con processi di lavoro abilitati nel tuo dominio.
 * avere acceso alle impostazioni DNS del tuo dominio in Cloudflare.
@@ -90,7 +90,7 @@ Per la configurazione manuale, è necessario collegare manualmente il Worker al 
 
 >[!NOTE]
 >
->La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull&#39;onboarding, contatta il team del tuo account Adobe o invia un messaggio e-mail a [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull&#39;onboarding, contatta il team del tuo account Adobe o invia un messaggio e-mail a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opzione 2: configurazione manuale
 
@@ -108,7 +108,7 @@ Segui questi passaggi per creare e configurare manualmente il processo di lavoro
 
 ### Passaggio 2: aggiungere il codice del lavoratore
 
-Dopo aver creato il processo di lavoro, fare clic su **Modifica codice** e sostituire il codice predefinito con il codice di [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js). Se disponi già di Cloud Worker, unisci il codice con il codice del processo di lavoro esistente invece di sostituirlo completamente.
+Dopo aver creato il processo di lavoro, fai clic su **Edit code** (Modifica codice) e sostituisci il codice predefinito con il seguente [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js). Se disponi già di un processo di lavoro Cloudflare, unisci il codice con il codice del tuo processo di lavoro esistente anziché sostituirlo completamente.
 
 Fai clic su **Save and deploy** (Salva e implementa) per pubblicare il processo di lavoro.
 
@@ -261,7 +261,7 @@ const FAILOVER_ON_5XX = false;
 | Richieste non riuscite con host non valido | `EDGE_OPTIMIZE_TARGET_HOST` include il protocollo, ad esempio `https://`. | Utilizza solo il nome di dominio senza protocollo (ad esempio: `example.com` e non `https://example.com`). |
 | Errore 530 durante il failover | Cloudflare non è in grado di connettersi all’origine oppure la richiesta di failover contiene intestazioni non valide. | Assicurati che la funzione di failover rimuova le intestazioni del servizio Edge Optimize. Verifica che l’origine sia accessibile e che il DNS sia configurato correttamente. |
 
-## Consenti ottimizzazione in Edge tramite regole firewall (facoltativo)
+## Consentire l’ottimizzazione nella rete edge tramite le regole del firewall (facoltativo)
 
 {{waf-allowlist-setup}}
 
@@ -294,7 +294,7 @@ curl -svo /dev/null https://www.example.com/page.html \
   --header "user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
 ```
 
-La risposta **non** deve contenere l’intestazione `x-edgeoptimize-request-id`. Il contenuto della pagina e il tempo di risposta devono risultare identici rispetto a prima che sia stata abilitata la funzione Ottimizza su rete edge.
+La risposta **non** deve contenere l’intestazione `x-edgeoptimize-request-id`. Il contenuto della pagina e il tempo di risposta devono risultare identici rispetto a prima che sia stata abilitata la funzione di ottimizzazione nella rete edge.
 
 **3. Differenze tra i due scenari**
 

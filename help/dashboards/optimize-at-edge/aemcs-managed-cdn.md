@@ -21,7 +21,7 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
 ht-degree: 84%
@@ -51,7 +51,7 @@ Per iniziare a indirizzare il traffico da IA agentica al servizio Edge Optimize:
 
 1. Vai a **Gestione marchi** e fai clic sull&#39;etichetta **CDN**.
 
-   ![Gestione brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 2. Individua la sezione **Implementare le ottimizzazioni negli agenti IA**. Fai clic sul pulsante **Abilita**.
 
@@ -71,7 +71,7 @@ Per iniziare a indirizzare il traffico da IA agentica al servizio Edge Optimize:
 
    Per disabilitare l’indirizzamento in qualsiasi momento, torna alla sezione **Implementa le ottimizzazioni negli agenti IA** nella scheda **Configurazione CDN** e fai clic su **Disabilita**.
 
-Inoltre, se hai bisogno di assistenza per i passaggi precedenti, contatta il team Adobe Account o `llmo-at-edge@adobe.com`.
+Inoltre, se hai bisogno di assistenza per i passaggi precedenti, contatta il team Adobe Account o `abv-at-edge@adobe.com`.
 
 ## Risoluzione dei problemi
 
@@ -117,7 +117,7 @@ Utilizza l’elenco seguente per identificare l’errore e segui le indicazioni.
 
    **Consiglio:** Esci da Adobe Brand Visibility e accedi di nuovo, quindi prova ad abilitare di nuovo il routing.
 
-Se il problema persiste, contatta il team Adobe Account o `llmo-at-edge@adobe.com`.
+Se il problema persiste, contatta il team Adobe Account o `abv-at-edge@adobe.com`.
 
 ## (Facoltativo) Verificare la configurazione
 
@@ -148,7 +148,7 @@ Dopo aver completato la configurazione dell’indirizzamento, puoi verificare ch
      --header "user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
    ```
 
-   La risposta non deve contenere l’intestazione `x-edgeoptimize-request-id`. Il contenuto della pagina e il tempo di risposta devono risultare identici rispetto a prima che sia stata abilitata la funzione Ottimizza su rete Edge.
+   La risposta non deve contenere l’intestazione `x-edgeoptimize-request-id`. Il contenuto della pagina e il tempo di risposta devono risultare identici rispetto a prima che sia stata abilitata la funzione di ottimizzazione nella rete edge.
 
 3. **Differenze tra i due scenari**
 

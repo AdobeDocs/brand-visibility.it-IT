@@ -17,7 +17,7 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 334
 ht-degree: 85%
@@ -33,7 +33,7 @@ Prima di configurare la rete CDN, recupera le chiavi API di Edge Optimize dall�
 
 1. Vai a **Gestione marchi** e fai clic sull&#39;etichetta **CDN**.
 
-   ![Gestione brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 2. Individua la sezione **Implementare le ottimizzazioni negli agenti IA**. Seleziona la casella di controllo **Abilitare motore di ottimizzazione**.
 
@@ -50,7 +50,7 @@ Prima di configurare la rete CDN, recupera le chiavi API di Edge Optimize dall�
    >[!NOTE]
    >La finestra di dialogo potrebbe indicare che la configurazione non è completa. Questo è previsto fino alla verifica dell’indirizzamento: è comunque possibile copiare la chiave API in modo che il team IT o CDN possa completare la configurazione.
 
-Se hai bisogno di assistenza per i passaggi precedenti, contatta il team Adobe Account o `llmo-at-edge@adobe.com`.
+Se hai bisogno di assistenza per i passaggi precedenti, contatta il team Adobe Account o `abv-at-edge@adobe.com`.
 
 ## Chiave API di staging (facoltativa)
 
@@ -72,7 +72,7 @@ Per convalidare l’indirizzamento in un ambiente inferiore prima di abilitare l
 
 Implementa le stesse regole di indirizzamento nell’ambiente di staging utilizzando la chiave API di staging.
 
-Se hai bisogno di aiuto, contatta `llmo-at-edge@adobe.com`.
+Se hai bisogno di aiuto, contatta `abv-at-edge@adobe.com`.
 
 ## Passaggi successivi
 
