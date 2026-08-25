@@ -4,25 +4,15 @@ description: Scopri come configurare CloudFront BYOCDN per ottimizzare in Edge i
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:25.674Z'
 TQID: 'https://experienceleague.adobe.com/yIEUTzlnvOX-WBf276KQcAN8sGYDpZNVibJt024VMWU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 2557
-ht-degree: 78%
+ht-degree: 87%
 
 ---
 
@@ -61,7 +51,7 @@ Esistono due modi per configurare CloudFront per l’ottimizzazione in Edge:
 
 >[!NOTE]
 >
->La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull&#39;onboarding, contatta il team del tuo account Adobe o invia un messaggio e-mail a [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull&#39;onboarding, contatta il team del tuo account Adobe o invia un messaggio e-mail a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opzione 2: configurazione manuale
 
@@ -85,7 +75,7 @@ Per configurare CloudFront manualmente, segui la procedura riportata di seguito.
    |--------|-------|
    | `x-edgeoptimize-api-key` | La tua chiave API |
    | `x-forwarded-host` | `www.example.com` |
-   | `x-edgeoptimize-fetcher-key` | Chiave fetcher (necessaria solo in caso di WAF di inserire nell&#39;elenco Consentiti) |
+   | `x-edgeoptimize-fetcher-key` | La tua chiave Fetcher (richiesta solo in caso di inserimento nell’elenco Consentiti WAF) |
 
    Sostituisci `www.example.com` con il dominio effettivo del tuo sito web e `Your API key` con la chiave API di Edge Optimize fornita dal tuo rappresentante Adobe.
 
@@ -250,7 +240,7 @@ Il ruolo creato automaticamente considera attendibile solo `lambda.amazonaws.com
 3. Fai clic su **Aggiorna criterio**.
 
 >[!WARNING]
->Per Lambda@Edge è **obbligatoria** l’entità principale di servizio `edgelambda.amazonaws.com`. In sua assenza, CloudFront non può invocare la funzione nelle posizioni Edge.
+>Per Lambda@Edge è **obbligatoria** l’entità principale di servizio `edgelambda.amazonaws.com`. In sua assenza, CloudFront non può invocare la funzione nelle posizioni edge.
 
 #### Correzione dei criteri di autorizzazione per i registri di CloudWatch
 
@@ -271,24 +261,24 @@ Il ruolo creato automaticamente viene fornito con un criterio `AWSLambdaBasicExe
 
 #### Correggi il collegamento dei registri di CloudWatch
 
-Per impostazione predefinita, il collegamento **Visualizza registri CloudWatch** nella console Lambda collega a `/aws/lambda/FUNCTION_NAME` in `us-east-1`, ovvero il gruppo di registro errato per Lambda@Edge. Configurare un gruppo di registro personalizzato in modo che il collegamento punti al percorso corretto.
+Per impostazione predefinita, la scelta rapida da tastiera **Visualizza registri CloudWatch** nella console Lambda collega a `/aws/lambda/FUNCTION_NAME` in `us-east-1`, ovvero il gruppo di registri errato per Lambda@Edge. Configura un gruppo di registri personalizzato in modo che il collegamento punti al percorso corretto.
 
-**Navigazione:** Console AWS > Lambda > [funzione] > Configurazione > Strumenti di monitoraggio e operazioni
+**Navigazione:** Console AWS > Lambda > [la tua funzione] > Configurazione > Strumenti di monitoraggio e operazioni
 
 1. Fai clic su **Modifica**.
 
-2. In **Gruppo di registro CloudWatch**, seleziona **Personalizzato**.
+2. In **Gruppo di registri CloudWatch**, seleziona **Personalizzato**.
 
-3. Impostare il nome del gruppo di log personalizzato su `/aws/lambda/us-east-1.edgeoptimize-origin`.
+3. Imposta il nome del gruppo di registri personalizzato su `/aws/lambda/us-east-1.edgeoptimize-origin`.
 
-4. In **Autorizzazioni**, lascia la casella di controllo **Aggiungi autorizzazioni richieste** **deselezionata**.
+4. In **Autorizzazioni**, lascia la casella di controllo **Aggiungi autorizzazioni necessarie** **deselezionata**.
 
-   ![Configurazione gruppo di log personalizzato Lambda](/help/assets/optimize-at-edge/cloudfront-lambda-custom-log-group.png)
+   ![Configurazione gruppo di registri personalizzato Lambda](/help/assets/optimize-at-edge/cloudfront-lambda-custom-log-group.png)
 
 5. Fai clic su **Salva**.
 
 >[!NOTE]
->Anche dopo questa correzione, il collegamento **Visualizza registri di CloudWatch** apre il nome corretto del gruppo di registri, ma potrebbe non mostrare dati se ti trovi nell&#39;area sbagliata. I registri Lambda@Edge vengono scritti nell&#39;area Edge che ha fornito la richiesta (ad esempio, `eu-west-1`, `ap-south-1`), non `us-east-1`. Per visualizzare i registri, è comunque necessario passare all’area corretta in CloudWatch.
+>Anche dopo questa correzione, il collegamento **Visualizza registri di CloudWatch** apre il nome corretto del gruppo di registri, ma potrebbe non mostrare dati se ti trovi nell’area geografica errata. I registri Lambda@Edge sono scritti nell’area geografica edge che ha salvato la richiesta, esempio: `eu-west-1`, `ap-south-1`, non in `us-east-1`. Per visualizzare i registri, è comunque necessario passare all’area geografica corretta in CloudWatch.
 
 #### Pubblicare una versione
 
@@ -321,7 +311,7 @@ Per impostazione predefinita, il collegamento **Visualizza registri CloudWatch**
 
 4. Fai clic su **Salva modifiche**.
 
-### Consenti ottimizzazione in Edge tramite regole firewall (facoltativo)
+### Consentire l’ottimizzazione nella rete edge tramite le regole del firewall (facoltativo)
 
 {{waf-allowlist-setup}}
 
@@ -354,7 +344,7 @@ curl -svo /dev/null https://www.example.com/page.html \
   --header "user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
 ```
 
-La risposta **non** deve contenere l’intestazione `x-edgeoptimize-request-id`. Il contenuto della pagina e il tempo di risposta devono risultare identici rispetto a prima che sia stata abilitata la funzione Ottimizza su rete edge.
+La risposta **non** deve contenere l’intestazione `x-edgeoptimize-request-id`. Il contenuto della pagina e il tempo di risposta devono risultare identici rispetto a prima che sia stata abilitata la funzione di ottimizzazione nella rete edge.
 
 **3. Differenze tra i due scenari**
 
@@ -397,7 +387,7 @@ Puoi anche controllare la scheda **Metriche** in **Console AWS > CloudFront > Fu
    * `Calling Default Origin in case of failover for agentic requests`: percorso di failover
    * `Failover Triggered for agentic requests`: rilevamento failover risposta di origine
 
-Se il gruppo di registri non è presente, verifica che le autorizzazioni IAM siano state aggiornate correttamente nel passaggio 4. Controlla anche altre aree geografiche vicine di AWS: la posizione Edge che ha visualizzato la richiesta potrebbe essere diversa da quella prevista.
+Se il gruppo di registri non è presente, verifica che le autorizzazioni IAM siano state aggiornate correttamente nel passaggio 4. Controlla anche altre aree geografiche vicine di AWS: la posizione edge che ha visualizzato la richiesta potrebbe essere diversa da quella prevista.
 
 ## Risoluzione dei problemi
 

@@ -4,24 +4,12 @@ description: Scopri come configurare AEM Cloud Service Managed CDN (Fastly) per 
 feature: Opportunities
 autotag-review: '2026-07-15T16:49:32.275Z'
 TQID: 'https://experienceleague.adobe.com/2-IzfF1iTEzW-gpqPA-t3mffRuhMxaKi1Dp0A62IZ9U'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: c1579802-ddd4-4214-8a91-97b2066abe11id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
 ht-degree: 84%
@@ -51,7 +39,7 @@ Per iniziare a indirizzare il traffico da IA agentica al servizio Edge Optimize:
 
 1. Vai a **Gestione marchi** e fai clic sull&#39;etichetta **CDN**.
 
-   ![Gestione brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 2. Individua la sezione **Implementare le ottimizzazioni negli agenti IA**. Fai clic sul pulsante **Abilita**.
 
@@ -71,7 +59,7 @@ Per iniziare a indirizzare il traffico da IA agentica al servizio Edge Optimize:
 
    Per disabilitare l’indirizzamento in qualsiasi momento, torna alla sezione **Implementa le ottimizzazioni negli agenti IA** nella scheda **Configurazione CDN** e fai clic su **Disabilita**.
 
-Inoltre, se hai bisogno di assistenza per i passaggi precedenti, contatta il team Adobe Account o `llmo-at-edge@adobe.com`.
+Inoltre, se hai bisogno di assistenza per i passaggi precedenti, contatta il team Adobe Account o `abv-at-edge@adobe.com`.
 
 ## Risoluzione dei problemi
 
@@ -117,7 +105,7 @@ Utilizza l’elenco seguente per identificare l’errore e segui le indicazioni.
 
    **Consiglio:** Esci da Adobe Brand Visibility e accedi di nuovo, quindi prova ad abilitare di nuovo il routing.
 
-Se il problema persiste, contatta il team Adobe Account o `llmo-at-edge@adobe.com`.
+Se il problema persiste, contatta il team Adobe Account o `abv-at-edge@adobe.com`.
 
 ## (Facoltativo) Verificare la configurazione
 
@@ -148,7 +136,7 @@ Dopo aver completato la configurazione dell’indirizzamento, puoi verificare ch
      --header "user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
    ```
 
-   La risposta non deve contenere l’intestazione `x-edgeoptimize-request-id`. Il contenuto della pagina e il tempo di risposta devono risultare identici rispetto a prima che sia stata abilitata la funzione Ottimizza su rete Edge.
+   La risposta non deve contenere l’intestazione `x-edgeoptimize-request-id`. Il contenuto della pagina e il tempo di risposta devono risultare identici rispetto a prima che sia stata abilitata la funzione di ottimizzazione nella rete edge.
 
 3. **Differenze tra i due scenari**
 
