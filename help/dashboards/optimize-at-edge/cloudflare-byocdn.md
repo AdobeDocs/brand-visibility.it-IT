@@ -79,7 +79,7 @@ Per la configurazione manuale, è necessario collegare manualmente il Worker al 
 
 ## Opzione 1: configurazione guidata in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3502223/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502230/?captions=ita&quality=12&learn=on){transcript=true}
 
 1. Aprire **Configurazione CDN** per l&#39;URL che si desidera configurare.
 2. In **Distribuisci ottimizzazioni agli agenti di intelligenza artificiale**, se necessario, seleziona **Abilita**.
