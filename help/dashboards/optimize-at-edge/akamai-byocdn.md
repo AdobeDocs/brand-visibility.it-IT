@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
+source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
-source-wordcount: 1218
-ht-degree: 61%
+source-wordcount: 1252
+ht-degree: 60%
 
 ---
 
@@ -46,6 +46,8 @@ Esistono due modi per configurare Akamai per l’ottimizzazione in Edge:
 * [**Opzione 2: configurazione manuale**](#option-2-manual-setup) — configurare il routing in Akamai Property Manager.
 
 ## Opzione 1: configurazione guidata in Adobe Brand Visibility
+
+>[!VIDEO](https://video.tv.adobe.com/v/3497593/?captions=ita&quality=12&learn=on){transcript=true}
 
 La configurazione guidata richiede un client API Akamai EdgeGrid nel tuo account Akamai, con accesso **Gestione proprietà (PAPI) - READ-WRITE** al gruppo della proprietà di destinazione e il contratto e l&#39;autorizzazione per attivare le versioni delle proprietà in Akamai Staging e Produzione. Adobe Brand Visibility utilizza queste credenziali solo per l&#39;installazione e non le memorizza.
 
@@ -133,7 +135,7 @@ Imposta la variabile della chiave della cache `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` s
 ### &#x200B;5. Modifica intestazioni richieste in ingresso
 
 Imposta le seguenti intestazioni per le richieste in entrata:
-`x-edgeoptimize-api-key` verso la chiave API recuperata da LLMO
+`x-edgeoptimize-api-key` alla chiave API recuperata da Adobe Brand Visibility
 `x-edgeoptimize-config` a `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` a `{{builtin.AK_URL}}`
 
@@ -262,6 +264,8 @@ La risposta **non** deve contenere l’intestazione `x-edgeoptimize-request-id`.
 | `x-edgeoptimize-request-id` | Presente: contiene un ID di richiesta univoco | Assente |
 | `x-edgeoptimize-fo` | Presente solo in caso di failover (valore: `true`) | Assente |
 
-{{verify-routing-status-in-ui}}
+Lo stato del routing del traffico può essere controllato anche nell’interfaccia utente di Adobe Brand Visibility. Passa a **Configurazione cliente** e seleziona la scheda **Configurazione CDN**.
+
+![Implementare le ottimizzazioni negli agenti IA - Completate](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-akamai.png)
 
 {{return-to-overview}}

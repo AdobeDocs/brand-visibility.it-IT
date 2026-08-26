@@ -17,9 +17,9 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
-source-wordcount: 334
+source-wordcount: 332
 ht-degree: 85%
 
 ---
@@ -35,9 +35,9 @@ Prima di configurare la rete CDN, recupera le chiavi API di Edge Optimize dallâ€
 
    ![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
-2. Individua la sezione **Implementare le ottimizzazioni negli agenti IA**. Seleziona la casella di controllo **Abilitare motore di ottimizzazione**.
+2. Individua la sezione **Implementare le ottimizzazioni negli agenti IA**. Fai clic sul pulsante **Abilita**.
 
-   ![Implementare le ottimizzazioni negli agenti IA](/help/assets/optimize-at-edge/byocdn-deploy-optimizations-pending.png)
+   ![Implementare le ottimizzazioni negli agenti IA](/help/assets/optimize-at-edge/cs-fastly-enable-button.png)
 
 3. Nella finestra di dialogo di conferma, seleziona **Abilita**.
 
