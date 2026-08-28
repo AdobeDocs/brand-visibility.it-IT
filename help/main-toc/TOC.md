@@ -3,9 +3,9 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Rafforzate il vostro marchio con Adobe Brand Visibility. Tieni traccia delle menzioni, scopri insight e domina la ricerca basata sull’IA. Assumi il controllo della visibilità e inizia subito a ottimizzarla.
 color: red
-source-git-commit: 2c6f450b5287d5d99d0da4bf2f063f6dac551c35
+source-git-commit: dcc8af3b2faa3aa9ea7530ee7a9b2487fbcb7c40
 workflow-type: tm+mt
-source-wordcount: '221'
+source-wordcount: '223'
 ht-degree: 78%
 
 ---
@@ -20,6 +20,7 @@ ht-degree: 78%
   + [Guida rapida](/help/overview/quick-start.md)
   + [Best practice](/help/tutorials/best-practices.md)
   + [Best practice per categorie, argomenti, prompt e altri brand da tracciare](/help/overview/best-practices-topics-prompts.md)
+  + [Note sulla versione](/help/overview/release-notes.md)
 + Dashboard{#dashboards}
   + [Panoramica delle dashboard](/help/dashboards/dashboards-overview.md)
   + [Visibilità IA](/help/dashboards/ai-visibility.md)
