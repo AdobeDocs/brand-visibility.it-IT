@@ -109,7 +109,7 @@ La visibilità IA è solo una parte della storia. Per comprendere se le attivit�
 
 Questo video presenta la vista **Impatto sul business**, che combina Adobe Brand Visibility con Adobe Analytics per mostrare come il traffico basato sull’IA si traduce in coinvolgimento, conversioni ed entrate, aiutandoti a misurare il vero valore della tua presenza IA.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492511/?captions=ita&learn=on){transcript=true}
 
 ## Come funziona {#how-it-works}
 
