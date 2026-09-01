@@ -1,29 +1,18 @@
 ---
 title: Ottimizzazione nella rete edge - Cloudflare (BYOCDN)
-description: Scopri come configurare Cloudflare BYOCDN per l’ottimizzazione in Edge in Adobe Brand Visibility.
+description: Scopri come configurare Cloudflare BYOCDN per l’ottimizzazione nella rete edge in Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: d095671a-1355-40aa-8b5f-06c33c68080bid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
 source-wordcount: 1738
-ht-degree: 78%
+ht-degree: 99%
 
 ---
 
@@ -38,14 +27,14 @@ Prima configurare le regole di indirizzamento di un processo di lavoro Cloudflar
 
 * disporre di un account Cloudflare con processi di lavoro abilitati nel tuo dominio.
 * avere acceso alle impostazioni DNS del tuo dominio in Cloudflare.
-* Chiave API di ottimizzazione Edge recuperata dall’interfaccia utente di Adobe Brand Visibility. Per la procedura, consulta [Recuperare le chiavi API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Aver recuperato una chiave API per il servizio Edge Optimize dall’interfaccia di Adobe Brand Visibility. Per la procedura, consulta [Recuperare le chiavi API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Facoltativo) Per verificare l’indirizzamento in fase di staging, consulta [Chiave API di staging](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
-## Funzionamento del routing
+## Come funziona l’indirizzamento
 
 Una volta configurata correttamente, una richiesta al tuo dominio (ad esempio, `www.example.com/page.html`) proveniente da un agente utente agentico viene intercettata dal processo di lavoro Cloudflare e indirizzata al back-end del servizio Edge Optimize. La richiesta al back-end include le intestazioni necessarie.
 
-### Verifica della richiesta di back-end
+### Test della richiesta al back-end
 
 Puoi verificare l’indirizzamento effettuando una richiesta diretta al back-end del servizio Edge Optimize.
 
@@ -57,7 +46,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
   -H 'x-edgeoptimize-config: LLMCLIENT=TRUE;'
 ```
 
-### Intestazioni richieste
+### Intestazioni obbligatorie
 
 Le seguenti intestazioni devono essere impostate sulle richieste al back-end del servizio Edge Optimize:
 
@@ -70,25 +59,25 @@ Le seguenti intestazioni devono essere impostate sulle richieste al back-end del
 
 ## Opzioni di configurazione
 
-Sono disponibili due modi per configurare Cloudflare per l’ottimizzazione in Edge:
+Esistono due modi per configurare Cloudflare per l’ottimizzazione nella rete edge:
 
-* [**Opzione 1: installazione guidata in Adobe Brand Visibility (scelta consigliata)**](#option-1-guided-setup-in-adobe-brand-visibility): utilizza Adobe Brand Visibility per distribuire il processo di lavoro, aggiungere la route e verificare la configurazione.
-* [**Opzione 2: configurazione manuale**](#option-2-manual-setup) - Fornisce istruzioni dettagliate per la creazione e la configurazione del worker. Utilizza questa opzione se disponi già di un Cloud Worker per il dominio e devi unire in esso il codice Edge Optimize oppure se preferisci un controllo completo sulla distribuzione.
+* [**Opzione 1: configurazione guidata in Adobe Brand Visibility (scelta consigliata)**](#option-1-guided-setup-in-adobe-brand-visibility) - Utilizza Adobe Brand Visibility per implementare il processo di lavoro, aggiungere l’indirizzamento e verificare la configurazione.
+* [**Opzione 2: configurazione manuale**](#option-2-manual-setup) - Fornisce istruzioni dettagliate per la creazione e la configurazione del processo di lavoro. Utilizza questa opzione se hai già un processo di lavoro Cloudfare per il dominio e devi unirvi il codice del servizio Edge Optimize, oppure se preferisci avere il pieno controllo sull’implementazione.
 
-Per la configurazione manuale, è necessario collegare manualmente il Worker al dominio. Vedi [Aggiungere una route al tuo dominio](#add-a-route-to-your-domain).
+Per la configurazione manuale, devi collegare manualmente il processo di lavoro al dominio. Consulta [Aggiungi un indirizzamento al dominio](#add-a-route-to-your-domain).
 
 ## Opzione 1: configurazione guidata in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3502230/?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502223/?quality=12&learn=on){transcript=true}
 
-1. Aprire **Configurazione CDN** per l&#39;URL che si desidera configurare.
-2. In **Distribuisci ottimizzazioni agli agenti di intelligenza artificiale**, se necessario, seleziona **Abilita**.
-3. Selezionare **Distribuisci routing in Cloudflare**.
-4. Seleziona **Connetti con Cloud OAuth**. Accedi con un utente Cloudflare che possa gestire le route dei lavoratori e dei lavoratori, quindi approva l’accesso all’account e all’area corretti. Non è necessario immettere un token API in Adobe Brand Visibility.
-5. Selezionare la zona Cloudflare per il sito. Verificare che il nome host di destinazione disponga di un record DNS proxy e non sia gestito da un processo di lavoro personalizzato esistente o da una route di lavoro sovrapposta.
-6. Seguire i passaggi guidati per distribuire il Worker dedicato, aggiungere il percorso e verificare la configurazione.
+1. Apri **Configurazione CDN** per l’URL che desideri configurare.
+2. In **Implementa le ottimizzazioni per gli agenti IA**, se necessario seleziona **Abilita**.
+3. Seleziona **Implementa indirizzamento in Cloudflare**.
+4. Seleziona **Connetti tramite Cloudflare OAuth**. Accedi con un utente Cloudflare che possa gestire i processi di lavoro e gli indirizzamenti ai processi di lavoro, quindi approva l’accesso all’account e alla zona corretti. Non è necessario inserire un token API in Adobe Brand Visibility.
+5. Seleziona la zona Cloudflare per il sito. Assicurati che il nome host di destinazione disponga di un record DNS proxy e non sia gestito da un processo di lavoro personalizzato esistente o da un indirizzamento sovrapposto del processo di lavoro.
+6. Segui i passaggi guidati per implementare il processo di lavoro dedicato, aggiungi l’indirizzamento e verifica la configurazione.
 
-![Distribuisci routing in Cloudflare da Adobe Brand Visibility](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
+![Implementa indirizzamento in Cloudflare da Adobe Brand Visibility](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
@@ -98,7 +87,7 @@ Per la configurazione manuale, è necessario collegare manualmente il Worker al 
 
 Segui questi passaggi per creare e configurare manualmente il processo di lavoro.
 
-### Passaggio 1: creare il processo di lavoro Cloudflare
+### Passaggio 1: creare il Worker Cloudflare
 
 1. Accedi alla dashboard di Cloudflare.
 2. Passa a **Workers &amp; Pages** (Processi di lavoro e pagine) nella barra laterale.
@@ -108,13 +97,13 @@ Segui questi passaggi per creare e configurare manualmente il processo di lavoro
 
 ![Dashboard dei processi di lavoro Cloudflare](/help/assets/optimize-at-edge/cloudflare-workers-dashboard.png)
 
-### Passaggio 2: aggiungere il codice del lavoratore
+### Passaggio 2: aggiungere il codice del Worker
 
 Dopo aver creato il processo di lavoro, fai clic su **Edit code** (Modifica codice) e sostituisci il codice predefinito con il seguente [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js). Se disponi già di un processo di lavoro Cloudflare, unisci il codice con il codice del tuo processo di lavoro esistente anziché sostituirlo completamente.
 
 Fai clic su **Save and deploy** (Salva e implementa) per pubblicare il processo di lavoro.
 
-### Passaggio 3: configurare variabili di ambiente e segreti
+### Passaggio 3: configurare i segreti e le variabili di ambiente
 
 Le variabili di ambiente memorizzano in modo sicuro le configurazioni sensibili, come la chiave API.
 
@@ -134,7 +123,7 @@ Le variabili di ambiente memorizzano in modo sicuro le configurazioni sensibili,
 
 ## Aggiungere un indirizzamento al dominio {#add-a-route-to-your-domain}
 
-Se è stata utilizzata la configurazione manuale, collegare manualmente il Worker al dominio. Questo passaggio attiva il lavoratore nel traffico.
+Se hai utilizzato la configurazione manuale, collega manualmente il Worker al tuo dominio. Questo passaggio attiva il Worker sul tuo traffico.
 
 1. Per il tuo processo di lavoro, passa a **Settings** > **Triggers** (Impostazioni > Trigger).
 2. In **Routes** (Indirizzamenti), fai clic su **Add route** (Aggiungi indirizzamento).
@@ -161,7 +150,7 @@ Se il servizio Edge Optimize non è disponibile o restituisce un errore, il proc
 
 Per la risoluzione di eventuali problemi, puoi monitorare gli eventi di failover nei registri dei processi di lavoro di Cloudflare.
 
-### Informazioni sulla logica di Worker
+### Comprendere la logica del Worker
 
 Il processo di lavoro Cloudflare implementa la logica seguente:
 
@@ -187,7 +176,7 @@ Il processo di lavoro Cloudflare implementa la logica seguente:
 
 Puoi personalizzare il comportamento del processo di lavoro modificando le costanti di configurazione all’inizio del codice:
 
-### Elenco bot agenti
+### Elenco dei bot agentici
 
 Modifica l’array `AGENTIC_BOTS` per aggiungere o rimuovere agenti utente:
 
@@ -218,7 +207,7 @@ const TARGETED_PATHS = null;
 const TARGETED_PATHS = ['/', '/page.html', '/products', '/about-us'];
 ```
 
-### Configurazione di failover
+### Cofigurazione del failover
 
 Per impostazione predefinita, il processo di lavoro esegue il failover in caso di errori 4XX o 5XX dal servizio Edge Optimize. Personalizza questo comportamento:
 
@@ -305,7 +294,7 @@ La risposta **non** deve contenere l’intestazione `x-edgeoptimize-request-id`.
 | `x-edgeoptimize-request-id` | Presente: contiene un ID di richiesta univoco | Assente |
 | `x-edgeoptimize-fo` | Presente solo in caso di failover (valore: `1`) | Assente |
 
-Lo stato del routing del traffico può essere controllato anche nell’interfaccia utente di Adobe Brand Visibility. Passa a **Configurazione cliente** e seleziona la scheda **Configurazione CDN**.
+Puoi anche verificare lo stato dell’indirizzamento del traffico nell’interfaccia utente di Adobe Brand Visibility. Passa a **Configurazione cliente** e seleziona la scheda **Configurazione CDN**.
 
 ![Implementare le ottimizzazioni negli agenti IA - Completate](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudflare.png)
 

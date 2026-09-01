@@ -1,27 +1,18 @@
 ---
 title: Ottimizzazione nella rete edge - Akamai (BYOCDN)
-description: Scopri come configurare Akamai BYOCDN per ottimizzare in Edge in Adobe Brand Visibility.
+description: Scopri come configurare Akamai BYOCDN per l’ottimizzazione nella rete edge in Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
 source-wordcount: 1252
-ht-degree: 60%
+ht-degree: 95%
 
 ---
 
@@ -34,31 +25,31 @@ Questa configurazione indirizza il traffico da IA agentica (richieste da bot IA 
 
 Prima di configurare le regole di Akamai Property Manager, assicurati di:
 
-* aver accesso ad Akamai Property Manager per il tuo dominio;
-* Chiave API di ottimizzazione Edge recuperata dall’interfaccia utente di Adobe Brand Visibility. Per la procedura, consulta [Recuperare le chiavi API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Aver accesso ad Akamai Property Manager per il tuo dominio.
+* Aver recuperato una chiave API per il servizio Edge Optimize dall’interfaccia di Adobe Brand Visibility. Per la procedura, consulta [Recuperare le chiavi API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Facoltativo) Per verificare l’indirizzamento in fase di staging, consulta [Chiave API di staging](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Opzioni di configurazione
 
-Esistono due modi per configurare Akamai per l’ottimizzazione in Edge:
+Esistono due modi per configurare Akamai per l’ottimizzazione nella rete edge:
 
-* [**Opzione 1: installazione guidata in Adobe Brand Visibility (scelta consigliata)**](#option-1-guided-setup-in-adobe-brand-visibility). Utilizzare Adobe Brand Visibility per distribuire la configurazione di routing.
-* [**Opzione 2: configurazione manuale**](#option-2-manual-setup) — configurare il routing in Akamai Property Manager.
+* [**Opzione 1: configurazione guidata in Adobe Brand Visibility (scelta consigliata**](#option-1-guided-setup-in-adobe-brand-visibility). Utilizza Adobe Brand Visibility per implementare la configurazione dell’indirizzamento.
+* [**Opzione 2: configurazione manuale**](#option-2-manual-setup): configura l’indirizzamento in Akamai Property Manager.
 
 ## Opzione 1: configurazione guidata in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3497593/?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
 
-La configurazione guidata richiede un client API Akamai EdgeGrid nel tuo account Akamai, con accesso **Gestione proprietà (PAPI) - READ-WRITE** al gruppo della proprietà di destinazione e il contratto e l&#39;autorizzazione per attivare le versioni delle proprietà in Akamai Staging e Produzione. Adobe Brand Visibility utilizza queste credenziali solo per l&#39;installazione e non le memorizza.
+La configurazione guidata richiede un client API Akamai EdgeGrid nel tuo account Akamai, con accesso **Property Manager (PAPI) - READ-WRITE** al gruppo e al contratto della proprietà di destinazione, nonché l’autorizzazione ad attivare le versioni delle proprietà negli ambienti Akamai di staging e produzione. Adobe Brand Visibility utilizza queste credenziali solo per la configurazione e non le memorizza.
 
 ### Preparare il client API Akamai EdgeGrid
 
 Se non disponi già di un client API appropriato, creane uno in Akamai Control Center:
 
-1. Apri **Amministrazione > Identità e accesso**.
-2. In **Utenti e client API**, selezionare **Crea client API**.
-3. Seleziona **Io**, quindi **Avanzate**. Limitare il client a **Gestione proprietà (PAPI) - LETTURA-SCRITTURA**, mantenere solo il gruppo di destinazione e il contratto e confermare l&#39;autorizzazione per l&#39;attivazione in staging e produzione.
-4. Crea il client, quindi scarica o copia immediatamente il file delle credenziali. Sono necessari il segreto client, l’host API, il token di accesso e il token client. Il segreto client viene visualizzato una sola volta.
+1. Apri **Administration > Identity &amp; access** (Amministrazione > Identità e accesso).
+2. In **Users and API Clients** (Utenti e client API), seleziona **Create API client** (Crea client API).
+3. Seleziona **Myself** (Io), quindi **Advanced** (Avanzate). Limita il client a **Property Manager (PAPI) - READ-WRITE** (Gestione proprietà (PAPI) - LETTURA-SCRITTURA), mantieni solo il gruppo di destinazione e il contratto e conferma l’autorizzazione per l’attivazione negli ambienti di staging e produzione.
+4. Crea il client, quindi scarica o copia immediatamente il file delle credenziali. Ti saranno necessari il segreto client, l’host API, il token di accesso e il token client. Il segreto client viene visualizzato una sola volta.
 
 ![Creare un client API in Akamai Identity and Access Management](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
 
@@ -66,17 +57,17 @@ Se non disponi già di un client API appropriato, creane uno in Akamai Control C
 
 >[!NOTE]
 >
->Memorizza il file delle credenziali nel gestore dei segreti approvato dall&#39;organizzazione. Adobe Brand Visibility non memorizza queste credenziali, che rimangono nella sessione del browser e vengono cancellate quando chiudi il dashboard di distribuzione.
+>Memorizza il file delle credenziali nel servizio di gestione segreti approvato dall’organizzazione. Adobe Brand Visibility non memorizza le credenziali; queste rimangono nella sessione del browser e vengono cancellate una volta chiusa la dashboard di implementazione.
 
-### Distribuire la configurazione di indirizzamento
+### Implementare la configurazione di indirizzamento
 
-1. Aprire **Configurazione CDN** per l&#39;URL che si desidera configurare.
-2. In **Distribuisci ottimizzazioni agli agenti di intelligenza artificiale**, se necessario, seleziona **Abilita**.
-3. Selezionare **Distribuisci routing in Akamai (Beta)**.
-4. Incolla il file delle credenziali EdgeGrid oppure immetti singolarmente il segreto client, l’host API, il token di accesso e il token client, quindi connettiti.
-5. Seleziona la proprietà Akamai, rivedi le modifiche proposte e segui i passaggi guidati per la distribuzione. Ottieni l’approvazione prima di attivare la nuova versione della proprietà.
+1. Apri **Configurazione CDN** per l’URL che desideri configurare.
+2. In **Implementa ottimizzazioni negli agenti IA**, se necessario, seleziona **Abilita**.
+3. Seleziona **Implementa indirizzamento in Akamai (Beta)**.
+4. Incolla il file delle credenziali EdgeGrid oppure inserisci singolarmente il segreto client, l’host API, il token di accesso e il token client, quindi connettiti.
+5. Seleziona la proprietà Akamai, rivedi le modifiche proposte e segui i passaggi guidati da implementare. Ottieni l’approvazione prima di attivare la nuova versione della proprietà.
 
-![Distribuisci routing in Akamai da Adobe Brand Visibility](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
+![Implementare l’indirizzamento in Akamai da Adobe Brand Visibility](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
@@ -84,13 +75,13 @@ Se non disponi già di un client API appropriato, creane uno in Akamai Control C
 
 ## Opzione 2: configurazione manuale
 
-Per configurare manualmente le regole di Gestione proprietà Akamai, effettua le seguenti operazioni.
+Per configurare manualmente le regole di Akamai Property Manager, segui i passaggi riportati di seguito.
 
 **Configurazione**
 
 La seguente regola di Akamai Property Manager indirizza il traffico della pagina HTML da IA agentica verso il servizio Edge Optimize. La configurazione include i seguenti passaggi:
 
-### &#x200B;1. Impostare i criteri di routing (corrispondenza traffico agente utente e HTML)
+### &#x200B;1. Impostare i criteri di indirizzamento (corrispondenza per agenti utente e traffico HTML)
 
 Imposta l’indirizzamento per i seguenti agenti utente:
 
@@ -112,9 +103,9 @@ Imposta l’indirizzamento per i seguenti agenti utente:
 
 ![Imposta i criteri di indirizzamento](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
-### &#x200B;2. Impostare il comportamento di Origin e SSL
+### &#x200B;2. Impostare l’origine e il comportamento SSL
 
-Imposta l’origine come `live.edgeoptimize.net` e abbina SAN a `*.edgeoptimize.net`
+Imposta l’origine come `live.edgeoptimize.net` e fai corrispondere SAN a `*.edgeoptimize.net`
 
 >[!NOTE]
 >
@@ -122,7 +113,7 @@ Imposta l’origine come `live.edgeoptimize.net` e abbina SAN a `*.edgeoptimize.
 
 ![Imposta il comportamento di origine e SSL](/help/assets/optimize-at-edge/akamai-step2-origin.png)
 
-### &#x200B;3. Imposta variabile chiave cache
+### &#x200B;3. Impostare la variabile della chiave della cache
 
 Imposta la variabile della chiave della cache `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` su `LLMCLIENT=TRUE;X_FORWARDED_HOST={{builtin.AK_HOST}}`
 
@@ -132,7 +123,7 @@ Imposta la variabile della chiave della cache `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` s
 
 ![Regole di memorizzazione in cache](/help/assets/optimize-at-edge/akamai-step4-rules.png)
 
-### &#x200B;5. Modifica intestazioni richieste in ingresso
+### &#x200B;5. Modificare le intestazioni delle richieste in ingresso
 
 Imposta le seguenti intestazioni per le richieste in entrata:
 `x-edgeoptimize-api-key` alla chiave API recuperata da Adobe Brand Visibility
@@ -149,17 +140,17 @@ Imposta le seguenti intestazioni per le richieste in entrata:
 
 >[!NOTE]
 >
->Inoltre, inserisci l’agente utente `*AdobeEdgeOptimize/1.0*` e l’intestazione `x-edgeoptimize-fetcher-key` all’elenco Consentiti in Akamai Bot Manager.
+>Inoltre, aggiungi l’agente utente `*AdobeEdgeOptimize/1.0*` e l’intestazione `x-edgeoptimize-fetcher-key` all’elenco Consentiti in Akamai Bot Manager.
 
-### &#x200B;6. Modifica intestazioni di risposta in ingresso
+### &#x200B;6. Modificare le intestazioni delle risposte in ingresso
 
 ![Modifica le intestazioni delle risposte in ingresso](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
-### &#x200B;7. Modifica ID cache
+### &#x200B;7. Modificare dell’ID della cache
 
-![Modifica l’ID cache](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
+![Modifica l’ID della cache](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
-### &#x200B;8. Modifica intestazioni richieste in uscita
+### &#x200B;8. Modificare le intestazioni delle richieste in uscita
 
 Imposta l’intestazione `x-forwarded-host` su `{{builtin.AK_HOST}}`
 
@@ -169,7 +160,7 @@ Imposta l’intestazione `x-forwarded-host` su `{{builtin.AK_HOST}}`
 
 La configurazione di failover del sito è composta da due parti: il comportamento di failover (che viene configurato all’interno della regola di indirizzamento optimize-at-edge principale) e una regola distinta per l’intestazione a scopo di test del failover.
 
-#### 9 bis. Comportamento failover sito (all&#39;interno della regola di routing principale di ottimizzazione in corrispondenza del server Edge)
+#### 9a. Comportamento failover sito (all&#39;interno della regola di routing principale di ottimizzazione in corrispondenza del server Edge)
 
 Nella regola di indirizzamento principale di ottimizzazione nella rete edge, crea una regola secondaria denominata **Comportamento di failover del sito**. Impostala su **Corrispondenza con ogni** e aggiungi i seguenti criteri:
 
@@ -198,11 +189,11 @@ Aggiungi l’intestazione di richiesta `x-edgeoptimize-request` con il valore `f
 
 ![Comportamenti di failover](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9 ter. Regola intestazione test di failover (regola di pari livello)
+#### 9b. Regola intestazione test di failover (regola di pari livello)
 
 >[!IMPORTANT]
 >
->Crea la regola **EdgeOptimize Failover - Test Header** come una regola **sibiling** (di pari livello) rispetto alle regole di indirizzamento, **non** nidificata al loro interno. Nella struttura delle regole di Akamai Property Manager, la gerarchia si presenterà così:
+>Crea la regola **EdgeOptimize Failover - Test Header** come una regola **sibling** (di pari livello) rispetto alle regole di indirizzamento, **non** nidificata al loro interno. Nella struttura delle regole di Akamai Property Manager, la gerarchia si presenterà così:
 >
 >```
 >▼ Optimize at Edge                          ← parent rule
@@ -264,7 +255,7 @@ La risposta **non** deve contenere l’intestazione `x-edgeoptimize-request-id`.
 | `x-edgeoptimize-request-id` | Presente: contiene un ID di richiesta univoco | Assente |
 | `x-edgeoptimize-fo` | Presente solo in caso di failover (valore: `true`) | Assente |
 
-Lo stato del routing del traffico può essere controllato anche nell’interfaccia utente di Adobe Brand Visibility. Passa a **Configurazione cliente** e seleziona la scheda **Configurazione CDN**.
+Puoi anche verificare lo stato dell’indirizzamento del traffico nell’interfaccia utente di Adobe Brand Visibility. Passa a **Configurazione cliente** e seleziona la scheda **Configurazione CDN**.
 
 ![Implementare le ottimizzazioni negli agenti IA - Completate](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-akamai.png)
 

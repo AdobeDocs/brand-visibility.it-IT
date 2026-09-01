@@ -1,33 +1,18 @@
 ---
 title: Ottimizzazione nella rete edge
-description: Scopri come distribuire le ottimizzazioni in Adobe Brand Visibility al server Edge di CDN senza alcuna modifica di authoring necessaria.
+description: Scopri come implementare le ottimizzazioni in Adobe Brand Visibility all’edge della rete CDN senza la necessità di apportare modifiche a livello di authoring.
 feature: Opportunities
 autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: e9001ce2-5245-4a8e-8601-dd958009072f
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021id: a6256a78-8814-462c-9627-86699b39cee1id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64fid: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: e9001ce2-5245-4a8e-8601-dd958009072fid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
 source-wordcount: 3288
-ht-degree: 86%
+ht-degree: 96%
 
 ---
 
@@ -38,11 +23,11 @@ Questa pagina fornisce una panoramica dettagliata su come applicare le ottimizza
 
 ## Che cos’è l’ottimizzazione nella rete edge?
 
-Ottimizza in Edge è una funzionalità di distribuzione basata su edge in Adobe Brand Visibility che fornisce modifiche di facile utilizzo dell’intelligenza artificiale agli agenti utente LLM. Nel contesto corrente, “edge” indica che l’ottimizzazione viene applicata a livello della CDN. Poiché distribuisce le ottimizzazioni a livello della CDN, non sono necessarie modifiche di authoring nel Sistema di gestione dei contenuti (CMS), lasciando invariato il CMS di origine. Questa separazione ti consente di migliorare la visibilità degli LLM senza modificare i flussi di lavoro di pubblicazione esistenti. Si rivolge solo al traffico da IA agentica e non influisce né sugli utenti né sui bot SEO. Quando Adobe Brand Visibility rileva opportunità per ottimizzare una pagina, gli utenti possono distribuire correzioni direttamente al server Edge di CDN.
+L’ottimizzazione nella rete edge è una funzionalità di implementazione basata sulla rete edge in Adobe Brand Visibility che fornisce modifiche specifiche per l’IA agli agenti utente degli LLM. Nel contesto corrente, “edge” indica che l’ottimizzazione viene applicata a livello della CDN. Poiché distribuisce le ottimizzazioni a livello della CDN, non sono necessarie modifiche di authoring nel Sistema di gestione dei contenuti (CMS), lasciando invariato il CMS di origine. Questa separazione ti consente di migliorare la visibilità degli LLM senza modificare i flussi di lavoro di pubblicazione esistenti. Si rivolge solo al traffico da IA agentica e non influisce né sugli utenti né sui bot SEO. Quando Adobe Brand Visibility rileva opportunità per ottimizzare una pagina, gli utenti possono implementare correzioni direttamente all’edge della rete CDN.
 
 L’ottimizzazione nella rete edge rappresenta un’alternativa più veloce e più snella alle correzioni tradizionali che richiedono attività tecniche complesse. Come accennato, una volta completata la configurazione una tantum, non dovrai apportare modifiche alle piattaforme né eseguire lunghi cicli di sviluppo per applicare i cambiamenti. Puoi pubblicare miglioramenti in pochi minuti senza richiedere il coinvolgimento degli sviluppatori. È una soluzione senza codice per ottimizzare il tuo sito web per gli agenti IA.
 
-L’ottimizzazione nella rete edge è progettata per gli utenti business nei team di marketing e responsabili della SEO, dei contenuti e delle strategie digitali. Consente agli utenti aziendali di completare l’intero percorso in Adobe Brand Visibility: identificando le opportunità, comprendendo i suggerimenti e distribuendo facilmente le correzioni. Con l’ottimizzazione nella rete edge, gli utenti possono visualizzare in anteprima le modifiche, implentarle rapidamente al livello edge della rete CDN e verificare che le ottimizzazioni siano live. Le prestazioni possono essere tracciate nell’ecosistema Adobe Brand Visibility.
+L’ottimizzazione nella rete edge è progettata per gli utenti business nei team di marketing e responsabili della SEO, dei contenuti e delle strategie digitali. Può consentite agli utenti business di completare l’intero percorso all’interno di Adobe Brand Visibility, per identificare le opportunità, comprendere i suggerimenti e implementare facilmente le correzioni. Con l’ottimizzazione nella rete edge, gli utenti possono visualizzare in anteprima le modifiche, implentarle rapidamente al livello edge della rete CDN e verificare che le ottimizzazioni siano live. Le prestazioni possono essere tracciate nell’ecosistema di Adobe Brand Visibility.
 
 ### Vantaggi principali
 
@@ -60,14 +45,14 @@ Con l’ottimizzazione nella rete edge, sono supportate le opportunità che poss
 
 <!--You should reach out to either your Adobe account team or the FDE team to start the onboarding process. Your IT or CDN team is also required to complete the pre-requisites and setup process. Additionally, you can also contact `llmo-at-edge@adobe.com` for further onboarding assistance.-->
 
-Avvia il processo di onboarding nel tuo account Adobe Brand Visibility:
+Inizia il processo di onboarding nel tuo account Adobe Brand Visibility:
 
-1. Vai a **Gestione marchi**.
+1. Passa a **Gestione dei brand**.
 
    ![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
-1. Fai clic sull&#39;etichetta **CDN** e completa la configurazione.
-1. Per i clienti Fastly gestiti da AEM Cloud Service, la configurazione dell’indirizzamento è self-service e può essere completata direttamente nell’interfaccia utente di Adobe Brand Visibility. Per i clienti che utilizzano altri provider CDN, il team IT/CDN deve completare la configurazione e i prerequisiti richiesti. Per ulteriori informazioni, consulta anche le guide CDN di esempio fornite di seguito.
+1. Fai clic sull’etichetta **CDN** e completa la configurazione.
+1. I clienti Fastly gestiti da AEM Cloud Service possono configurare l’indirizzamento in autonomia direttamente dall’interfaccia utente di Adobe Brand Visibility. Per i clienti che utilizzano altri provider CDN, il team IT/CDN deve completare la configurazione e i prerequisiti richiesti. Per ulteriori informazioni, consulta anche le guide CDN di esempio fornite di seguito.
 
 >[!NOTE]
 >Fai riferimento alle guide dettagliate riportate di seguito che descrivono l’intero flusso di onboarding. In caso di problemi che non possono essere risolti consultando queste guide, puoi contattare `abv-at-edge@adobe.com`.
@@ -78,7 +63,7 @@ Requisiti per il team IT/CDN:
 * Assicurati che le pagine non siano bloccate a livello di dominio o CDN.
 * Aggiungere le regole di indirizzamento per l’ottimizzazione nella rete edge nella CDN.
 * Se la rete CDN dispone di regole per WAF o Bot Manager, inserisci nell’elenco Consentiti l’agente utente `*AdobeEdgeOptimize/1.0*`. Se è necessaria una verifica aggiuntiva, configura l’intestazione `x-edgeoptimize-fetcher-key`. Ogni guida BYOCDN riportata di seguito include i passaggi necessari.
-* Conferma il routing di ottimizzazione in Edge nell’interfaccia di Adobe Brand Visibility.
+* Confermare l’indirizzamento dell’ottimizzazione nella rete edge nell’interfaccia di Adobe Brand Visibility.
 
 Il diagramma seguente illustra il flusso delle richieste in una configurazione BYOCDN con ottimizzazione nella rete edge:
 
@@ -103,7 +88,7 @@ Per una guida al processo di configurazione, seleziona il tuo provider CDN e seg
 
 >[!NOTE]
 >
->Se il provider CDN non è elencato in precedenza o se il dominio o l&#39;e-mail non sono presenti nell&#39;interfaccia utente di Adobe Brand Visibility, contatta `abv-at-edge@adobe.com` per assistenza sull&#39;onboarding. Una volta completate le configurazioni di configurazione, puoi implementare i suggerimenti per Ottimizzare alle opportunità Edge in Adobe Brand Visibility.
+>Se il tuo provider CDN non è incluso nell’elenco, oppure se non trovi il tuo dominio o la tua e-mail nell’interfaccia di Adobe Brand Visibility, contatta `abv-at-edge@adobe.com` per ricevere assistenza sull’onboarding. Una volta completate le configurazioni, puoi implementare i suggerimenti per le opportunità di ottimizzazione nella rete edge in Adobe Brand Visibility.
 
 Tutte le guida alla configurazione della CDN riportate qui sopra includono i passaggi dettagliati per la verifica finale, che dovrai seguire per accertarti che il traffico da IA agentica sia indirizzato correttamente e che il traffico da persone non sia interessato da alcuna modifica.
 
@@ -125,7 +110,7 @@ Nella tabella seguente sono presentate le opportunità che possono migliorare l�
 
 L’estensione del browser per la [Verifica della visibilità dei contenuti IA](https://chromewebstore.google.com/detail/ai-content-visibility-che/jbjngahjjdgonbeinjlepfamjdmdcbcc) mostra la quantità di contenuti della tua pagina web a cui gli LLM possono accedere e ciò che invece rimane nascosto. Progettata come strumento diagnostico indipendente e gratuito, non richiede alcuna licenza né configurazione del prodotto.
 
-Con un solo clic, puoi valutare la leggibilità automatica di qualsiasi sito. Puoi visualizzare un confronto affiancato tra ciò che gli agenti di intelligenza artificiale vedono e ciò che gli utenti umani vedono, e stimare quanto contenuto potrebbe essere recuperato utilizzando Adobe Brand Visibility. Consulta la pagina [L’IA può leggere il tuo sito web?](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) per ulteriori informazioni.
+Con un solo clic, puoi valutare la leggibilità automatica di qualsiasi sito. Puoi visualizzare un confronto affiancato tra ciò che vedono gli agenti IA rispetto a ciò che vedono gli utenti e stimare la quantità di contenuti potrebbe essere recuperata utilizzando Adobe Brand Visibility. Consulta la pagina [L’IA può leggere il tuo sito web?](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) per ulteriori informazioni.
 
 ## Opportunità dettagliate
 
@@ -133,7 +118,7 @@ Nelle sezioni seguenti, puoi visualizzare ulteriori dettagli per ogni opportunit
 
 ### Recupera visibilità dei contenuti
 
-Questa opportunità segnala le pagine in cui il contenuto chiave risulta nascosto per gli agenti IA a causa del rendering lato client. Per ogni pagina identificata, vengono mostrati mostri esattamente i contenuti che l’agente IA non può “vedere”, evidenzia le lacune di visibilità e consente di applicare direttamente le modifiche necessarie per recuperare i contenuti nascosti. Quando implementi questa opportunità con Ottimizzazione nella rete Edge, agli agenti utente LLM viene presentata una versione della pagina pre-renderizzata e ottimizzata per l’IA, affinché possano accedere all’intero contesto senza eseguire alcun codice Javascript.
+Questa opportunità segnala le pagine in cui il contenuto chiave risulta nascosto per gli agenti IA a causa del rendering lato client. Per ogni pagina identificata, vengono mostrati mostri esattamente i contenuti che l’agente IA non può “vedere”, evidenzia le lacune di visibilità e consente di applicare direttamente le modifiche necessarie per recuperare i contenuti nascosti. Quando implementi questa opportunità con Ottimizzazione nella rete edge, agli agenti utente LLM viene presentata una versione della pagina pre-renderizzata e ottimizzata per l’IA, affinché possano accedere all’intero contesto senza eseguire alcun codice JavacSript.
 In questo modo la pagina sarà completamente visibile agli agenti IA. Ulteriori miglioramenti vengono poi applicati all’HTML pre-renderizzato.
 
 >[!IMPORTANT]
@@ -159,7 +144,7 @@ Questa opportunità segnala le pagine con traffico elevato in cui i contenuti ag
 
 Per una procedura dettagliata, i passaggi di implementazione e le domande frequenti relative alla dashboard, consulta [Aggiungere domande e riposte pertinenti](/help/dashboards/opportunities/add-relevant-faqs.md).
 
-### Semplifica contenuti complessi
+### Semplificare contenuti complessi
 
 Questa opportunità trova le pagine con paragrafi lunghi e complessi che potrebbero non essere compresi correttamente dall’IA. Per ogni pagina che supera le soglie di leggibilità, vengono creati contenuti generati dall’IA più semplici e facili da analizzare, mantenendo il significato originale. Quando viene implementata sulla rete edge, il contenuto semplificato viene presentato al traffico da IA agentica e consente agli LLM di interpretare e riepilogare i contenuti in modo più fedele.
 
@@ -181,7 +166,7 @@ Per una procedura dettagliata, i passaggi di implementazione e le domande freque
 
 Per ogni opportunità, puoi visualizzare in anteprima e live, modificare e implementare, le ottimizzazioni nella rete edge, nonché ripristinare la versione precedente.
 
->[!VIDEO](https://video.tv.adobe.com/v/3477992/?captions=ita&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3477983/?learn=on&enablevpops)
 
 ### Anteprima
 
@@ -215,7 +200,7 @@ Il rollback ripristina in modo sicuro un’ottimizzazione implementata in preced
 
 ## Risorse aggiuntive
 
-Per ulteriori dettagli sulla funzionalità Ottimizza in Edge, vedi la seguente playlist [Adobe Brand Visibility — Ottimizza in Edge](https://www.youtube.com/playlist?list=PLzbVcr6JHocVSMWBCaCw4xxjQ_VFVvFh0).
+Per ulteriori dettagli sulla funzionalità di ottimizzazione nella rete edge, consulta la seguente playlist [Adobe Brand Visibility - Ottimizzazione nella rete edge](https://www.youtube.com/playlist?list=PLzbVcr6JHocVSMWBCaCw4xxjQ_VFVvFh0).
 
 ## Domande frequenti
 
@@ -223,9 +208,9 @@ D: I clienti che usano la versione di prova possono provare l’ottimizzazione n
 
 Sì, i clienti di prova possono accedere a un’opportunità di ottimizzazione e implementarla per un massimo di 10 pagine. Per impostazione predefinita, l’opportunità è Recuperare la visibilità dei contenuti, che consente agli agenti di intelligenza artificiale di accedere alla versione completa del contenuto della pagina.
 
-D. Quali piattaforme di intelligenza artificiale utilizzi come destinazione l’ottimizzazione in Edge?
+D. Quali piattaforme IA hai intenzione di raggiungere con l’ottimizzazione nella rete edge?
 
-Ottimizza in Edge offre opportunità supportate per ChatGPT, Perplexity e Claude, coprendo la quota più grande e più incisiva del traffico LLM. Man mano che l’ecosistema di intelligenza artificiale si evolve, continueremo a valutare il supporto di piattaforme aggiuntive in cui forniscono un valore significativo per il cliente.
+L’ottimizzazione nella rete edge offre opportunità supportate per ChatGPT, Perplexity e Claude, coprendo la quota maggiore e di maggiore impatto del traffico LLM. Con l’evoluzione dell’ecosistema dell’IA, continueremo a valutare il supporto per ulteriori piattaforme laddove offrano un valore concreto per i clienti.
 
 <!--
 Q. What does "Edge" in Optimize at Edge mean?
@@ -243,7 +228,7 @@ Se fai clic su **Implementa ottimizzazioni** prima aver completato la configuraz
 
 D. Cosa succede quando i contenuti vengono aggiornati all’origine?
 
-La versione ottimizzata della pagina viene fornita dalla cache, a meno che la pagina di origine sottostante non sia cambiata. Tuttavia, quando l’origine cambia per **Recupera visibilità dei contenuti**, il sistema si aggiorna automaticamente in modo che gli agenti IA ricevano sempre i contenuti più aggiornati. Questo perché vengono utilizzate impostazioni TTL (Time To Live) ridotte per la cache, nell’ordine di pochi minuti, in modo che ogni aggiornamento dei contenuti sul tuo sito attivi una nuova ottimizzazione all’interno di tale intervallo. Per opportunità di contenuto come **Aggiungi riepiloghi compatibili con LLM**, Adobe Brand Visibility controlla la pagina di origine per eventuali modifiche. Se viene rilevata una modifica, l’ottimizzazione viene sospesa e viene segnalata la necessità di revisione da parte di una persona, onde evitare potenziali deviazioni tra il contenuto della pagina visibile all’agente e quello della pagina visibile alle persone. Per rilevare gli aggiornamenti, Adobe Brand Visibility si basa sull&#39;intestazione di risposta HTTP `Last-Modified` della pagina sorgente. Ogni volta che viene distribuita un’ottimizzazione per una pagina, questa intestazione viene controllata per determinare se il contenuto sorgente è stato modificato dopo la distribuzione del suggerimento. Se l&#39;intestazione `Last-Modified` è assente, l&#39;ottimizzazione viene ignorata, poiché non esiste un segnale affidabile per rilevare che la pagina è stata aggiornata.
+La versione ottimizzata della pagina viene fornita dalla cache, a meno che la pagina di origine sottostante non sia cambiata. Tuttavia, quando l’origine cambia per **Recupera visibilità dei contenuti**, il sistema si aggiorna automaticamente in modo che gli agenti IA ricevano sempre i contenuti più aggiornati. Questo perché vengono utilizzate impostazioni TTL (Time To Live) ridotte per la cache, nell’ordine di pochi minuti, in modo che ogni aggiornamento dei contenuti sul tuo sito attivi una nuova ottimizzazione all’interno di tale intervallo. Per opportunità sui contenuti come **Aggiungi riepiloghi ottimizzati per LLM**, Adobe Brand Visibility monitora le modifiche apportate alla pagina di origine. Se viene rilevata una modifica, l’ottimizzazione viene sospesa e segnalata la necessità di revisione manuale, così da evitare divergenze dei contenuti tra la pagina visibile agli agenti e quella visibile alle persone. Per rilevare gli aggiornamenti, Adobe Brand Visibility si basa sull&#39;intestazione di risposta HTTP `Last-Modified` della pagina sorgente. Ogni volta che viene distribuita un’ottimizzazione per una pagina, questa intestazione viene controllata per determinare se il contenuto sorgente è stato modificato dopo la distribuzione del suggerimento. Se l&#39;intestazione `Last-Modified` è assente, l&#39;ottimizzazione viene ignorata, poiché non esiste un segnale affidabile per rilevare che la pagina è stata aggiornata.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
 D: Devo eliminare la cache CDN per consentire le ottimizzazioni?
