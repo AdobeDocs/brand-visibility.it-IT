@@ -4,47 +4,36 @@ description: Inoltra i registri CDN di CloudFront al bucket S3 di Adobe utilizza
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:46:48.888Z'
 TQID: 'https://experienceleague.adobe.com/g3et1xycA6wCBl6hZ8CPVG9i0IppDN-SashlekY6pNM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e69d5a42-0217-4ca5-9396-a9a826a170daid: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d095671a-1355-40aa-8b5f-06c33c68080bid: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 381
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # Inoltro registro: CloudFront (AWS CLI) {#log-forwarding-cloudfront-cli}
 
-Questa pagina descrive come inoltrare i registri CDN da CloudFront al bucket S3 di Adobe per la raccolta dati relativa al traffico da IA agentica. Per effettuare l’onboarding in Adobe Brand Visibility, utilizza la pagina Configurazione CDN di Adobe Brand Visibility. Al termine del processo di onboarding, segui i passaggi forniti in questa pagina per configurare l’inoltro dei registri utilizzando l’[interfaccia con riga di comando di AWS](https://aws.amazon.com/it/cli/) nel [Passaggio 2](#step-2-cli).
+Questa pagina descrive come inoltrare i registri CDN da CloudFront al bucket S3 di Adobe per la raccolta dati relativa al traffico da IA agentica. Per effettuare l’onboarding su Adobe Brand Visibility, utilizzerai la pagina Configurazione della CDN di Adobe Brand Visibility. Al termine del processo di onboarding, segui i passaggi forniti in questa pagina per configurare l’inoltro dei registri utilizzando l’[interfaccia con riga di comando di AWS](https://aws.amazon.com/it/cli/) nel [Passaggio 2](#step-2-cli).
 
 >[!NOTE]
 >
 > Questa guida spiega come configurare l’inoltro dei registri utilizzando l’[interfaccia della linea di comando di AWS](https://aws.amazon.com/it/cli/). Se desideri configurare l’inoltro del registro utilizzando l’**interfaccia utente di CloudFront**, consulta [Inoltro registro: CloudFront](/help/overview/log-forwarding/cloudfront.md).
 
-## Passaggio 1: onboarding in Adobe Brand Visibility {#step-1}
+## Passaggio 1: effettuare l’onboarding su Adobe Brand Visibility {#step-1}
 
-Nella pagina Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
+Nella pagina di Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vai a **Gestione marchi**.
+1. Passa a **Gestione dei brand**.
 
-1. Fai clic sull&#39;etichetta **CDN**.
+1. Fai clic sull’etichetta **CDN**.
 
-   ![Gestione brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Fai clic su **Inizia**.
 
@@ -156,4 +145,4 @@ aws logs create-delivery \
   --record-fields 'date' 'time' 'x-edge-location' 'cs-method' 'cs(Host)' 'cs-uri-stem' 'sc-status' 'cs(Referer)' 'cs(User-Agent)' 'time-to-first-byte' 'sc-content-type' 'x-host-header'
 ```
 
-&lt;!—Allinea `--record-fields` e `--s3-delivery-configuration` con l&#39;elenco dei campi e il suffisso del percorso visualizzati nella pagina di configurazione CDN di Adobe Brand Visibility se cambiano la documentazione o i valori dei prodotti.—>
+&lt;!--Allinea `--record-fields` e `--s3-delivery-configuration` all’elenco dei campi e al suffisso del percorso mostrati nella tua pagina di configurazione della CDN di Adobe Brand Visibility in caso di modifiche alla documentazione o ai valori del prodotto.-->

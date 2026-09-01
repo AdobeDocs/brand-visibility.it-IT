@@ -1,67 +1,67 @@
 ---
 title: Tentativo di citazione
-description: Scopri come i suggerimenti per i tentativi di citazione consentono di identificare le lacune della libreria dei prompt consigliando prompt per le pagine già citate dai sistemi di intelligenza artificiale.
+description: Scopri come i suggerimenti “Tentativo di citazione” ti aiutano a colmare eventuali lacune nella Libreria di prompt, consigliando dei prompt per le pagine che vengono già citate dai sistemi IA.
 source-git-commit: ec95f76ba93fe891f748a03772e2bda206c3fd6a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '433'
-ht-degree: 2%
+ht-degree: 100%
 
 ---
 
 
 # Tentativo di citazione
 
-I suggerimenti per i tentativi di citazione consentono di identificare le lacune nella libreria dei prompt consigliando i prompt per le pagine a cui i sistemi di intelligenza artificiale accedono già come potenziali sorgenti di citazione.
+I suggerimenti “Tentativo di citazione” ti aiutano a colmare eventuali lacune nella Libreria di prompt, consigliando dei prompt per le pagine a cui i sistemi IA accedono già come potenziali fonti di citazione.
 
-Invece di decidere manualmente quali prompt tracciare, Adobe Brand Visibility analizza l’attività dei tentativi di citazione dal dashboard Traffico agente per identificare le pagine che sono già rilevanti per i sistemi di intelligenza artificiale. Genera quindi suggerimenti in base al contenuto di tali pagine, per aiutarti ad espandere la copertura dei prompt laddove è più importante.
+Anziché decidere manualmente i prompt da tracciare, Adobe Brand Visibility analizza le attività di tentativi di citazione dalla dashboard Traffico da IA agentica per individuare le pagine che sono già rilevanti per i sistemi IA. Genera quindi suggerimenti in base al contenuto di tali pagine, aiutandoti a espandere la copertura dei prompt dove è maggiormente importante.
 
-## Funzionamento dei suggerimenti per i tentativi di citazione {#how-it-works}
+## Come funzionano i suggerimenti “Tentativo di citazione” {#how-it-works}
 
-Adobe Brand Visibility genera suggerimenti per i tentativi di citazione utilizzando un flusso di lavoro in quattro passaggi.
+Adobe Brand Visibility genera i suggerimenti “Tentativo di citazione” utilizzando un flusso di lavoro in quattro fasi.
 
-### Identificare le pagine a segnale elevato {#identify-high-signal-pages}
+### Identificazione delle pagine con segnale elevato {#identify-high-signal-pages}
 
-Adobe Brand Visibility analizza l’attività dei tentativi di citazione per identificare le pagine a cui i sistemi di intelligenza artificiale accedono in modo coerente come potenziali sorgenti durante la generazione delle risposte.
+Adobe Brand Visibility analizza le attività di tentativi di citazione per identificare le pagine a cui i sistemi IA accedono regolarmente come possibili fonti durante la generazione delle risposte.
 
-Invece di esaminare l’attività da un singolo punto nel tempo, l’analisi si concentra su pagine che mostrano un’attività di citazione coerente nel tempo, garantendo che i suggerimenti siano basati su un coinvolgimento di intelligenza artificiale significativo.
+Anziché esaminare l’attività partendo da un dato momento, l’analisi si concentra su pagine che mostrano un’attività di citazione costante nel tempo, affinché i suggerimenti siano basati su un coinvolgimento IA significativo.
 
-### Analizzare il contenuto della pagina {#analyze-page-content}
+### Analisi dei contenuti della pagina {#analyze-page-content}
 
-Per ogni pagina qualificata, Adobe Brand Visibility analizza il contenuto della pagina per comprendere:
+Per ciascuna pagina idonea, Adobe Brand Visibility analizza i contenuti della pagina per capire:
 
-* Informazioni sulla pagina.
+* Argomento trattato nella pagina.
 * Il tipo di contenuto, ad esempio un prodotto, una risorsa, un supporto o una pagina hub.
-* L’intento dell’utente principale a cui la pagina è destinata.
+* L’intento dell’utente principale a cui la pagina deve dare una risposta.
 
-Queste informazioni consentono di generare prompt che riflettono con precisione lo scopo e il contenuto della pagina.
+Queste informazioni consentono di generare prompt che riflettono in modo accurato lo scopo e i contenuti della pagina.
 
-### Controlla copertura prompt esistente {#check-existing-coverage}
+### Controllo della copertura esistente del prompt {#check-existing-coverage}
 
-Prima di generare nuovi suggerimenti, Adobe Brand Visibility confronta ogni pagina con la libreria di richieste esistente.
+Prima di generare nuovi suggerimenti, Adobe Brand Visibility confronta ogni pagina con la tua Libreria dei prompt esistente.
 
-Se la pagina è già adeguatamente rappresentata da uno o più prompt configurati, non vengono generati nuovi suggerimenti. Le pagine non sufficientemente coperte vengono identificate come lacune di copertura e diventano candidate per nuovi suggerimenti tempestivi.
+Se la pagina è già adeguatamente rappresentata da uno o più prompt configurati, non vengono generati nuovi suggerimenti. Le pagine non sufficientemente coperte vengono identificate come lacune di copertura e diventano candidate per nuovi suggerimenti di prompt.
 
-### Genera suggerimenti di richiesta {#generate-prompt-suggestions}
+### Generazione di suggerimenti di prompt {#generate-prompt-suggestions}
 
-Per ogni gap di copertura, Adobe Brand Visibility genera i prompt in base al contenuto della pagina e al pubblico a cui è destinata.
+Per ciascuna lacuna di copertura, Adobe Brand Visibility genera i prompt in base al contenuto della pagina e al pubblico a cui è destinata.
 
 I prompt generati sono:
 
-* Messa a terra nel contenuto della pagina.
-* Esaminato per qualità e pertinenza.
-* Selezionate questa opzione per rimuovere i prompt duplicati o troppo simili.
-* Contrassegnato con la categoria e l&#39;argomento o la sottocategoria appropriati.
-* Accompagnata da una spiegazione che descriva il motivo per cui è stato raccomandato il prompt.
+* Basati sui contenuti della pagina.
+* Rivisti a fini di qualità e pertinenza.
+* Controllati per rimuovere i prompt duplicati o troppo simili.
+* Contrassegnati con la categoria e l’argomento o la sottocategoria appropriati.
+* Corredati di una spiegazione del motivo per cui il prompt è stato consigliato.
 
-## Rivedi suggerimenti per il tentativo di citazione {#review-suggestions}
+## Revisione dei suggerimenti “Tentativo di citazione” {#review-suggestions}
 
-Passa a **Gestione prompt** > **Strategia prompt** e seleziona il filtro **Tentativo citazione**.
+Passa a **Gestione dei prompt** > **Strategia dei prompt** e seleziona il filtro **Tentativo citazione**.
 
-I suggerimenti sono raggruppati per gap di copertura e includono:
+I suggerimenti sono raggruppati in base alle lacune di copertura e includono:
 
-* Riepilogo che spiega perché è stato generato il consiglio.
+* Un riepilogo che spiega perché è stato generato il consiglio.
 * L’URL di destinazione.
-* Una o più richieste suggerite.
+* Uno o più prompt suggeriti.
 * Metadati di supporto, tra cui:
   * Categoria
   * Argomento
@@ -70,6 +70,6 @@ I suggerimenti sono raggruppati per gap di copertura e includono:
   * Indicatore con marchio
   * Ragionamento
 
-Il ragionamento aiuta a spiegare perché Adobe Brand Visibility ha selezionato l’URL di destinazione per la generazione immediata.
+Il ragionamento aiuta a spiegare perché Adobe Brand Visibility ha selezionato l’URL di destinazione per la generazione del prompt.
 
-![Coda di richiesta strategia filtrata dal tentativo di citazione, che mostra una scheda gap di copertura con URL di destinazione e colonna di ragionamento](/help/dashboards/assets/citation-attempt-suggestions.png)
+![Coda della Strategia dei prompt filtrata in base al Tentativo di citazione, con una scheda “lacune di copertura” contenente l’URL di destinazione e la colonna del ragionamento](/help/dashboards/assets/citation-attempt-suggestions.png)

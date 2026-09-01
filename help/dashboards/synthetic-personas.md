@@ -1,72 +1,72 @@
 ---
 title: Utenti tipo sintetici
-description: Scopri come i suggerimenti di Persona sintetica consentono di espandere la Libreria di prompt con prompt che riflettono il modo in cui i diversi segmenti di pubblico interagiscono con le Ricerche IA.
+description: Scopri come i suggerimenti “Utente tipo sintetico” ti aiutano ad ampliare Libreria dei prompt con dei nuovi che riflettono il modo in cui i vari segmenti di pubblico interagiscono con la ricerca IA.
 source-git-commit: bef16c314ff90f929b2510f781d186bcc24299fe
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '434'
-ht-degree: 3%
+ht-degree: 100%
 
 ---
 
 
 # Utenti tipo sintetici
 
-I suggerimenti di Persona sintetica consentono di espandere la libreria dei prompt generando prompt che riflettono il modo in cui i diversi segmenti di pubblico interagiscono con le Ricerche IA.
+I suggerimenti “Utente tipo sintetico” ti aiutano ad ampliare la Libreria dei prompt generandone di nuovi che riflettono il modo in cui i diversi segmenti di pubblico interagiscono con la ricerca IA.
 
-Invece di fare affidamento su utenti tipo predefiniti, Adobe Brand Visibility analizza il pubblico di ricerca esistente per identificare i tipi di utenti che stanno già scoprendo il tuo sito web. Genera quindi dei suggerimenti di Ricerca IA realistici, che verranno probabilmente richiesti da ogni pubblico, per aiutarti a misurare le Presenze dei brand in una gamma più ampia di percorsi di clienti.
+Anziché fare affidamento su utenti tipo predefiniti, Adobe Brand Visibility analizza il pubblico di ricerca esistente per identificare i tipi di utenti che stanno già scoprendo il tuo sito web. Genera quindi dei prompt di ricerca IA realistici, che verranno probabilmente chiesti da ciascun pubblico e che ti aiuteranno a misurare la Presenze del brand in una gamma più ampia di percorsi dei clienti.
 
-## Come funzionano i suggerimenti di Persona sintetica {#how-it-works}
+## Come funzionano i suggerimenti “Utente tipo sintetico” {#how-it-works}
 
-Adobe Brand Visibility genera suggerimenti di Persona sintetica utilizzando un flusso di lavoro in due fasi.
+Adobe Brand Visibility genera suggerimenti “Utente tipo sintetico” mediante un flusso di lavoro in due fasi.
 
-### Identificare gli utenti tipo di pubblico {#identify-audience-personas}
+### Identificazione del pubblico {#identify-audience-personas}
 
-Adobe Brand Visibility analizza i dati di ricerca esistenti per identificare i segmenti di pubblico in base ai tipi di query che portano gli utenti al sito web.
+Adobe Brand Visibility analizza i dati di ricerca esistenti per identificare i segmenti di utenti target in base ai tipi di query che conducono gli utenti al sito web.
 
-Invece di utilizzare utenti tipo predefiniti, la tassonomia del pubblico deriva dai tuoi dati di ricerca, rendendo ogni set di utenti tipo univoco per il tuo marchio. I segmenti di pubblico correlati sono raggruppati in utenti tipo strategici più ampi che rappresentano i tipi di pubblico principali per la tua azienda.
+Anziché utilizzare utenti tipo predefiniti, la tassonomia del pubblico deriva dai tuoi dati di ricerca, rendendo ogni set di utenti tipo univoco per il tuo brand. I segmenti di utenti target correlati sono raggruppati in utenti tipo strategici più generali che rappresentano i tipi di pubblico principali del tuo business.
 
-### Genera suggerimenti di richiesta {#generate-prompt-suggestions}
+### Generazione di suggerimenti di prompt {#generate-prompt-suggestions}
 
-Per ogni utente tipo di pubblico, Adobe Brand Visibility genera prompt che riflettono i tipi di domande che il pubblico potrebbe porre nelle esperienze di ricerca basate sull’intelligenza artificiale.
+Per ogni utente tipo di pubblico, Adobe Brand Visibility genera prompt che riflettono i tipi di domande che saranno probabilmente poste dal pubblico nelle esperienze di ricerca basate sull’IA.
 
-La generazione dei prompt si basa su:
+La generazione dei prompt si basa su quanto segue:
 
-* Persona del pubblico identificata.
-* Contenuto dal sito Web.
-* Informazioni importanti su prodotti e funzionalità.
+* L’utente tipo di pubblico identificato.
+* Contenuti del tuo sito web.
+* Informazioni pertinenti su prodotti e funzionalità.
 
-I prompt generati coprono una varietà di intenti di ricerca, aiutandoti a monitorare come il tuo marchio appare in tutto il percorso del cliente.
+I prompt generati coprono una varietà di intenti di ricerca, aiutandoti a monitorare in che modo il tuo brand viene visualizzato in tutto il percorso del cliente.
 
 ### Copertura dei prompt {#prompt-coverage}
 
-I suggerimenti di Persona sintetica includono prompt tra più intenti dell’utente, tra cui:
+I suggerimenti “Utente tipo sintetico” includono prompt rilevati in più intenti degli utenti, tra cui:
 
 * Pianificazione
-* Informativa
+* Informativo
 * Delega
 * Comparativo
 * Transazionale
 * Istruttivo
 
-Per riflettere il comportamento delle Ricerche IA nel mondo reale, Adobe Brand Visibility genera entrambi:
+Per riflettere il comportamento reale della ricerca IA, Adobe Brand Visibility genera:
 
-* **Richieste senza marchio**, che misurano le prestazioni del tuo marchio quando gli utenti eseguono ricerche per argomento senza menzionare il tuo marchio.
-* **Richieste con marchio**, che misurano il modo in cui i sistemi di intelligenza artificiale descrivono i prodotti e i servizi quando gli utenti fanno esplicito riferimento al brand.
+* **Prompt senza brand**, che misurano le prestazioni del tuo brand quando gli utenti effettuano ricerche per argomento senza menzionarlo.
+* **Prompt con brand**, che misurano il modo in cui i sistemi IA descrivono i tuoi prodotti e servizi quando gli utenti fanno esplicito riferimento al brand.
 
 ## Requisiti {#requirements}
 
-I suggerimenti di Persona sintetica utilizzano i dati di ricerca esistenti per identificare i segmenti di pubblico e generare prompt.
+I suggerimenti “Utente tipo sintetico” utilizzano i tuoi dati di ricerca esistenti per identificare i segmenti di pubblico e generare i prompt.
 
-Per generare suggerimenti di persona sintetica, connetti **Google Search Console** al tuo marchio.
+Per generare suggerimenti “Utente tipo sintetico”, connetti **Google Search Console** al tuo brand.
 
-## Revisione dei suggerimenti di persona sintetica {#review-suggestions}
+## Revisione dei suggerimenti “Utente tipo sintetico” {#review-suggestions}
 
-Passa a **Gestione prompt** > **Strategia prompt** e seleziona il filtro **Personas sintetici**.
+Passa a **Gestione dei prompt** > **Strategia dei prompt** e seleziona il filtro **Utenti tipo sintetici**.
 
-I suggerimenti sono raggruppati per utente tipo di pubblico e includono:
+I suggerimenti sono raggruppati in base all’utente tipo di pubblico e includono:
 
-* Riepilogo che descrive l&#39;opportunità di copertura.
-* L’utente tipo del pubblico rappresentato dai prompt.
+* Un riepilogo che descrive l’opportunità di copertura.
+* L’utente tipo di pubblico rappresentato dai prompt.
 * Uno o più prompt generati.
 * Metadati di supporto, tra cui:
   * Categoria
@@ -76,7 +76,7 @@ I suggerimenti sono raggruppati per utente tipo di pubblico e includono:
   * Indicatore con marchio
   * Ragionamento
 
-I prompt di raggruppamento per persona consentono di comprendere quali segmenti di pubblico sono già coperti e dove può essere utile un monitoraggio aggiuntivo.
+Il raggruppamento dei prompt in base all’utente tipo ti aiutano a capire quali segmenti di utenti target sono già inclusi e dove può essere utile un monitoraggio aggiuntivo.
 
-![Coda di richiesta strategia filtrata da utenti tipo sintetici, con una scheda gap di copertura raggruppata per tipo di pubblico](/help/dashboards/assets/synthetic-personas-suggestions.png)
+![Coda della Strategia dei prompt filtrata in base agli Utenti tipo sintetici, con una scheda “lacune di copertura” raggruppata per utente tipo di pubblico](/help/dashboards/assets/synthetic-personas-suggestions.png)
 

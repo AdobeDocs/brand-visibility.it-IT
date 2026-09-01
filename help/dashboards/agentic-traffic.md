@@ -4,32 +4,26 @@ description: Scopri come utilizzare la dashboard Traffico da IA agentica per sco
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:38:14.233Z'
 TQID: 'https://experienceleague.adobe.com/4pvsCwqZXkX7xOJWqKge6rkJYaAq27cSjLeTxaA4ysM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1253
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
 
 # Traffico da IA agentica {#agentic-traffic}
 
-La dashboard Traffico da IA agentica mostra come gli agenti IA, crawler e chatbot, interagiscono con il tuo sito. Utilizzando questa vista puoi tenere traccia del numero totale di richieste e delle metriche generali relative alle prestazioni. Puoi anche visualizzare la distribuzione del traffico tra mercati, categorie, pagine e agenti. I dati utilizzati da questa dashboard provengono dai registri CDN, pertanto devi configurare l’**inoltro del registro CDN** per visualizzare le metriche. Sono inoltre disponibili filtri personalizzabili per aiutarti a perfezionare i dati visualizzati. Passa a **Traffico agente** e seleziona il sito per il quale desideri visualizzare le informazioni sul traffico agente.
+La dashboard Traffico da IA agentica mostra come gli agenti IA, crawler e chatbot, interagiscono con il tuo sito. Utilizzando questa vista puoi tenere traccia del numero totale di richieste e delle metriche generali relative alle prestazioni. Puoi anche visualizzare la distribuzione del traffico tra mercati, categorie, pagine e agenti. I dati utilizzati da questa dashboard provengono dai registri CDN, pertanto devi configurare l’**inoltro del registro CDN** per visualizzare le metriche. Sono inoltre disponibili filtri personalizzabili per aiutarti a perfezionare i dati visualizzati. Passa a **Traffico da IA agentica** e seleziona il sito di cui vuoi visualizzare gli insight sul traffico da IA agentica.
 
 ![Traffico da IA agentica: selettore siti (esperienza incentrata sul brand)](/help/assets/brand-centric-experience/agentic-traffic-dashboard.png)
 
-Questa pagina descrive quanto segue:
+Questa pagina descrive in dettaglio quanto segue:
 
 * [Filtri](#filters)
 * [Configurazione CDN](#cdn-setup)
@@ -42,9 +36,9 @@ Questa pagina descrive quanto segue:
 
 Senza l’**inoltro del registro CDN**, la dashboard Traffico da IA agentica è vuota. Per visualizzare le interazioni agentiche, devi configurare l’**Inoltro del registro CDN**.
 
-Per aggiungere le informazioni di inoltro del registro CDN, vai a **Gestione marchi** e fai clic sull&#39;etichetta **CDN**.
+Per aggiungere le informazioni di inoltro del registro, passa a **Gestione del brand** e facendo clic sull’etichetta **CDN**.
 
-![Gestione brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 Per informazioni dettagliate sull’inoltro dei registri quando si utilizza una rete CDN gestita dal cliente (BYOCDN), consulta [Panoramica sull’inoltro del registro BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md)
 

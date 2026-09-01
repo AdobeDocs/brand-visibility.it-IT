@@ -1,40 +1,29 @@
 ---
-title: Best practice per Adobe Brand Visibility
+title: Best practices per Adobe Brand Visibility
 description: Scopri le best practice per l’ottimizzazione degli LLM per migliorare la visibilità del brand nella ricerca IA. Insight per il benchmarking e l’ottimizzazione dei contenuti.
 feature: Best Practices, Agentic Traffic, Brand Presence
 autotag-review: '2026-07-15T17:43:32.482Z'
 TQID: 'https://experienceleague.adobe.com/-6jlC0LzPlLvJwhl07pgeT3BDbzeP-K7LrfyhepJ5UA'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: c898dfb2-0885-42fb-b2af-b2d756752646
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1725
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
 
-# Best practice per Adobe Brand Visibility
+# Best practices per Adobe Brand Visibility
 
 L’ottimizzazione per gli LLM, denominata anche GEO (Generative Engine Optimization), AEO (Answer Engine Optimization) o AIO (AI Optimization), è il modo in cui rendi il tuo brand e contenuti visibili, affidabili e reperibili all’interno delle risposte generate dall’IA, tramite ChatGPT, Perplexity, Copilot, Gemini e altri assistenti basati su LLM.
 
-Se la SEO tradizionale ti aiutava a ottenere le prime posizioni nel ranking, l’ottimizzazione LLM ti aiuta a ottenere citazioni e visibilità all’interno dei motori di risposta basati sull’IA. Adobe Brand Visibility consente di misurare e migliorare la visibilità del brand all’interno dei motori di risposta.
+Se la SEO tradizionale ti aiutava a ottenere le prime posizioni nel ranking, l’ottimizzazione LLM ti aiuta a ottenere citazioni e visibilità all’interno dei motori di risposta basati sull’IA. Adobe Brand Visibility ti permette di misurare e migliorare la visibilità del brand all’interno dei motori di risposta.
 
-Questo articolo descrive le best practice per misurare e migliorare la visibilità e l’influenza negli ambienti di ricerca basati sull’intelligenza artificiale con Adobe Brand Visibility.
+Questo articolo descrive le best practice per misurare e migliorare la tua visibilità e influenza negli ambienti di ricerca basati sull’IA grazie ad Adobe Brand Visibility.
 
 * [LLM rispetto a SEO: differenze chiave](#key-differences)
 * [Pianificazione strategica delle campagne](#strategic-campaign-planning)
@@ -104,7 +93,7 @@ L’ottimizzazione all’interno sito migliora i contenuti di proprietà per la 
 
 >[!TIP]
 >
->Adobe Brand Visibility consiglia di ottimizzare le opportunità in loco e fuori sede nel dashboard [Opportunità](/help/dashboards/opportunities-overview.md). Queste opportunità sono specifiche per il tuo sito. Molti di questi suggerimenti possono essere distribuiti direttamente sul sito utilizzando Adobe Brand Visibility.
+>Adobe Brand Visibility suggerisce per te le opportunità di ottimizzazione all’interno e all’esterno del sito nella dashboard [Opportunità](/help/dashboards/opportunities-overview.md). Queste opportunità sono specifiche per il tuo sito. Molti di questi suggerimenti possono essere implementati direttamente sul sito utilizzando Adobe Brand Visibility.
 
 Di seguito sono riportate alcune best practice per l’ottimizzazione:
 
@@ -136,7 +125,7 @@ L’ottimizzazione all’esterno del sito è incentrata sul miglioramento della 
 
 >[!TIP]
 >
->Adobe Brand Visibility consiglia di ottimizzare le opportunità in loco e fuori sede nel dashboard [Opportunità](/help/dashboards/opportunities-overview.md). Queste opportunità sono specifiche per il tuo sito. Molti di questi suggerimenti possono essere distribuiti direttamente sul sito utilizzando Adobe Brand Visibility.
+>Adobe Brand Visibility ti suggerisce le opportunità di ottimizzazione all’interno e all’esterno del sito nella dashboard [Opportunità](/help/dashboards/opportunities-overview.md). Queste opportunità sono specifiche per il tuo sito. Molti di questi suggerimenti possono essere implementati direttamente sul sito utilizzando Adobe Brand Visibility.
 
 
 Principali canali esterni al sito:
@@ -150,7 +139,7 @@ Principali canali esterni al sito:
 Best practice:
 
 * Diversifica la tua presenza esterna al sito.
-* Monitorare le citazioni tramite Adobe Brand Visibility. Vedi [Visualizzazione Visibilità dei brand](/help/dashboards/brand-visibility-overview.md).
+* Monitora le citazioni usando Adobe Brand Visibility. Consulta [la vista Visibilità dei brand](/help/dashboards/brand-visibility-overview.md).
 * Aggiorna i contenuti obsoleti e cerca nuove opportunità di inclusione.
 * Coordinati con PR e team sociali.
 * Garantisci contributi imparziali e informativi.
@@ -159,7 +148,7 @@ L’esecuzione coerente di questi passaggi può migliorare in modo significativo
 
 ## Misurazione della visibilità LLM e tracciamento delle modifiche
 
-Comprendere come il tuo brand appare nelle risposte generate dall’IA è essenziale per l’ottimizzazione degli LLM. Adobe Brand Visibility offre un modo strutturato per misurare la visibilità, valutare le prestazioni e tenere traccia dei miglioramenti nel tempo
+Comprendere come il tuo brand appare nelle risposte generate dall’IA è essenziale per l’ottimizzazione degli LLM. Adobe Brand Visibility offre un modo strutturato per misurare la visibilità, eseguire il benchmarking delle prestazioni e tenere traccia dei miglioramenti nel tempo
 
 Puoi tenere traccia di queste metriche chiave:
 
@@ -168,14 +157,14 @@ Puoi tenere traccia di queste metriche chiave:
 * **Sentiment:** se la menzione del tuo brand è positiva, neutra o negativa.
 * **Posizione:** dove è menzionato il tuo brand nella risposta (ad esempio, primo, secondo o ultimo).
 
-Queste metriche vengono combinano in un punteggio di **visibilità**, che indica quanto sia forte la presenza del tuo brand nelle risposte LLM. Visualizza la [visualizzazione Visibilità dei brand](/help/dashboards/brand-visibility-overview.md).
+Queste metriche vengono combinano in un punteggio di **visibilità**, che indica quanto sia forte la presenza del tuo brand nelle risposte LLM. Consulta [la vista Visibilità dei brand](/help/dashboards/brand-visibility-overview.md).
 
 ### Strategia di tracciamento
 
 Di seguito sono riportati i passaggi da seguire per monitorare l’avanzamento:
 
 1. Effettua il benchmarking della tua visibilità corrente.
-   * Identifica con quale frequenza e dove viene menzionato e citato il tuo marchio e qual è il sentiment in Adobe Brand Visibility. Visualizza la [visualizzazione Visibilità dei brand](/help/dashboards/brand-visibility-overview.md).
+   * Identifica con quale frequenza e dove viene menzionato e citato il tuo brand e qual è il sentiment in Adobe Brand Visibility. Consulta la [vista Visibilità dei brand](/help/dashboards/brand-visibility-overview.md).
    * Analizza i prompt dove appare il brand e dove non appare.
    * Confronta la visibilità rispetto ad altri marchi, inclusa la concorrenza, in **Tracciamento altri** nella [dashboard Configurazione cliente](/help/dashboards/customer-configuration.md).
    * Rivedi la visibilità su piattaforme generate dagli utenti come Reddit, Quora e Wikipedia. Segmenta per piattaforma: ChatGPT, modalità IA di Google e così via
@@ -185,10 +174,10 @@ Di seguito sono riportati i passaggi da seguire per monitorare l’avanzamento:
    * Presta attenzione ai picchi o ai cali nel punteggio di visibilità.
    * Analizza le tendenze del sentiment per comprendere la percezione del brand.
 1. Correla la visibilità con traffico, coinvolgimento e conversioni.
-   * Utilizza le funzioni di attribuzione per collegare i miglioramenti della visibilità a traffico, coinvolgimento e conversioni. Le funzioni di attribuzione di Adobe Brand Visibility consentono di collegare i miglioramenti nelle metriche di visibilità (menzioni, citazioni, sentiment) a risultati di business reali come il traffico del sito, il coinvolgimento degli utenti e le conversioni. Questo il ROI per le tue attività di ottimizzazione.
+   * Utilizza le funzioni di attribuzione per collegare i miglioramenti della visibilità a traffico, coinvolgimento e conversioni. Le funzioni di attribuzione di Adobe Brand Visibility ti aiutano a collegare i miglioramenti delle metriche di visibilità (menzioni, citazioni, sentiment) a risultati di business reali come il traffico sul sito, il coinvolgimento utente e le conversioni. Questo il ROI per le tue attività di ottimizzazione.
    * Tieni traccia delle modifiche nel traffico da IA agentica e da referral per convalidare il ROI dell’ottimizzazione.
 1. Migliora i contenuti
-   * Utilizza il [dashboard Opportunità](/help/dashboards/opportunities-overview.md) di Adobe Brand Visibility per identificare e apportare modifiche immediate al sito consigliate in modo specifico. Consulta [Opportunità](/help/dashboards/opportunities-overview.md), quindi misura i risultati. Rivedi regolarmente la sezione Opportunità e intervieni sui consigli forniti.
+   * Utilizza la [dashboard Opportunità](/help/dashboards/opportunities-overview.md) di Adobe Brand Visibility per individuare e apportare al tuo sito modifiche immediate e appositamente consigliate.Consulta [Opportunità](/help/dashboards/opportunities-overview.md), quindi misura i risultati. Rivedi regolarmente la sezione Opportunità e intervieni sui consigli forniti.
    * Dai priorità alle pagine con visibilità in calo.
    * Aggiorna il tuo sito web e altri contenuti per renderli più pertinenti ai prompt che desideri raggiungere.
    * Aggiungi alle pagine le domande frequenti che rispondono alle domande più frequenti delle persone.

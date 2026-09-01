@@ -1,27 +1,18 @@
 ---
 title: Traffico bloccato da robots.txt
-description: Scopri come Adobe Brand Visibility rileva quando il file robots.txt impedisce agli agenti di IA di accedere al contenuto e come correggerlo.
+description: Scopri come Adobe Brand Visibility rileva quando il file robots.txt impedisce agli agenti IA di accedere ai tuoi contenuti, e come correggerlo.
 feature: Opportunities
 autotag-review: '2026-07-15T18:04:23.113Z'
 TQID: 'https://experienceleague.adobe.com/rk82xEtvYBr47tTNzhC6ZbFw1Bim3Otr-D2ncBWPmwM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 824
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
@@ -41,7 +32,7 @@ Mette subito in evidenza due metriche chiave:
 
 ## Come funziona
 
-Adobe Brand Visibility recupera il file `robots.txt` e verifica le pagine principali rispetto a sei agenti utente principali dell&#39;agente di intelligenza artificiale:
+Adobe Brand Visibility recupera il file `robots.txt` e controlla le tue pagine principali rispetto ai sei maggiori agenti utenti dell’agente IA:
 
 - ClaudeBot
 - GPTBot
@@ -86,9 +77,9 @@ User-agent: GPTBot
 Disallow: /blog/cold-brewing-101
 ```
 
-Una volta aggiornato e ripubblicato il file `robots.txt`, Adobe Brand Visibility rileverà la modifica alla successiva esecuzione del controllo e contrassegnerà il suggerimento come risolto.
+Una volta aggiornato e ripubblicato il file `robots.txt`, Adobe Brand Visibility rileverà il cambiamento alla successiva esecuzione dell’audit e contrassegnerà il suggerimento come risolto.
 
-## Prova nella demo
+## Provalo nella demo
 
 Guarda in azione l’opportunità Traffico bloccato da robots.txt utilizzando l’ambiente demo di Frescopa.
 
@@ -104,7 +95,7 @@ La Generative Engine Optimization richiede che i crawler IA possano accedere e i
 
 Con il blocco generalizzato viene impedito l’accesso a una pagina per tutti i crawler, inclusi i crawler web generali. Il blocco selettivo consente ai crawler generali di accedere alla pagina, ma non ad agenti IA specifici. Questa opportunità segnala solo il blocco selettivo perché rappresenta un’esclusione intenzionale o accidentale degli agenti IA da contenuti altrimenti pubblici, il che è il risultato più actionable.
 
-**Quali agenti di IA controllano Adobe Brand Visibility?**
+**Quali agenti IA controlla Adobe Brand Visibility?**
 
 Adobe Brand Visibility verifica la presenza di ClaudeBot, GPTBot, OAI-SearchBot, OAI-User, PerplexityBot e Perplexity-User.
 
@@ -112,9 +103,9 @@ Adobe Brand Visibility verifica la presenza di ClaudeBot, GPTBot, OAI-SearchBot,
 
 Puoi rivedere ciascuna direttiva segnalata e scegliere se mantenere il blocco intenzionalmente. I suggerimenti ignorati sono conservati nelle varie esecuzioni di audit e non saranno riproposti a meno che il file `robots.txt` non venga modificato e la regola non ricompaia.
 
-**In che modo Adobe Brand Visibility tiene traccia delle modifiche apportate al file robots.txt nel tempo?**
+**Come fa Adobe Brand Visibility a tenere traccia delle modifiche apportate al mio file robots.txt nel tempo?**
 
-Adobe Brand Visibility utilizza l&#39;hashing per tenere traccia del contenuto di `robots.txt` in più esecuzioni. Se una regola di blocco precedentemente risolta ricompare, ad esempio dopo un aggiornamento di `robots.txt`, verrà riproposta come nuovo suggerimento.
+Adobe Brand Visibility utilizza l’hashing per tenere traccia dei contenuti del file `robots.txt` nelle esecuzioni.Se una regola di blocco precedentemente risolta ricompare, ad esempio dopo un aggiornamento di `robots.txt`, verrà riproposta come nuovo suggerimento.
 
 **Come vengono determinate le prime pagine?**
 

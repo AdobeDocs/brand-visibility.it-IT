@@ -1,156 +1,156 @@
 ---
 title: Gestione dei prompt
-description: In Adobe Brand Visibility (precedentemente LLM Optimizer), scopri come utilizzare Gestione dei prompt per definire, organizzare e gestire i prompt utilizzati per misurare la visibilità del brand nelle piattaforme di intelligenza artificiale.
+description: In Adobe Brand Visibility (precedentemente LLM Optimizer), scopri come utilizzare Gestione dei prompt per definire, organizzare e gestire i prompt utilizzati per misurare la visibilità del tuo brand sulle piattaforme IA.
 source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1249'
-ht-degree: 2%
+ht-degree: 100%
 
 ---
 
 
 # Gestione dei prompt {#prompt-management}
 
-Gestione dei prompt consente di definire, organizzare e gestire i prompt utilizzati per misurare la visibilità del brand nelle piattaforme AI.
+La funzione Gestione dei prompt ti consente di definire, organizzare e gestire i prompt utilizzati per misurare la visibilità del tuo brand sulle piattaforme IA.
 
-Gestione dei prompt consente di creare una strategia completa per i prompt, scoprire nuove opportunità di visibilità e gestire la libreria dei prompt utilizzata per monitorare le Presenze dei brand.
+Consente inoltre di creare una strategia completa per i prompt, individuare nuove opportunità di visibilità e gestire la libreria dei prompt utilizzata per monitorare la Presenza del brand.
 
-È lì che si passa dalla scoperta delle opportunità al tracciamento attivo: si esaminano i prompt e gli argomenti suggeriti, quindi si aggiungono quelli importanti nella libreria dei prompt che LLM Optimizer esegue su base periodica per misurare la visibilità del brand nel tempo. A differenza di AI Visibility, che fornisce informazioni immediate dal database dei prompt AI condivisi di Semrush Enterprise AIO, Prompt Management riguarda il set curato di prompt monitorati attivamente dalla tua organizzazione.
+È il punto in cui passi dalla scoperta delle opportunità al loro monitoraggio attivo: esamini i prompt e gli argomenti suggeriti, quindi aggiungi quelli più rilevanti alla libreria dei prompt, che LLM Optimizer esegue su base periodica per misurare la visibilità del brand nel tempo.A differenza di Visibilità IA, che offre insight immediati dal database condiviso dei prompt IA di Semrush Enterprise AIO, Gestione dei prompt riguarda il set curato di prompt monitorati attivamente dalla tua organizzazione.
 
-Utilizza Gestione prompt per: {#use-prompt-management-to}
+Utilizza Gestione dei prompt per: {#use-prompt-management-to}
 
-* Identifica argomenti e conversazioni rilevanti per la tua azienda.
-* Scopri le opportunità per espandere la copertura tempestiva.
-* Crea e perfeziona la tua strategia di richiesta.
-* Gestisci i prompt utilizzati per misurare la visibilità.
-* Monitora la copertura dei prompt tra categorie, intenti e URL tracciati.
+* Identificare argomenti e conversazioni rilevanti per la tua azienda.
+* Scoprire opportunità per ampliare la copertura dei prompt.
+* Creare e perfezionare la strategia dei prompt.
+* Gestire i prompt utilizzati per misurare la visibilità.
+* Monitorare la copertura dei prompt in tutte le categorie, gli intenti e gli URL tracciati.
 
 ## Funzionalità nella gestione dei prompt {#capabilities}
 
 Gestione dei prompt include due funzionalità:
 
-* **Strategia prompt** - Rivedi i prompt e gli argomenti suggeriti provenienti da origini dati attendibili e aggiungi quelli più rilevanti ai prompt che tieni traccia attivamente.
-* **Prompt Library** - Gestisci i prompt monitorati attivamente per il tuo marchio e monitora lo stato e la copertura complessivi della tua strategia di richiesta.
+* **Strategia dei prompt**: rivedi i prompt e gli argomenti suggeriti provenienti da fonti di dati attendibili e aggiungi quelli più rilevanti ai prompt di cui tieni traccia attivamente.
+* **Libreria di prompt**: gestisci i prompt tracciati attivamente per il tuo brand e monitora lo stato generale e la copertura della tua strategia di prompt.
 
 ## Strategia dei prompt {#prompt-strategy}
 
-Prompt Strategy consente di identificare le conversazioni più importanti per l&#39;azienda e scoprire nuove opportunità per aumentare la visibilità.
+La funzione Strategia dei prompt consente di identificare le conversazioni più importanti per l’azienda e scoprire nuove opportunità per ampliare la copertura della visibilità.
 
-Basandosi sui consigli di Semrush, Google Search Console, Synthetic Personas e Citation Attempt, Prompt Strategy mette in evidenza argomenti in cui il vostro marchio ha l&#39;opportunità di migliorare la visibilità e argomenti in cui il vostro marchio già funziona bene. È il punto in cui si esaminano i prompt e gli argomenti suggeriti prima di aggiungerli ai prompt attivamente tracciati nella libreria dei prompt.
+Basandosi sui consigli di Semrush, Google Search Console, Synthetic Personas e Citation Attempt, Strategia dei prompt mette in evidenza gli argomenti in cui il tuo brand ha l’opportunità di migliorare la propria visibilità, nonché quelli in cui questo ottiene già buoni risultati.È il punto in cui rivedi i prompt e gli argomenti suggeriti prima di aggiungerli ai prompt di cui tieni attivamente traccia nella rispettiva libreria.
 
-Utilizza Prompt Strategy (Strategia richiesta) per:
+Utilizza Strategia dei prompt per:
 
-* Scopri nuovi argomenti e conversazioni di cui tenere traccia.
+* Scoprire nuovi argomenti e conversazioni di cui tenere traccia.
 * Identificare le lacune di visibilità e le opportunità emergenti.
-* Comprendere dove i concorrenti stanno guadagnando visibilità.
-* Ampliare la copertura tra i percorsi di clienti rilevanti.
-* Creare una strategia tempestiva più completa.
+* Comprendere dove la concorrenza sta guadagnando visibilità.
+* Ampliare la copertura tra i percorsi cliente rilevanti.
+* Creare una strategia di prompt più completa.
 
-![Coda di suggerimenti per la strategia con spazio di copertura e schede argomenti, filtrabile per origine](/help/dashboards/assets/prompt-management-suggestions-queue.png)
+![Coda di suggerimenti di Strategia dei prompt con lacune di copertura e schede argomenti, filtrabile per fonti](/help/dashboards/assets/prompt-management-suggestions-queue.png)
 
 ### Come funziona {#prompt-strategy-how-it-works}
 
-Prompt Strategy presenta una coda di prompt e argomenti suggeriti, curati da diverse origini dati attendibili. Puoi filtrare la coda per origine in modo da concentrarti su un tipo di suggerimento alla volta, esaminare le richieste di ogni suggerimento e quindi **tenere traccia** di quelli desiderati, aggiungendoli alla libreria dei prompt per un monitoraggio continuo.
+Strategia dei prompt presenta una coda di prompt e argomenti suggeriti selezionati da diverse fonti di dati attendibili.Puoi filtrare la coda in base alla fonte per concentrarti su un tipo di suggerimento alla volta, rivedere i prompt di ciascun consiglio e poi **tenere traccia** di quelli desiderati, aggiungendoli alla Libreria dei prompt per un monitoraggio continuo.
 
-I suggerimenti sono raggruppati in base all’origine. I suggerimenti di Semrush sono inoltre organizzati in categorie strategiche (ad esempio, argomenti già vincenti rispetto alle opportunità di crescita).
+I suggerimenti vengono raggruppati in base alla fonte da cui provengono.I suggerimenti di Semrush sono inoltre organizzati in categorie strategiche (ad esempio, argomenti già vincenti rispetto a opportunità di crescita).
 
-### Sorgenti di suggerimenti {#suggestion-sources}
+### Fonti di suggerimenti {#suggestion-sources}
 
-Prompt Strategy (Strategia prompt) si basa su quattro fonti di suggerimenti (fare clic su ogni origine per ulteriori dettagli):
+Strategia dei prompt si basa su quattro fonti di suggerimenti (fai clic su ciascuna di esse per ulteriori dettagli):
 
 | Origine | Cosa suggerisce |
 |---|---|
-| [**Semrush**](/help/dashboards/semrush-suggestions.md) | Consigli basati sui dati di ricerca di Semrush e dei concorrenti, organizzati in categorie strategiche. |
-| [**Google Search Console**](/help/dashboards/customer-configuration.md#google-console) | Richiedi suggerimenti in base ai dati della console di Google Search. |
-| [**Utenti tipo sintetici**](/help/dashboards/synthetic-personas.md) | Set di prompt che rappresentano utenti tipo diversi. |
-| [**Tentativo di citazione**](/help/dashboards/citation-attempt.md) | Richieste rivolte alle pagine in cui si desidera ottenere le citazioni. |
+| [**Semrush**](/help/dashboards/semrush-suggestions.md) | Consigli basati sui dati di ricerca e della concorrenza di Semrush organizzati in categorie strategiche. |
+| [**Google Search Console**](/help/dashboards/customer-configuration.md#google-console) | Suggerimenti di prompt in base ai dati di Google Search Console. |
+| [**Utenti tipo sintetici**](/help/dashboards/synthetic-personas.md) | Set di prompt che rappresentano utenti tipo di pubblico diversi. |
+| [**Tentativo di citazione**](/help/dashboards/citation-attempt.md) | Prompt mirati alle pagine in cui desideri ottenere le citazioni. |
 
-### Aggiunta di suggerimenti alla libreria {#adding-suggestions}
+### Aggiungere suggerimenti alla libreria {#adding-suggestions}
 
-Per agire su un suggerimento, controlla le richieste o gli argomenti di un suggerimento e scegli **Traccia**. Puoi selezionare prompt specifici per aggiungere o tenere traccia dell’intero consiglio contemporaneamente. Una finestra di dialogo di conferma aggiunge i prompt selezionati alla libreria dei prompt.
+Per agire su un suggerimento, rivedine i prompt o gli argomenti e scegli **Traccia**.Puoi selezionare prompt specifici da aggiungere o tenere traccia dell’intero consiglio in una sola volta.Una finestra di dialogo di conferma aggiunge i prompt selezionati alla Libreria di prompt.
 
-I nuovi prompt aggiunti devono essere elaborati prima che inizino a contribuire alla Presenza dei brand. Per informazioni dettagliate, vedere [Libreria dei prompt](#prompt-library).
+I prompt appena aggiunti devono essere elaborati prima che inizino a contribuire alla Presenza del brand. Per informazioni dettagliate, consulta [Libreria di prompt](#prompt-library).
 
 ## Libreria di prompt {#prompt-library}
 
-La libreria dei prompt è l’area di lavoro centrale per la gestione dei prompt utilizzati per misurare le Presenze dei brand dell’organizzazione. Contiene il set curato di prompt che l’organizzazione monitora attivamente, ovvero i prompt eseguiti su base ricorrente per misurare la visibilità del brand tra le piattaforme di intelligenza artificiale supportate e per monitorare le modifiche nel tempo.
+La libreria di prompt è l’area di lavoro centrale per la gestione dei prompt utilizzati per misurare la presenza del brand della tua organizzazione. Contiene il set curato di prompt monitorati attivamente dalla tua organizzazione: questi prompt vengono eseguiti su base ricorrente per misurare la visibilità del tuo brand nelle piattaforme IA supportate e per tenere traccia di come cambia nel tempo.
 
-Una libreria pronta ben progettata consente di garantire che Presenza dei brand rifletta accuratamente gli argomenti, i percorsi dei clienti e i mercati più importanti per la tua azienda.
+Con una libreria di prompt ben progettata, la presenza del brand rifletterà accuratamente gli argomenti, i percorsi cliente e i mercati più importanti per la tua azienda.
 
-Utilizza la libreria Prompt per:
+Puoi utilizzare la libreria di prompt per:
 
-* Gestisci i prompt utilizzati per misurare la Presenza dei brand.
-* Organizza le richieste per il tracciamento continuo.
-* Cerca, filtra, importa ed esporta i prompt.
-* Monitora lo stato e la copertura della libreria dei prompt.
-* Ampliate la copertura rapida man mano che le vostre priorità aziendali evolvono.
+* gestire i prompt utilizzati per misurare la presenza del brand;
+* organizzare i prompt per il tracciamento continuo;
+* cercare, filtrare, importare ed esportare i prompt;
+* monitorare lo stato e la copertura della libreria di prompt;
+* espandere la copertura dei prompt man mano che le priorità aziendali evolvono.
 
-La libreria Prompt è più efficace se utilizzata insieme alla visibilità AI e alla strategia Prompt. Quando si identificano nuovi argomenti e si aggiungono ulteriori prompt, la Libreria prompt fornisce una copertura sempre più completa delle conversazioni più importanti per la propria attività.
+La libreria di prompt è più efficace se utilizzata insieme alla visibilità IA e alla strategia dei prompt. Quando identifichi nuovi argomenti e aggiungi ulteriori prompt, la libreria di prompt fornisce una copertura sempre più completa delle conversazioni più importanti per la tua azienda.
 
 Per ottenere risultati ottimali:
 
-1. Utilizza **Visibilità AI** per identificare argomenti e opportunità rilevanti.
-1. Utilizza **Strategia prompt** per individuare i prompt consigliati.
-1. Aggiungi i prompt selezionati alla **Libreria dei prompt**.
-1. Utilizza **Presenza dei brand** per monitorare la visibilità nel tempo.
+1. Utilizza **Visibilità IA** per identificare gli argomenti e le opportunità rilevanti.
+1. Utilizza **Strategia dei prompt** per individuare i prompt consigliati.
+1. Aggiungi prompt selezionati alla **libreria di prompt**.
+1. Utilizza la **presenza del brand** per monitorare la visibilità nel tempo.
 
 >[!NOTE]
 >
->Le nuove richieste aggiunte devono essere elaborate prima che inizino a contribuire alle metriche di Presenza dei brand. A seconda delle dimensioni della libreria di prompt, l’operazione può richiedere fino a 24 ore.
+>I nuovi prompt aggiunti devono essere elaborati prima che inizino a contribuire alle metriche di presenza del brand. A seconda delle dimensioni della libreria di prompt, l’operazione può richiedere fino a 24 ore.
 
-## Esperienze con la libreria Prompt {#prompt-library-experiences}
+## Esperienza di libreria di prompt {#prompt-library-experiences}
 
-L’esperienza della libreria dei prompt varia a seconda dell’edizione di Adobe Brand Visibility in uso.
+L’esperienza della libreria di prompt varia a seconda dell’edizione di Adobe Brand Visibility.
 
 ### Libreria di prompt {#prompt-library-paid}
 
-L’esperienza della Libreria di richieste inclusa con Adobe Brand Visibility a pagamento è basata su Semrush Enterprise AIO e funge da area di lavoro centrale per la gestione del set curato di richieste che misurano continuamente la Presenza dei brand.
+L’esperienza della libreria di prompt inclusa con Adobe Brand Visibility (a pagamento) è basata su tecnologia Semrush Enterprise AIO e funge da area di lavoro centrale per la gestione del set curato di prompt che misurano su base continua la presenza del brand.
 
-I prompt vengono visualizzati in un elenco semplice e organizzati utilizzando:
+I prompt vengono visualizzati in un elenco non gerarchico e organizzati per:
 
 * Categoria
 * Sottocategoria
 * Mercato
 * Lingua
 
-La Libreria prompt include indicatori di integrità incorporati per aiutarti a valutare:
+La libreria di prompt include indicatori di integrità incorporati per consentirti di valutare:
 
-* **Con marchio/Senza marchio**: l&#39;equilibrio tra i prompt che menzionano il tuo marchio o i tuoi prodotti (che proteggono la consapevolezza esistente) e quelli che non lo fanno (che ampliano la portata ai tipi di pubblico che non conoscono ancora il tuo marchio). La sezione viene contrassegnata quando la condivisione del marchio si sposta al di fuori di un intervallo valido.
-* **Copertura intento** - le richieste rappresentano i diversi intenti del cliente relativi alla tua attività, pertanto la tua Presenza dei brand riflette l&#39;intero percorso del cliente anziché una singola fase.
-* **Copertura URL agente** - le richieste coprono le pagine del sito visitate maggiormente dai bot di intelligenza artificiale. Se tali pagine non sono rappresentate da alcun prompt, non puoi misurare in che modo l’intelligenza artificiale rappresenta il tuo marchio su di esse.
-* **Consigli strategici**: quando i consigli sono disponibili, è un collegamento alle opportunità che possono rafforzare la libreria. Quando si apre, è necessario chiedere a Strategia di rivedere e aggiungere i prompt consigliati.
+* **Con brand/Senza brand**: l’equilibrio tra i prompt che menzionano il tuo brand o i tuoi prodotti (che proteggono la consapevolezza esistente) e quelli che non lo fanno (che ampliano la portata ai tipi di pubblico che non conoscono ancora il tuo brand). La sezione viene contrassegnata quando la quota del brand non rientra più in un intervallo considerato buono.
+* **Copertura intento**: il livello di rappresentazione dei prompt nei diversi intenti del cliente relativi alla tua attività, pertanto la tua presenza del brand riflette l’intero percorso del cliente anziché una singola fase.
+* **Copertura URL agentica**: il livello di copertura dei prompt nelle pagine del sito visitate maggiormente dai bot di IA. Se tali pagine non sono rappresentate da alcun prompt, non puoi misurare in che modo l’IA rappresenta il tuo brand su di esse.
+* **Consigli strategici**: quando i consigli sono disponibili, è un collegamento più rapido alle opportunità che possono rafforzare la libreria. La sua apertura porta a Strategia dei prompt, dove puoi rivedere e aggiungere i prompt consigliati.
 
-È inoltre possibile effettuare le seguenti operazioni:
+Puoi anche effettuare le seguenti operazioni:
 
 * Cerca e filtra i prompt.
-* Aggiungi richieste per il tracciamento continuo.
-* Importare ed esportare le richieste.
-* Gestire le richieste in mercati e lingue diversi.
+* Aggiungi i prompt per il tracciamento continuo.
+* Importa ed esporta i prompt.
+* Gestisci i prompt in mercati e lingue diversi.
 
-![Visualizza elenco semplice libreria di richieste con riquadri indicatori di integrità, ricerca, filtri e tabella di richieste](/help/dashboards/assets/prompt-management-library-paid.png)
+![Vista con elenco non gerarchico della libreria di prompt con riquadri indicatori di integrità, ricerca, filtri e tabella di prompt](/help/dashboards/assets/prompt-management-library-paid.png)
 
-### Libreria dei prompt (versione di prova) {#prompt-library-trial}
+### Libreria di prompt (versione di prova) {#prompt-library-trial}
 
-L’esperienza di prova fornisce le stesse funzionalità di base della Libreria prompt per la gestione dei prompt utilizzati per misurare le Presenze dei brand.
+L’esperienza della versione di prova fornisce le stesse funzionalità di base per la gestione dei prompt utilizzati per misurare la presenza del brand.
 
-Nell’esperienza di prova:
+Nell’esperienza della versione di prova:
 
-* I prompt sono organizzati per **Argomenti**, con singoli prompt nidificati sotto ogni argomento.
-* Gli utenti creano un argomento e quindi aggiungono prompt all’interno di tale argomento.
-* Ogni prompt visualizza il relativo **Origin** e **Status**.
+* I prompt vengono organizzati per **Argomenti**, con singoli prompt nidificati sotto ogni argomento.
+* Gli utenti creano un argomento e quindi aggiungono prompt al suo interno.
+* Ogni prompt visualizza l’**Origine** e lo **Stato** relativi.
 
-Le restanti funzionalità della libreria Prompt, tra cui indicatori di integrità, consigli strategici, ricerca, filtro, importazione, esportazione e aggiunta di prompt, sono coerenti con l’esperienza a pagamento.
+Le restanti funzionalità della libreria di prompt (inclusi indicatori di integrità, consigli strategici, ricerca, filtro, importazione, esportazione e aggiunta di prompt) sono coerenti con l’esperienza a pagamento.
 
-![Esperienza di prova con la libreria dei prompt con gruppi di argomenti, schede Prompt attivi ed eliminati](/help/dashboards/assets/prompt-management-library-trial.png)
+![Esperienza della versione di prova della libreria di prompt con prompt raggruppati per argomento, schede prompt attivi ed eliminati](/help/dashboards/assets/prompt-management-library-trial.png)
 
 ## Transizione dalla versione di prova a quella avanzata {#transitioning-trial-to-paid}
 
-Quando esegui l’aggiornamento dall’esperienza di prova a un account Adobe Brand Visibility a pagamento, il flusso di lavoro della Prompt Library di base rimane lo stesso. È possibile continuare a gestire i prompt che misurano la Presenza dei brand, beneficiando al contempo di un modello di organizzazione aggiornato basato su Semrush Enterprise AIO.
+Quando esegui l’aggiornamento dall’esperienza della versione di prova a un account Adobe Brand Visibility a pagamento, il flusso di lavoro della libreria di prompt di base rimane lo stesso. Puoi continuare a gestire i prompt che misurano la presenza del brand, beneficiando al contempo di un modello di organizzazione aggiornato basato su Semrush Enterprise AIO.
 
-Le principali differenze sono riassunte di seguito.
+Le principali differenze sono riepilogate di seguito.
 
-| Prova | Avanzato |
+| Versione di prova | Avanzata |
 |---|---|
-| I prompt sono organizzati in **Argomenti**. | I prompt vengono visualizzati in un elenco semplice. |
-| Gli utenti creano un argomento e aggiungono prompt al di sotto di esso. | I prompt sono organizzati utilizzando **Categoria** e **Sottocategoria**. |
-| Nei record delle richieste vengono visualizzati **Origine** e **Stato**. | I record dei prompt includono **Market** e **Language**. |
+| I prompt vengono organizzati per **Argomenti**. | I prompt vengono visualizzati in un elenco on gerarchico. |
+| Gli utenti creano un argomento e aggiungono prompt al di sotto di esso. | I prompt vengono organizzati utilizzando la funzione **Categoria** e **Sottocategoria**. |
+| Nei record dei prompt vengono visualizzati **Origine** e **Stato**. | I record dei prompt includono **Mercato** e **Lingua**. |

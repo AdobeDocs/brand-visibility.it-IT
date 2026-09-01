@@ -1,24 +1,18 @@
 ---
 title: Analisi del sentiment delle citazioni
-description: Scopri come Adobe Brand Visibility analizza gli URL più citati per evidenziare i consigli che migliorano la percezione e la visibilità del tuo marchio nei risultati delle Ricerche IA.
+description: Scopri come Adobe Brand Visibility analizza gli URL più citati per proporre consigli su come migliorare la percezione e la visibilità del tuo brand nei risultati delle ricerche IA.
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
-subfeature_v2:
-  - id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+subfeature_v2: id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1032
-ht-degree: 94%
+ht-degree: 100%
 
 ---
 
@@ -43,7 +37,7 @@ Mette in evidenza quattro metriche chiave:
 
 ## Come funziona
 
-Adobe Brand Visibility identifica gli URL più citati che compaiono nelle risposte generate dall’intelligenza artificiale per i prompt nel set di prompt del dashboard di Presenza dei brand. Analizza le pagine per individuare menzioni del brand, sentiment, share of voice e citazioni AI. Confronta le prestazioni del tuo brand con quelle dei concorrenti del mercato, identifica gli argomenti ricorrenti e genera consigli per risolvere i divari di percezione sulle pagine che hanno più importanza per i sistemi di IA.
+Adobe Brand Visibility identifica gli URL più citati che compaiono nelle risposte generate dall’IA per i prompt presenti nel set di prompt della dashboard della presenza del brand. Analizza le pagine per individuare menzioni del brand, sentiment, share of voice e citazioni AI. Confronta le prestazioni del tuo brand con quelle dei concorrenti del mercato, identifica gli argomenti ricorrenti e genera consigli per risolvere i divari di percezione sulle pagine che hanno più importanza per i sistemi di IA.
 
 Se non vengono rilevati URL citati per i prompt presenti nel set di prompt, questa opportunità non viene visualizzata nella dashboard.
 
@@ -51,7 +45,7 @@ I risultati vengono visualizzati in due schede:**Consigli** e **Prestazioni**.
 
 ## Suggerimenti
 
-Questa scheda mostra i consigli per migliorare la percezione del tuo brand negli URL più citati. I suggerimenti sono organizzati in tre sottoschede: **Suggerimenti correnti**, **Suggerimenti corretti** e **Suggerimenti ignorati**.
+Questa scheda mostra i consigli per migliorare la percezione del tuo brand negli URL più citati. I suggerimenti sono organizzati in tre sottoschede: **Suggerimenti correnti**, **Suggerimenti risolti** e **Suggerimenti ignorati**.
 
 ![Scheda suggerimenti](/help/dashboards/opportunities/assets/cited-sentiment-suggestions.png)
 
@@ -109,7 +103,7 @@ Una tabella di argomenti ricorrenti identificati nelle pagine analizzate, che ri
 
 Facendo clic su **Dettagli** in qualsiasi argomento si apre un riepilogo dell’analisi e le pagine di origine che forniscono un contributo.
 
-## Prova nella demo
+## Provalo nella demo
 
 Guarda in azione l’opportunità Analisi del sentiment delle citazioni utilizzando l’ambiente demo di Frescopa: [Visualizza l’analisi del sentiment delle citazioni nella demo di Frescopa](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
 

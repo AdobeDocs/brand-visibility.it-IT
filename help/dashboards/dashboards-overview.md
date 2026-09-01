@@ -1,33 +1,26 @@
 ---
 title: Panoramica delle dashboard
-description: Questo articolo descrive tutte le dashboard in Adobe Brand Visibility (precedentemente LLM Optimizer). Fai clic su ogni collegamento per ulteriori informazioni sulle relative funzionalità.
+description: Questo articolo descrive tutte le dashboard di Adobe Brand Visibility (in precedenza noto come LLM Optimizer). Fai clic su ciascun collegamento per ulteriori informazioni sulle relative funzionalità.
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 715
-ht-degree: 76%
+ht-degree: 100%
 
 ---
 
 
 # Panoramica delle dashboard
 
-Ti diamo il benvenuto nella panoramica delle dashboard. Le dashboard in Adobe Brand Visibility consentono agli addetti al marketing di tenere traccia di visibilità dei brand e sentiment tra le piattaforme Ricerca IA, identificare opportunità di ottimizzazione e implementare modifiche prescrittive per migliorare le citazioni e le prestazioni.
+Ti diamo il benvenuto nella panoramica delle dashboard. Le dashboard di Adobe Brand Visibility consentono ai marketer di tenere traccia della visibilità del brand e del sentiment nelle piattaforme di ricerca IA, identificare opportunità di ottimizzazione e implementare modifiche prescrittive per migliorare citazioni e prestazioni.
 
-Le visualizzazioni chiave includono Visibilità AI, Gestione prompt, Visibilità dei brand, Agente e Traffico da referral, Ispettore URL, Opportunità, Gestione marchi e Collaboration.
+Le viste chiave includono Visibilità IA, Gestione dei prompt, Visibilità del brand, Traffico da IA agentica e Traffico da referral, Inspector URL, Opportunità, Gestione dei brand e Collaborazione.
 
 <!--
 CARDS
@@ -93,8 +86,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./ai-visibility.md" title="Dashboard di visibilità AI" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="Dashboard di visibilità AI"
+                    <a href="./ai-visibility.md" title="Dashboard di Visibilità IA" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="Dashboard di Visibilità IA"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -102,9 +95,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="Dashboard di visibilità AI">Dashboard di visibilità AI</a>
+                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="Dashboard di Visibilità IA">Dashboard della visibilità IA</a>
                     </p>
-                    <p class="is-size-6">La visibilità AI, basata su Semrush, offre una linea di base immediata e ti consente di vedere la domanda reale del tuo marchio.</p>
+                    <p class="is-size-6">La visibilità IA, con tecnologia Semrush, offre una linea di base immediata e ti consente di analizzare la domanda reale del tuo brand.</p>
                 </div>
                 <a href="./ai-visibility.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Scopri di più</span>
@@ -116,8 +109,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./prompt-management.md" title="Dashboard di gestione dei prompt" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-prompt-strategy.png" alt="Dashboard di gestione dei prompt"
+                    <a href="./prompt-management.md" title="Dashboard di Gestione dei prompt" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-prompt-strategy.png" alt="Dashboard di Gestione dei prompt"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -125,9 +118,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./prompt-management.md" target="_blank" rel="referrer" title="Dashboard di gestione dei prompt">Dashboard di gestione dei prompt</a>
+                        <a href="./prompt-management.md" target="_blank" rel="referrer" title="Dashboard di Gestione dei prompt">Dashboard di Gestione dei prompt</a>
                     </p>
-                    <p class="is-size-6">Il dashboard Strategia prompt consiglia i prompt e il dashboard Libreria prompt consente di gestire i prompt.</p>
+                    <p class="is-size-6">La dashboard Strategia dei prompt consiglia i prompt più utili, mentre la dashboard Libreria di prompt ti permette di gestire i prompt.</p>
                 </div>
                 <a href="./prompt-management.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Scopri di più</span>
@@ -139,8 +132,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./brand-visibility-overview.md" title="Visibilità dei brand dashboard" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="Visibilità dei brand dashboard"
+                    <a href="./brand-visibility-overview.md" title="Dashboard di Visibilità del brand" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="Dashboard di Visibilità del brand"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -148,7 +141,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="Visibilità dei brand dashboard">Visibilità dei brand dashboard</a>
+                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="Dashboard di Visibilità del brand">Dashboard della visibilità del brand</a>
                     </p>
                     <p class="is-size-6">Tiene traccia di come si colloca il tuo brand sulle piattaforme di ricerca LLM, con analisi del sentiment e benchmarking rispetto ad altri brand.</p>
                 </div>
@@ -242,7 +235,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./opportunities-overview.md" target="_blank" rel="referrer" title="Dashboard Opportunità">Dashboard Opportunità</a>
                     </p>
-                    <p class="is-size-6">Rileva e assegna priorità a insight fruibili per migliorare le visibilità del brand e le prestazioni delle citazioni nelle piattaforme di ricerca basate sull’IA</p>
+                    <p class="is-size-6">Rileva e assegna priorità a insight fruibili per migliorare la visibilità del brand e le prestazioni delle citazioni nelle piattaforme di ricerca basate sull’IA</p>
                 </div>
                 <a href="./opportunities-overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Scopri di più</span>
@@ -265,7 +258,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./collaboration.md" target="_blank" rel="referrer" title="Dashboard Collaborazione">Dashboard Collaborazione</a>
                     </p>
-                    <p class="is-size-6">Favorisce il lavoro tra team interfunzionali consentendoti di invitare altre persone in un’area di lavoro condivisa.</p>
+                    <p class="is-size-6">Ti consente di abilitare il lavoro di team interfunzionale permettendoti di invitare i colleghi in uno spazio di lavoro condiviso.</p>
                 </div>
                 <a href="./collaboration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Scopri di più</span>
@@ -286,7 +279,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./customer-configuration.md" target="_blank" rel="referrer" title="Dashboard di gestione dei brand">Dashboard di gestione dei marchi</a>
+                        <a href="./customer-configuration.md" target="_blank" rel="referrer" title="Dashboard di gestione dei brand">Dashboard di gestione dei brand</a>
                     </p>
                     <p class="is-size-6">Consente alle organizzazioni di gestire i brand in Adobe Brand Visibility e configurare CDN e integrazioni.</p>
                 </div>

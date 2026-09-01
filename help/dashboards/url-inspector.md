@@ -4,28 +4,22 @@ description: Scopri come utilizzare l’Inspector URL per analizzare le prestazi
 feature: URL Inspector
 autotag-review: '2026-07-15T18:01:06.691Z'
 TQID: 'https://experienceleague.adobe.com/fD1LpXh53O8SCV-c1VHXr1CxX8UWdUt9rIVk0OA2dro'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: aedaee53-dfb4-4ab4-9d23-fa6188148769
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: aedaee53-dfb4-4ab4-9d23-fa6188148769
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 696
-ht-degree: 97%
+ht-degree: 100%
 
 ---
 
 
 # Inspector URL
 
-L’Inspector URL consente di analizzare le prestazioni a livello di ricerche IA di pagine specifiche nel tuo domini. Combina visibilità, traffico da IA agentica e dati referral a livello di URL per fornire una vista granulare degli URL citati e della frequenza con cui compaiono nelle risposte. Passare a **Ispettore URL** e selezionare il sito per il quale si desidera visualizzare le informazioni.
+L’Inspector URL consente di analizzare le prestazioni a livello di ricerche IA di pagine specifiche nel tuo domini. Combina visibilità, traffico da IA agentica e dati referral a livello di URL per fornire una vista granulare degli URL citati e della frequenza con cui compaiono nelle risposte. Passa a **Inspector URL** e seleziona il sito di cui vuoi visualizzare gli insight.
 
 ![Inspector URL](/help/dashboards/assets/url-insp.png)
 
@@ -58,7 +52,7 @@ Gli indicatori di tendenza per ogni metrica di panoramica mostrano le variazioni
 
 ## I tuoi URL citati
 
-La vista degli URL citati elenca tutti gli URL del tuo brand che sono stati citati nelle risposte generate dall’IA, con le relative metriche. Entrambe le tabelle hanno un campo di ricerca per l’accesso rapido agli argomenti, e puoi personalizzare le metriche visualizzate facendo clic sul pulsante **Configura colonne**. Inoltre, puoi utilizzare l&#39;opzione **Esporta** per scaricare il file .csv della tabella e condividerne gli insight con il tuo team oppure includere la tabella nei rapporti per il management.
+La vista degli URL citati elenca tutti gli URL del tuo brand che sono stati citati nelle risposte generate dall’IA, con le relative metriche. Entrambe le tabelle hanno un campo di ricerca per l’accesso rapido agli argomenti, e puoi personalizzare le metriche visualizzate facendo clic sul pulsante **Configura colonne**. Inoltre, puoi utilizzare l’opzione **Esporta** per scaricare il file .csv della tabella e condividerne gli insight con il tuo team oppure includere la tabella nei rapporti per il management.
 
 <!--![Cited URLs](/help/dashboards/assets/cited-urls.png)-->
 
@@ -74,7 +68,7 @@ Vengono fornite le metriche seguenti:
 
 ## URL di tendenza in competizione per le citazioni
 
-La vista URL di tendenza in competizione per le citazioni evidenzia gli URL esterni attualmente citati nelle risposte rilevanti per il tuo brand, misurando chi sta ottenendo più citazioni nel tuo spazio. La tabella dei dati contiene un campo di ricerca per l’accesso rapido a URL specifici. Inoltre, puoi utilizzare l&#39;opzione **Esporta** per scaricare il file .csv della tabella e condividerne gli insight con il tuo team oppure includere la tabella nei rapporti per il management.
+La vista URL di tendenza in competizione per le citazioni evidenzia gli URL esterni attualmente citati nelle risposte rilevanti per il tuo brand, misurando chi sta ottenendo più citazioni nel tuo spazio. La tabella dei dati contiene un campo di ricerca per l’accesso rapido a URL specifici. Inoltre, puoi utilizzare l’opzione **Esporta** per scaricare il file .csv della tabella e condividerne gli insight con il tuo team oppure includere la tabella nei rapporti per il management.
 
 <!--![Trending URLs competing for Citations](/help/dashboards/assets/trend-url.png)-->
 

@@ -1,44 +1,35 @@
 ---
 title: Inoltro dei registri - Akamai
-description: Scopri come inoltrare i registri CDN da Akamai al bucket S3 di Adobe per la raccolta di dati sul traffico agente in Adobe Brand Visibility.
+description: Scopri come inoltrare i registri CDN da Akamai al bucket S3 di Adobe per la raccolta di dati sul traffico da IA agentica in Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:40:31.728Z'
 TQID: 'https://experienceleague.adobe.com/I-FHVzjiUvTwncGnfR2aAV2lOgtyltvac8aRN5LEQoE'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 624
-ht-degree: 65%
+ht-degree: 100%
 
 ---
 
 
 # Inoltro dei registri: Akamai {#log-forwarding-akamai}
 
-Questa pagina spiega come inoltrare i registri CDN da Akamai al bucket S3 di Adobe per la raccolta dati relativa al traffico da IA agentica. Per effettuare l’onboarding in Adobe Brand Visibility, utilizza la pagina Configurazione CDN di Adobe Brand Visibility. Al termine del processo di onboarding, segui i passaggi descritti in questa pagina per configurare l’inoltro dei registri nel Pannello di controllo di Akamai.
+Questa pagina spiega come inoltrare i registri CDN da Akamai al bucket S3 di Adobe per la raccolta dati relativa al traffico da IA agentica. Per effettuare l’onboarding su Adobe Brand Visibility, utilizzerai la pagina Configurazione della CDN di Adobe Brand Visibility. Al termine del processo di onboarding, segui i passaggi descritti in questa pagina per configurare l’inoltro dei registri nel Pannello di controllo di Akamai.
 
-## Passaggio 1: onboarding in Adobe Brand Visibility {#step-1}
+## Passaggio 1: effettuare l’onboarding su Adobe Brand Visibility {#step-1}
 
 Nella pagina Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vai a **Gestione marchi**.
+1. Passa a **Gestione dei brand**.
 
-1. Fai clic sull&#39;etichetta **CDN**.
+1. Fai clic sull’etichetta **CDN**.
 
-   ![Gestione brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Fai clic su **Inizia**.
 
@@ -62,9 +53,9 @@ Nel pannello di controllo di Akamai [https://control.akamai.com/](https://contro
 
 ## Passaggio 3: scegliere i parametri dei dati {#step-3}
 
-Dopo aver creato il flusso, nel Pannello di controllo di Akamai fare clic su **Avanti** per passare alla scheda **Set di dati**. Segui i passaggi della documentazione ufficiale di Akamai per scegliere i [parametri dei dati](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters). Saranno necessari i seguenti campi dalla configurazione Adobe Brand Visibility:
+Dopo aver creato il flusso, nel pannello di controllo di Akamai fai clic su **Next** (Avanti) per passare alla scheda **Data sets** (Set di dati). Segui i passaggi della documentazione ufficiale di Akamai per scegliere i [parametri dei dati](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters). Dalla configurazione di Adobe Brand Visibility, saranno necessari i seguenti campi:
 
-![Campi di configurazione Adobe Brand Visibility](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
+![Campi di configurazione di Adobe Brand Visibility](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
 
 La mappatura deve essere la seguente:
 
@@ -75,7 +66,7 @@ country -> Paese/Area geografica
 * **Dati di scambio messaggi**
 reqHost -> Host della richiesta
 reqPath -> Percorso della richiesta
-queryStr -> Stringa di query (facoltativo)
+queryStr -> Stringa di query (facoltativa)
 reqMethod -> Metodo di richiesta
 ua -> User-Agent
 statusCode -> Codice di stato HTTP
@@ -87,7 +78,7 @@ timeToFirstByte -> Time to first byte
 
 >[!NOTE]
 >
->Il parametro `queryStr` è facoltativo. È possibile ometterlo se la stringa di query include informazioni PII.
+>Il parametro `queryStr` è facoltativo. Puoi ometterlo se la stringa di query include informazioni PII.
 
 I campi del set di dati Akamai (inclusi gli ID) sono i seguenti:
 
@@ -95,7 +86,7 @@ I campi del set di dati Akamai (inclusi gli ID) sono i seguenti:
 2012, # country -> Paese
 1011, # reqHost -> Host della richiesta
 1013, # reqPath -> Percorso della richiesta
-2009, # queryStr -> Stringa di query (facoltativo)
+2009, # queryStr -> Stringa di query (facoltativa)
 1012, # reqMethod -> Metodo di richiesta
 1017, # ua -> User-Agent
 1008, # statusCode -> Codice di stato HTTP
@@ -109,19 +100,19 @@ Dopo aver creato i flussi di dati e scelto i parametri, devi configurare la dest
 
 1. In **Destinazione**, seleziona **S3**.
 2. In **Nome**, immetti una descrizione leggibile per la destinazione.
-3. In **Bucket**, copia il **Nome bucket** dalla pagina di configurazione di Adobe Brand Visibility.
+3. In **Bucket**, copia il **Nome del bucket** dalla pagina di configurazione di Adobe Brand Visibility.
 
    ![Nome del bucket](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-4. In **Percorso cartella**, copia il **Percorso** dalla pagina di configurazione di Adobe Brand Visibility.
+4. In **Percorso della cartella**, copia il **Percorso** dalla pagina di configurazione di Adobe Brand Visibility.
 
    ![Configurazione del percorso](/help/overview/assets/log-forwarding/akamai/akamai-path-config.png)
 
-5. In **Regione**, copia **Regione** dalla pagina di configurazione di Adobe Brand Visibility.
+5. In **Area geografica**, copia l’**area geografica** dalla pagina di configurazione di Adobe Brand Visibility.
 
    <!--![Region](/help/overview/assets/log-forwarding/common/region.png)-->
 
-6. In **ID chiave di accesso** e **Chiave di accesso segreta**, copiare entrambi i valori dalla pagina di configurazione di Adobe Brand Visibility.
+6. In **ID chiave di accesso** e **Chiave di accesso segreta**, copia entrambi i valori dalla pagina di configurazione di Adobe Brand Visibility.
 
    ![Chiavi di accesso](/help/overview/assets/log-forwarding/common/access-keys.png)
 
@@ -135,7 +126,7 @@ Dopo aver creato i flussi di dati e scelto i parametri, devi configurare la dest
    {%Y}-{%m}-{%d}T{%H}:{%M}:{%S}.000
    ```
 
-   b. Cambia il **suffisso**. Copiare il valore dalla pagina di configurazione di Adobe Brand Visibility in **Suffisso file di registro**.
+   b. Cambia il **suffisso**. Copia il valore dalla pagina di configurazione di Adobe Brand Visibility in **Suffisso file di registro**.
 
 9. Cambia la **frequenza di push**. Copia il valore dalla pagina di configurazione di Adobe Brand Visibility in **Intervallo di registro**.
 

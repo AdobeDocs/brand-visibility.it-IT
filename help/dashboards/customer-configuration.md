@@ -4,26 +4,15 @@ description: Utilizza la configurazione cliente per definire in che modo il tuo 
 feature: Customer Configuration
 autotag-review: '2026-07-15T17:48:20.742Z'
 TQID: 'https://experienceleague.adobe.com/BvaFF-pMzojy1TNZvCQQRbcT5c5AQ75OqjclmDi14Z0'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: c898dfb2-0885-42fb-b2af-b2d756752646
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-  - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: e69d5a42-0217-4ca5-9396-a9a826a170da
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 3966
-ht-degree: 50%
+ht-degree: 100%
 
 ---
 
@@ -32,15 +21,15 @@ ht-degree: 50%
 
 >[!WARNING]
 >
->Questa pagina viene mantenuta solo per riferimento legacy. La configurazione è stata spostata nel dashboard [Gestione marchi](/help/dashboards/brands-management.md).
+>Questa pagina viene mantenuta solo per riferimento precedente. La configurazione è stata spostata nella dashboard [Gestione dei brand](/help/dashboards/brands-management.md).
 
-La dashboard Configurazione cliente è uno strumento potente che fornisce insight sulla visibilità del brand in LLM. Impostando correttamente categorie, argomenti e prompt, puoi assicurarti che il brand sia ben posizionato per essere visualizzato nelle risposte generate da LLM. Grazie a questa configurazione, la piattaforma è in grado di personalizzare gli insight in base al contesto del tuo business, per un’analisi accurata della visibilità, del traffico e delle opportunità.
+La dashboard Configurazione cliente è uno strumento potente che fornisce insight sulla visibilità del brand in LLM. Impostando correttamente categorie, argomenti e prompt, puoi assicurarti che il brand sia ben posizionato per essere visualizzato nelle risposte generate da LLM. Questa configurazione fa sì che la piattaforma possa personalizzare gli insight in base al tuo contesto di business, per un’analisi accurata della visibilità, del traffico e delle opportunità.
 
 La dashboard Configurazione cliente (mostrata di seguito) viene utilizzata se la tua organizzazione utilizza ancora questo tipo di navigazione.
 
 ![Dashboard Configurazione cliente](/help/dashboards/assets/customer-config.png)
 
-Per configurare il modo in cui Adobe Brand Visibility monitora e analizza la presenza dei brand in diversi mercati e scenari competitivi, è possibile accedere alle seguenti schede:
+Per configurare il modo in cui Adobe Brand Visibility monitora e analizza la presenza del brand in diversi mercati e scenari competitivi, devi disporre dell’accesso alle seguenti schede:
 
 * [Prompt](#prompts-brand)
 * [Categorie](#categories)
@@ -48,13 +37,13 @@ Per configurare il modo in cui Adobe Brand Visibility monitora e analizza la pre
 * [Alias del brand](#brand-aliases)
 * [Configurazione CDN](#agentic-cdn)
 * [Google Search Console](#google-console)
-* [Suggerimenti rapidi basati su tentativi di citazione e Traffico da referral](#prompt-suggestions)
+* [Suggerimenti di prompt basati su tentativi di citazione e traffico da referral](#prompt-suggestions)
 
 Se utilizzi l’[esperienza incentrata sul brand](/help/overview/quick-start.md#brand-centric-experience), passa a **Gestione dei brand** per configurare i brand e gli alias dei brand e per definire la concorrenza da monitorare. La funzione **Gestione dei brand** viene utilizzata anche per configurare integrazioni quali Google Search Console, Adobe Analytics e l’inoltro di registri CDN relativi agli URL associati ai brand. A tal fine, fai clic sulle schede corrispondenti: GSC, CDN e così via.
 
-![Gestione dei marchi - navigazione nelle app (esperienza incentrata sul marchio)](/help/assets/brand-centric-experience/llmo-app-shell.png)
+![Gestione dei brand: navigazione nell’app (esperienza incentrata sul brand)](/help/assets/brand-centric-experience/llmo-app-shell.png)
 
-![Gestione dei marchi - panoramica della configurazione (esperienza incentrata sul marchio)](/help/assets/brand-centric-experience/brands-management-configuration.png)
+![Gestione dei brand: panoramica della configurazione (esperienza incentrata sul brand)](/help/assets/brand-centric-experience/brands-management-configuration.png)
 
 >[!IMPORTANT]
 >
@@ -144,11 +133,11 @@ Se selezioni **Altro**, dovrai contattare llmo-now@adobe.com per assistenza.
 
 ## Google Search Console {#google-console}
 
-Adobe Brand Visibility consente di integrare l’account Google Search Console per inserire query di ricerca reali direttamente nell’interfaccia. Facendo emergere query reali da Google Search Console, puoi generare set di prompt basati sul comportamento di ricerca effettivo e sui pattern di individuazione ad alto intento. In questo modo, puoi assegnare priorità ai prompt in base a una domanda comprovata e allineare le attività di ottimizzazione LLM al modo in cui gli utenti eseguono attualmente le ricerche. Inoltre, mantieni il pieno controllo poiché le query non vengono mai aggiunte automaticamente e devono essere selezionate in modo esplicito prima di diventare prompt attivi.
+Adobe Brand Visibility consente di integrare l’account Google Search Console per importare query di ricerca reali direttamente nell’interfaccia. Facendo emergere query reali da Google Search Console, puoi generare set di prompt basati sul comportamento di ricerca effettivo e sui pattern di individuazione ad alto intento. In questo modo, puoi assegnare priorità ai prompt in base a una domanda comprovata e allineare le attività di ottimizzazione LLM al modo in cui gli utenti eseguono attualmente le ricerche. Inoltre, mantieni il pieno controllo poiché le query non vengono mai aggiunte automaticamente e devono essere selezionate in modo esplicito prima di diventare prompt attivi.
 
 ### Come funziona {#how-it-works}
 
-La cosa principale da ricordare sull&#39;integrazione tra Adobe Brand Visibility e Google Search Console è la seguente: invece di indovinare manualmente cosa i clienti potrebbero chiedere a un assistente AI, esaminiamo cosa stanno già cercando **e trasformiamo le query reali in prompt naturali e conversazionali.** Questo processo di transizione dalle query di ricerca ai prompt per l’IA è esemplificato nel diagramma seguente.
+L’aspetto principale da tenere presente sull’integrazione tra Adobe Brand Visibility e Google Search Console è il seguente: invece di indovinare manualmente ciò chela clientela potrebbe chiedere a un assistente IA, esaminiamo le loro **ricerche attuali** e trasformiamo le query reali in prompt naturali e conversazionali. Questo processo di transizione dalle query di ricerca ai prompt per l’IA è esemplificato nel diagramma seguente.
 
 ![Flusso del processo](/help/dashboards/assets/diagram-flow.png)
 
@@ -164,7 +153,7 @@ Ogni query viene analizzata per il suo significato semantico (ciò che l’utent
 
 #### Passaggio 3: raggruppare in categorie e argomenti {#gsc-three}
 
-Le query correlate vengono raggruppate automaticamente in **categorie** (temi di business generali) e **argomenti** (sottoargomenti specifici all’interno di ogni categoria). Il sistema assegna priorità alle categorie già configurate nella configurazione di Adobe Brand Visibility. Inoltre, può anche far emergere nuove categorie che i dati di ricerca rivelano ma che non sono ancora monitorate. Il diagramma seguente è un esempio di categorie e argomenti per un brand operante nel settore dell’arredamento:
+Le query correlate vengono raggruppate automaticamente in **categorie** (temi di business generali) e **argomenti** (sottoargomenti specifici all’interno di ogni categoria). Il sistema assegna priorità alle categorie già impostate nella configurazione di Adobe Brand Visibility. Inoltre, può anche far emergere nuove categorie che i dati di ricerca rivelano ma che non sono ancora monitorate. Il diagramma seguente è un esempio di categorie e argomenti per un brand operante nel settore dell’arredamento:
 
 ![Brand di arredamento](/help/dashboards/assets/diagram-example.png)
 
@@ -189,11 +178,11 @@ Prima della consegna, ogni prompt viene sottoposto a diversi controlli di qualit
 * Qualità del linguaggio: elimina le frasi robotiche in modo che i messaggi risultino naturali.
 * Controlli di coerenza: convalidano le date, rimuovono le frasi superflue e garantiscono una lunghezza concisa.
 
-Inoltre, a ogni prompt vengono assegnati tag con la categoria, l’argomento, il tipo di intento e la classificazione branded/unbranded, pronti per essere monitorati da Adobe Brand Visibility.
+Inoltre, ogni prompt viene taggato con categoria, argomento, tipo di intento e classificazione con o senza brand propri, affinché Adobe Brand Visibility avvii il monitoraggio.
 
 #### Anatomia del prompt {#prompt-anatomy}
 
-Al termine della procedura, ogni richiesta inviata a Adobe Brand Visibility presenta i seguenti attributi:
+Una volta completato il processo precedente, ogni prompt inviato a Adobe Brand Visibility presenta i seguenti attributi:
 
 | Campo | Descrizione |
 |---------|----------|
@@ -206,26 +195,26 @@ Al termine della procedura, ogni richiesta inviata a Adobe Brand Visibility pres
 
 ### Procedura di utilizzo {#how-to-use}
 
-Segui i passaggi descritti di seguito per integrare e utilizzare le query della console di Google Search con Adobe Brand Visibility.
+Segui i passaggi presentati di seguito per integrare e utilizzare le query di Google Search Console con Adobe Brand Visibility.
 
 #### Connessione della Google Search Console {#connect-console}
 
 Prima di utilizzare questa funzionalità, integra il tuo account Google Search Console con LLM Optimizer.
 
-1. Apri **Gestione marchi** e fai clic sull&#39;etichetta **GSC** del brand a cui desideri connetterti.
+1. Apri **Gestione dei brand** e fai clic sull’etichetta **GSC** del brand a cui desideri connetterti.
 
-   ![Gestione dei marchi con etichetta SGC su una carta del marchio](/help/dashboards/assets/brands-management-gsc-label.png)
+   ![Gestione dei brand con etichetta GSC su una scheda del brand](/help/dashboards/assets/brands-management-gsc-label.png)
 
-   Verrà aperta l&#39;integrazione della console Google Search nella scheda **Console Google Search**.
+   Viene aperta l’integrazione della console Google Search nella scheda **Google Search Console**.
 
-   ![Scheda Console di Google Search in Gestione marchi](/help/dashboards/assets/google-console.png)
+   ![Scheda Google Search Console in Gestione dei brand](/help/dashboards/assets/google-console.png)
 
-1. Fare clic su **Connetti account**.
+1. Fai clic su **Connetti account**.
 1. Accedi con un account Google che disponga dell’accesso alla proprietà di Search Console desiderata.
    ![Account Google](/help/dashboards/assets/google-account.png)
 1. Seleziona la proprietà che desideri collegare.
    ![Proprietà di Console](/help/dashboards/assets/console-property.png)
-1. Al termine della connessione, Adobe Brand Visibility inizia a recuperare le query di ricerca rilevanti.
+1. Una volta completata la connessione, Adobe Brand Visibility inizia a recuperare le query di ricerca pertinenti.
    ![Recupero dei dati](/help/dashboards/assets/console-complete.png)
 
 #### Query di revisione e ricerca {#search-query}
@@ -263,7 +252,7 @@ Il nostro obiettivo è quello di fornire set di prompt che soddisfino gli obiett
 
 D: Quanto tempo dopo la connessione a Google Search Console visualizzerò i prompt provenienti da Google Search Console?
 
-I prompt sono in genere disponibili **entro poche ore** dopo l’attivazione della connessione a Google Search Console. La pipeline estrae automaticamente i dati di ricerca, li elabora attraverso i passaggi di generazione e controllo della qualità e distribuisce il prompt finale impostato su Adobe Brand Visibility.
+I prompt sono in genere disponibili **entro poche ore** dopo l’attivazione della connessione a Google Search Console. La pipeline estrae automaticamente i dati di ricerca, li elabora attraverso i passaggi di generazione e controllo qualità e invia il set di prompt finale a Adobe Brand Visibility.
 
 D: Chi può connettersi a Google Search Console?
 
@@ -277,121 +266,121 @@ D: Una volta aggiunti i prompt di Google Search Console al mio elenco di prompt,
 
 I dati sulla presenza del brand per i prompt aggiunti di recente verranno visualizzati durante il successivo aggiornamento dei dati pianificato, che in genere viene eseguito all’inizio di ogni settimana. A seconda del momento in cui si aggiungono i prompt, è possibile che i risultati vengano visualizzati entro pochi giorni.
 
-## Suggerimenti rapidi basati su tentativi di citazione e Traffico da referral {#prompt-suggestions}
+## Suggerimenti di prompt basati su tentativi di citazione e traffico da referral {#prompt-suggestions}
 
-Invece di indovinare quali prompt hanno importanza, **Suggerimenti prompt** partono da quali agenti e utenti di IA stanno già accedendo o sono a cui si fa riferimento sul tuo sito.
+I **Suggerimenti di prompt** non sono basati su supposizioni, ma sui contenuti del tuo siti a cui gli agenti IA e gli utenti accedono già o verso i quali vengono indirizzati.
 
-Adobe Brand Visibility analizza i dati CDN per identificare le pagine a cui gli agenti di IA accedono già in modo coerente (tentativi di citazione) e a cui gli utenti fanno riferimento (traffico da referral LLM). Successivamente, genera automaticamente suggerimenti di prompt in base alle lacune nella copertura dei prompt corrente. Invece di indovinare quali URL assegnare la priorità e quali prompt creare, il flusso di lavoro inizia da veri e propri segnali di traffico: pagine a cui gli agenti stanno già cercando di accedere e che poi definiscono il tipo di prompt utente a cui dovrebbero rispondere tali pagine.
+Adobe Brand Visibility analizza i dati CDN per individuare le pagine a cui gli agenti IA accedono già regolarmente (tentativi di citazione) e a cui indirizzano gli utenti (traffico da referral LLM). Quindi, genera in automatico dei suggerimenti di prompt per colmare le lacune rilevate negli argomenti coperti dai tuoi prompt attuali. La scelta degli URL a cui assegnare la priorità e dei prompt da creare non è casuale. Il flusso di lavoro inizia infatti da segnali di traffico reali (dalle pagine a cui gli agenti IA accedono già), per poi definire il tipo di richieste degli utenti a cui devono rispondere tali pagine.
 
-Quando gli agenti AI accedono già in modo coerente a una pagina, la domanda non è come far sì che gli agenti sappiano della pagina, ma a quali domande il contenuto della pagina potrebbe rispondere. Senza i prompt configurati per queste pagine, non hai alcuna visibilità su come il tuo brand viene visualizzato nelle risposte AI sugli argomenti più importanti. Suggerimenti prompt da Agentic Traffic (Traffico agente) consente di colmare questo gap e iniziare a monitorare e migliorare la visibilità dei brand delle pagine in cui gli agenti sono già più attivi.
+Se gli agenti IA accedono già regolarmente a una pagina, la questione non è come far sì che gli agenti sappiano della pagina, ma a quali domande deve rispondere il contenuto della pagina. Senza prompt configurati per tali pagine, non hai alcuna visibilità su come il tuo brand viene riportato nelle risposte IA in merito agli argomenti più importanti. Suggerimenti di prompt da traffico da IA agentica consente di colmare questa lacuna e iniziare a tenere traccia e migliorare la visibilità del brand per le pagine in cui gli agenti sono già più attivi.
 
 >[!NOTE]
 >
-> Nella [esperienza incentrata sul marchio](/help/overview/quick-start.md#brand-centric-experience), i suggerimenti dei prompt vengono visualizzati nella sezione **Gestione dei prompt**.
+> Nell’[esperienza incentrata sul brand](/help/overview/quick-start.md#brand-centric-experience), i suggerimenti di prompt vengono visualizzati nella sezione **Gestione dei prompt**.
 
 ### Come funziona {#prompt-suggestions-how-it-works}
 
-Il flusso di lavoro Suggerimenti prompt viene eseguito in quattro passaggi, trasformando i segnali di traffico CDN in suggerimenti di prompt pronti per la configurazione. Ogni passaggio si basa su quello precedente: partendo da pagine in cui l’attività dell’agente IA è già stata dimostrata, comprendendo a cosa servono tali pagine, verificando ciò che è già coperto e generando prompt specifici, fondati e pronti per la pubblicazione.
+Il flusso di lavoro Suggerimenti di prompt viene eseguito in quattro passaggi, trasformando i segnali di traffico CDN in suggerimenti di prompt pronti per essere configurati. Ogni passaggio si basa su quello precedente: partendo da pagine in cui l’attività dell’agente IA è già stata dimostrata, si comprende l’argomento di tali pagine, si verifica cosa è già stato trattato e si generano prompt specifici, fondati e pronti per la pubblicazione.
 
-![Suggerimenti dal flusso di lavoro Traffico agente](/help/dashboards/assets/prompt-suggestions-workflow.png)
+![Flusso di lavoro Suggerimenti di prompt dal traffico da IA agentica](/help/dashboards/assets/prompt-suggestions-workflow.png)
 
-#### Passaggio 1 — Identificare le pagine a segnale elevato dal traffico agente {#prompt-suggestions-step-1}
+#### Passaggio 1: identificare le pagine con segnale elevato dal traffico da IA agentica {#prompt-suggestions-step-1}
 
-La pipeline inizia identificando le pagine del sito con cui i sistemi di intelligenza artificiale sono già attivamente coinvolti, utilizzando due segnali provenienti dai dati CDN: con quale frequenza i sistemi di intelligenza artificiale accedono alle pagine come origine e rispondono a domande reali degli utenti; e se tali pagine stanno già spingendo utenti reali verso il sito dalle risposte generate dall’intelligenza artificiale.
+La pipeline inizia identificando le pagine del tuo sito con cui i sistemi IA interagiscono già attivamente, utilizzando due segnali provenienti dai dati CDN: con quale frequenza i sistemi IA accedono alle pagine come origine per rispondere alle domande degli utenti reali; e se tali pagine stanno già indirizzando gli utenti reali verso il tuo sito a partire dalle risposte generate dall’IA.
 
-* **Tentativi**: il modo in cui i sistemi di intelligenza artificiale accedono a una pagina come potenziale origine durante la risposta alle domande dell&#39;utente. La pipeline cerca le pagine che mostrano un’attività coerente per i tentativi di citazione, settimana per settimana, fornendo un’immagine più olistica di interesse rispetto a un singolo punto nel tempo.
-* **traffico da referral LLM**: istanze in cui un utente ha fatto clic da una risposta generata da IA per passare all&#39;URL. La pipeline si concentra sui dati di riferimento più recenti e assegna priorità alle pagine con il maggior volume di visite guidate dall’intelligenza artificiale, garantendo che i suggerimenti si fondino su modelli di consigli di intelligenza artificiale attuali e collaudati.
+* **Tentativi di citazione:** il modo in cui i sistemi IA accedono a una pagina come potenziale origine durante la risposta alle domande dell’utente. La pipeline cerca le pagine che mostrano un’attività coerente di tentativi di citazione, su base settimanale, fornendo un’immagine più olistica dell’interesse rispetto a un singolo punto nel tempo.
+* **Traffico da referral LLM:** istanze in cui un utente ha fatto clic sa una risposta generata dall’IA per accedere all’URL. La pipeline si concentra sui dati da referral più recenti e assegna priorità alle pagine con il maggior volume di visite basate sull’IA, garantendo che i suggerimenti si basino su pattern di consigli IA attuali e comprovati.
 
 | Segnale | Significato |
 |--------|---------------|
-| Solo tentativi di citazione | Gli agenti accedono regolarmente a questa pagina come potenziale sorgente |
-| Solo traffico da referral LLM | Gli agenti stanno inviando attivamente gli utenti a questa pagina |
-| Entrambi | Gli agenti vi accedono e gli utenti fanno clic — il target con la massima affidabilità |
+| Solo tentativi di citazione | Gli agenti accedono in modo coerente a questa pagina come potenziale origine |
+| Solo traffico da referral LLM | Gli agenti stanno indirizzando attivamente gli utenti a questa pagina |
+| Entrambi | Gli agenti accedono e gli utenti fanno clic: il target con la massima attendibilità |
 
-Una pagina può essere qualificata tramite segnale o entrambi. Le pagine che mostrano entrambi i segnali rappresentano i target con la massima affidabilità per la generazione immediata.
+Una pagina può essere qualificata tramite uno dei segnali o entrambi. Le pagine che mostrano entrambi i segnali rappresentano i target con la massima attendibilità per la generazione di prompt.
 
-#### Passaggio 2 — Analizzare il contenuto e le finalità della pagina {#prompt-suggestions-step-2}
+#### Passaggio 2: analizzare il contenuto e l’intento della pagina {#prompt-suggestions-step-2}
 
-Per ogni pagina qualificata, la pipeline legge il contenuto della pagina e:
+Per ciascuna pagina idonea, la pipeline legge il contenuto della pagina e:
 
-* **Riepiloga** il documento in una descrizione concisa e basata sui fatti che diventa la base di tutto ciò che segue.
-* **Classifica** il tipo di pagina, che si tratti di un prodotto, una risorsa, un supporto o un hub.
-* Identifica l&#39;**intento di percorso primario**, ovvero il tipo di domanda a cui la pagina è meglio posizionata per rispondere, ad esempio informativa, istruttiva, comparativa o transazionale.
+* **Riepiloga** il contenuto in una descrizione concisa e basata sui fatti che diventa la base di tutto ciò che segue.
+* **Classifica** il tipo di pagina, che si tratti di prodotto, risorsa, supporto o hub.
+* Identifica l’**intento principale del percorso**: il tipo di domanda a cui la pagina è più indicata per rispondere, come ad esempio informativa, istruttiva, comparativa o transazionale.
 
-Le due classificazioni funzionano insieme. Ad esempio, i prompt generati da una pagina di supporto come una guida alla configurazione o un tutorial hanno più probabilità di essere rilevanti per un utente tipo esistente rispetto a un nuovo pubblico.
+Le due classificazioni funzionano insieme. Ad esempio, i prompt generati da una pagina di supporto come una guida alla configurazione o un tutorial, hanno maggiori probabilità di risultare pertinenti per un utente esistente piuttosto che per un nuovo pubblico.
 
-#### Passaggio 3 — Controllare la copertura del prompt esistente {#prompt-suggestions-step-3}
+#### Passaggio 3: controllare la copertura del prompt esistente {#prompt-suggestions-step-3}
 
-Prima di generare qualsiasi nuova pagina, la pipeline controlla se ogni pagina qualificata è già coperta da prompt configurati nel tuo account Adobe Brand Visibility, in esecuzione in due passaggi:
+Prima di generare qualcosa di nuovo, la pipeline controlla se ciascuna pagina idonea è già coperta da prompt configurati nel tuo account Adobe Brand Visibility, eseguendo due passaggi:
 
-1. Scansione per similarità semantica che identifica rapidamente i prompt candidati provenienti dalla libreria di prompt esistente che sono potenzialmente correlati alla pagina.
-2. Una revisione basata su LLM che valuta l’allineamento di ciascun candidato al prompt con il contenuto della pagina, non solo se è correlato a livello topico, ma anche se copre l’aspetto della pagina.
+1. Una scansione per somiglianza semantica che individua rapidamente, all’interno della tua libreria di prompt esistente, i prompt candidati potenzialmente pertinenti alla pagina.
+2. Una revisione basata su LLM che valuta il livello di allineamento di ciascun prompt candidato con il contenuto della pagina, non solo se è correlato a livello topico, ma anche se copre l’argomento trattato nella pagina.
 
-Una pagina è considerata coperta se almeno un prompt esistente soddisfa tale soglia. Le pagine che non presentano una corrispondenza adeguata vengono identificate come spazi vuoti e passano al passaggio 4.
+Una pagina è considerata coperta se almeno un prompt esistente soddisfa tale soglia. Le pagine che non presentano una corrispondenza adeguata vengono identificate come lacune e passano al passaggio 4.
 
-#### Passaggio 4: generazione, controllo qualità e richiesta di classificazione per URL {#prompt-suggestions-step-4}
+#### Passaggio 4: generare, controllare la qualità e ranking dei prompt per URL {#prompt-suggestions-step-4}
 
 ![Generazione dei prompt e controllo qualità](/help/dashboards/assets/prompt-suggestions-generation.png)
 
-Per ogni pagina vuota, la pipeline genera prompt dal suono naturale e basati sulla descrizione del contenuto della pagina. Inizia con l&#39;identificare i personaggi rilevanti — qualcuno che realisticamente farebbe domande a cui questa pagina risponde e costruisce uno scenario realistico intorno a quell&#39;individuo prima di generare i candidati prompt.
+Per ciascuna pagina con lacune, la pipeline genera prompt dal suono naturale e basati sulla contenuto della pagina. Inizia con l’identificare gli utenti tipo pertinenti: qualcuno che realisticamente potrebbe porre domande a cui questa pagina risponde e crea uno scenario realistico intorno all’utente tipo prima di generare i prompt candidati.
 
-Ogni prompt viene sottoposto a un controllo automatico della qualità suddiviso in tre dimensioni:
+Ogni prompt viene sottoposto a una revisione automatica della qualità basata su tre dimensioni:
 
-* Indica se la pagina è **specifica** anziché una domanda generica che può essere applicata a qualsiasi pagina della categoria.
-* Indica se la pagina è **messa a terra** nel contenuto effettivo.
-* Indica se può sembrare qualcosa che un **utente reale** digiterebbe in uno strumento di intelligenza artificiale come ChatGPT.
+* Se è **specifico** per questa pagina anziché una domanda generica che può essere applicata a qualsiasi pagina della categoria.
+* Se è **basato** sul contenuto effettivo della pagina.
+* Se può sembrare qualcosa che un **utente reale** digiterebbe in uno strumento IA come ChatGPT.
 
-I prompt che non superano questa revisione vengono riscritti con un feedback specifico e riesaminati. Se ancora non passano, cadono.
+I prompt che non superano questa revisione vengono riscritti con un feedback specifico e riesaminati. Se non superano la revisione, vengono eliminati.
 
-Il passaggio finale è un controllo di diversità, le richieste tra URL troppo simili tra loro vengono eliminate dall’elenco finale. Ogni prompt viene contrassegnato con l&#39;argomento e la categoria preconfigurati e include un campo di ragionamento che spiega perché l&#39;URL di origine è stato oggetto di targeting in base ai segnali di tentativo di citazione e di traffico da referral. Ai prompt viene inoltre assegnata una classificazione di priorità che consente di sapere su quali suggerimenti agire per primi; una priorità più elevata significa un segnale di IA combinato più forte proveniente dall’URL sorgente. I prompt sono quindi pronti per essere esaminati nella scheda **Suggerimenti prompt** della dashboard Configurazione cliente.
+Il passaggio finale è un controllo di diversità, i prompt presenti in URL troppo simili tra loro vengono eliminati dall’elenco finale. Ciascun prompt viene taggato con l’argomento e la categoria preconfigurati e include un campo di ragionamento che spiega perché l’URL di origine è stato oggetto di targeting in base ai segnali di tentativo di citazione e di traffico da referral. Ai prompt viene inoltre assegnato un ranking di priorità che ti consente di sapere su quali suggerimenti agire per primi; una priorità più elevata indica un segnale IA combinato più efficace proveniente dall’URL di origine. I prompt sono quindi pronti per la revisione nella scheda **Suggerimenti di prompt** della dashboard Configurazione cliente.
 
 ### Procedura di utilizzo {#prompt-suggestions-how-to-use}
 
-1. Apri il dashboard **Configurazione cliente** e passa alla scheda **Suggerimenti prompt**.
-1. Utilizza il filtro **Source** per selezionare **Tentativo di citazione** per visualizzare i suggerimenti generati dal traffico agente.
-1. Rivedi le colonne **Motivazione** e **Priorità** per valutare ogni suggerimento.
+1. Apri la dashboard **Configurazione cliente** e passa alla scheda **Suggerimenti di prompt**.
+1. Utilizza il filtro **Origine** per selezionare **Tentativi di citazione** per visualizzare i suggerimenti generati dal traffico da IA agentica.
+1. Rivedi le colonne **Ragionamento** e **Priorità** per valutare ciascun suggerimento.
 1. Seleziona i prompt da aggiungere e fai clic su **Aggiungi selezione** per aggiungerli ai prompt configurati.
 
-![Scheda Suggerimenti richiesta con filtro di origine Tentativo di citazione](/help/dashboards/assets/prompt-suggestions-citation-attempt.png)
+![Scheda Suggerimenti di prompt con filtro di origine Tentativi di citazione](/help/dashboards/assets/prompt-suggestions-citation-attempt.png)
 
 ![Aggiungi suggerimenti prompt selezionati](/help/dashboards/assets/prompt-suggestions-add-selection.png)
 
 ### Domande frequenti {#prompt-suggestions-faq}
 
-D: La mia organizzazione ha bisogno di una configurazione aggiuntiva per utilizzare questa funzione?
+D. La mia organizzazione ha bisogno di una configurazione aggiuntiva per utilizzare questa funzione?
 
-Questa funzione si basa sui dati di registro CDN. Se hai già abilitato [l&#39;inoltro del registro CDN](#cdn-configuration), non è necessaria alcuna configurazione aggiuntiva. Senza i registri CDN, i dati relativi ai tentativi di citazione o al traffico da referral non saranno disponibili per l’analisi.
+Questa funzione si basa sui dati di registro CDN. Se hai già abilitato l’[inoltro del registro CDN](#cdn-configuration), non è necessaria alcuna configurazione aggiuntiva. Senza i registri CDN, i dati relativi ai tentativi di citazione o al traffico da referral non saranno disponibili per l’analisi.
 
-D: Perché un URL specifico non viene visualizzato nei suggerimenti?
+D. Perché nei suggerimenti non viene visualizzato un URL specifico?
 
-Ci sono alcuni motivi comuni. La pagina potrebbe non avere ancora un’attività di recupero di IA coerente o un traffico da referral significativo; senza uno di questi segnali, non entra nella pipeline. Potrebbe già essere coperta da un prompt configurato esistente poiché la pipeline genera solo suggerimenti per spazi vuoti reali. Oppure il tipo di pagina potrebbe non essere idoneo per la generazione di prompt.
+Esistono alcuni motivi comuni. La pagina potrebbe non disporre ancora di un’attività di recupero IA coerente o un traffico da referral significativo; senza uno di questi segnali, non viene inserita nella pipeline. Potrebbe già essere coperta da un prompt configurato esistente, poiché la pipeline genera solo suggerimenti per lacune reali. Oppure il tipo di pagina potrebbe non essere idoneo per la generazione di prompt.
 
-D: I suggerimenti possono cambiare nel tempo?
+D. I suggerimenti possono cambiare nel tempo?
 
-Sì. La pipeline viene eseguita periodicamente quando diventano disponibili nuovi dati CDN. Man mano che il comportamento di utente e agente si evolve (quali pagine vengono accessibili, con quale frequenza e quali sono i fattori che determinano il traffico da referral), i suggerimenti riflettono tali modifiche. Le pagine che prima non erano a segnale elevato potrebbero qualificarsi nelle esecuzioni future e le lacune esistenti che sono state corrette non genereranno più nuovi suggerimenti.
+Sì. La pipeline viene eseguita periodicamente quando diventano disponibili nuovi dati CDN. Man mano che il comportamento di utente e agente si evolve (quali pagine vengono accessibili, con quale frequenza e quali sono i fattori che determinano il traffico da referral), i suggerimenti riflettono tali modifiche. Le pagine che prima non presentavano un segnale elevato potrebbero essere idonee nelle esecuzioni future e le lacune esistenti che sono state corrette non genereranno più nuovi suggerimenti.
 
-D: perché trovo URL che non mi aspettavo nei suggerimenti?
+D. Perché nei suggerimenti sono visualizzati URL non previsti?
 
-Gli URL visualizzati si basano interamente sul comportamento degli agenti osservati, pagine a cui i sistemi di intelligenza artificiale accedono regolarmente o alle quali indirizzano gli utenti, indipendentemente da quanto siano prominenti nella strategia dei contenuti. In alcuni casi, potrebbero essere pagine che non hai mai considerato importanti, ma per le quali l’intelligenza artificiale ha ripetutamente raggiunto. Se nei suggerimenti viene visualizzato un URL, è perché i dati lo supportano. Sei sempre libero di ignorare i suggerimenti che non si adattano alla tua strategia, ma i dati dietro ogni suggerimento si basano su una vera attività di intelligenza artificiale.
+Gli URL visualizzati si basano interamente sul comportamento degli agenti osservati: pagine a cui i sistemi IA accedono regolarmente o verso le quali indirizzano gli utenti, indipendentemente da quanto siano prominenti nella strategia dei contenuti. In alcuni casi, potrebbero essere pagine che non hai mai considerato importanti, ma a cui l’IA ha fatto ripetutamente riferimento. Se nei suggerimenti viene visualizzato un URL, è perché i dati lo supportano. Puoi sempre ignorare i suggerimenti che non si adattano alla tua strategia, ma i dati dietro ciascun suggerimento si basano su attività reali dell’IA.
 
-D: Cosa significa il campo di ragionamento?
+D. Cosa significa il campo ragionamento?
 
-Ogni prompt include una spiegazione del motivo per cui il relativo URL di origine è stato elencato come suggerimento. Per le pagine che si qualificano tramite tentativi di citazione, viene mostrato come la pagina viene classificata tra tutte le pagine a cui si accede in base ai tentativi settimanali. Per le pagine che si qualificano tramite il traffico da referral, viene visualizzato lo stesso per le visualizzazioni pagina di riferimento. Le pagine con entrambi i segnali mostrano entrambi. Questo consente di comprendere la priorità e scegliere quali suggerimenti pubblicare per primi.
+Ciascun prompt include una spiegazione del motivo per cui il relativo URL di origine è stato elencato come suggerimento. Per le pagine che risultano idonee tramite tentativi di citazione, è mostrato in che modo viene assegnato il ranking alla pagina tra tutte le pagine a cui accedi, in base ai tentativi settimanali. Per le pagine che risultano idonee tramite il traffico da referral, è visualizzato lo stesso per le visualizzazioni della pagina da referral. Le pagine che presentano entrambi i segnali vengono visualizzate entrambe. Questo consente di comprendere la priorità e scegliere quali suggerimenti pubblicare per primi.
 
-Per una pagina con entrambi i segnali, il ragionamento potrebbe essere simile al seguente: *Generato per [URL pagina] — si classifica nel 3% dei primi tentativi di citazione settimanali mediani e nell&#39;1% dei primi tentativi di citazione per traffico da referral LLM.*
+Per una pagina con entrambi i segnali, il ragionamento potrebbe essere simile al seguente: *Generato per l’[URL della pagina]: ranking nel primo 3% per tentativi di citazione settimanali mediani e nel primo 1% per traffico da referral LLM.*
 
-D: Come viene determinata la priorità?
+D. Come viene determinata la priorità?
 
-La priorità si basa su un punteggio combinato di due segnali: il modo in cui una pagina viene classificata tra tutte le pagine in base ai tentativi di citazione e il modo in cui viene classificata tra tutte le pagine in base alle visualizzazioni delle pagine di riferimento LLM. Entrambi sono espressi come percentili e sommati, pertanto le pagine con un punteggio elevato su entrambi i segnali risalgono naturalmente all’inizio. Una pagina a cui AI accede e invia utenti in modo coerente, sarà sempre più in alto di una pagina con un solo segnale.
+La priorità si basa su un punteggio combinato di due segnali: il modo in cui viene assegnato il ranking a una pagina tra tutte le pagine in base ai tentativi di citazione e il modo in cui viene assegnato il ranking tra tutte le pagine in base alle visualizzazioni delle pagine di referral LLM. Entrambi sono espressi come percentili e sommati, consentendo alle pagine con un punteggio elevato su entrambi i segnali di posizionarsi naturalmente in alto. Una pagina a cui l’IA accede in modo coerente e verso cui indirizza attivamente gli utenti, avrà sempre un ranking più alto rispetto a una pagina con un solo segnale.
 
-D: In che modo la pipeline decide quali pagine sono idonee in base ai tentativi di citazione?
+D. In che modo la pipeline decide quali pagine sono idonee in base ai tentativi di citazione?
 
-La pipeline cerca le pagine che mostrano un’attività di recupero dell’intelligenza artificiale coerente nel tempo. Per essere idonea, una pagina deve soddisfare due condizioni: deve mostrare un’attività significativa in almeno metà delle settimane nei dati disponibili e il suo conteggio mediano degli hit agentici durante tali settimane attive deve rientrare nel primo 25% in tutte le pagine. Entrambe le condizioni devono essere soddisfatte: la sola frequenza non è sufficiente e nemmeno il volume degli hit è sufficiente.
+La pipeline cerca le pagine che mostrano un’attività di recupero tramite IA coerente nel tempo. Per essere idonea, una pagina deve soddisfare due condizioni: deve mostrare un’attività significativa in almeno metà delle settimane per le quali sono disponibili i dati e il numero mediano degli hit agentici durante tali settimane attive deve avere un ranking nel primo 25% in tutte le pagine. Entrambe le condizioni devono essere soddisfatte: la sola frequenza non è sufficiente, così come non è sufficiente il solo volume degli hit.
 
-D: In che modo la pipeline decide quali pagine sono idonee in base al traffico da referral?
+D. In che modo la pipeline decide quali pagine sono idonee in base al traffico da referral?
 
-Una pagina è idonea se viene visualizzata nel primo 10% di tutte le pagine per numero totale di visite di riferimento LLM negli ultimi tre mesi. In questo modo i suggerimenti si basano su pagine che stanno già generando un click-through reale e misurabile dalle risposte AI, in base al comportamento recente.
+Una pagina è idonea se viene visualizzata nel primo 10% di tutte le pagine per numero totale di visite da referral LLM negli ultimi tre mesi. In questo modo i suggerimenti si basano su pagine che stanno già generando un click-through reale e misurabile dalle risposte IA, in base al comportamento recente.
 
-D: I suggerimenti dei prompt sono disponibili in lingue diverse dall’inglese?
+D. I suggerimenti di prompt sono disponibili in lingue diverse dall’inglese?
 
-Non ancora. Al momento la pipeline genera prompt solo in inglese. In una versione futura verrà aggiunto il supporto multilingue.
+Non ancora. Al momento la pipeline genera prompt solo in inglese. Il supporto multilingue verrà aggiunto in una versione futura.
