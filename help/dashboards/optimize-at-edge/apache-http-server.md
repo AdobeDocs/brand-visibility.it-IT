@@ -1,6 +1,6 @@
 ---
-title: Ottimizza in Edge - Server HTTP Apache
-description: Scopri come configurare Apache HTTP Server (self-hosted reverse proxy) BYOCDN per l’ottimizzazione in Edge in Adobe Brand Visibility.
+title: Ottimizzazione nella rete edge - Apache HTTP Server
+description: Scopri come configurare Apache HTTP Server (proxy inverso self-hosted) BYOCDN per l’ottimizzazione nella rete edge in Adobe Brand Visibility.
 feature: Opportunities
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
@@ -9,53 +9,53 @@ feature_v2:
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 588
-ht-degree: 30%
+ht-degree: 100%
 
 ---
 
 
 # Apache HTTP Server
 
-Questa configurazione si applica quando Apache HTTP Server funge da proxy inverso davanti all&#39;origine (installazione con hosting autonomo, **senza** AEM Dispatcher). Indirizza il traffico agente (richieste da bot di IA e agenti utente LLM) al servizio back-end Edge Optimize (`live.edgeoptimize.net`). Le persone e i bot SEO continuano a ricevere come al solito i contenuti trasmessi dalla tua origine. Per testare la configurazione, al termine cerca nella risposta l’intestazione `x-edgeoptimize-request-id`.
+Questa configurazione viene applicata quando Apache HTTP Server funge da proxy inverso davanti all’origine (configurazione self-hosted, **senza** AEM Dispatcher). Indirizza il traffico da IA agentica (richieste da bot IA e da agenti utente LLM) al servizio back-end di Edge Optimize (`live.edgeoptimize.net`). Le persone e i bot SEO continuano a ricevere come al solito i contenuti trasmessi dalla tua origine. Per testare la configurazione, al termine cerca nella risposta l’intestazione `x-edgeoptimize-request-id`.
 
-L&#39;integrazione è un set di file Apache `Include` nativi. Nessun codice o processo di lavoro da distribuire. Si scaricano tre file, si imposta la chiave API e si aggiungono due `Include` righe all&#39;host virtuale.
+L’integrazione è un set di file Apache `Include` nativi. Nessun codice o processo di lavoro da implementare. Scarica tre file, imposta la chiave API e aggiungi due righe `Include` all’host virtuale.
 
 **Prerequisiti**
 
-Prima di impostare le regole di instradamento di Apache, assicurati di disporre di:
+Prima di configurare le regole di indirizzamento di Apache, assicurati di:
 
-* Apache HTTP Server 2.4 o versione successiva con questi moduli abilitati: `proxy`, `proxy_http`, `ssl`, `rewrite`, `headers`, `env` e `setenvif`.
-* Accesso alla configurazione di Apache (il `<VirtualHost>` per il sito) e possibilità di ricaricare Apache.
-* Chiave API di ottimizzazione Edge recuperata dall’interfaccia utente di Adobe Brand Visibility. Per la procedura, consulta [Recuperare le chiavi API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* aver abilitato Apache HTTP Server 2.4 o versione successiva con questi moduli: `proxy`, `proxy_http`, `ssl`, `rewrite`, `headers`, `env` e `setenvif`.
+* Avere accesso alla configurazione di Apache (il `<VirtualHost>` per il sito) e la possibilità di ricaricare Apache.
+* Aver recuperato una chiave API per il servizio Edge Optimize dall’interfaccia di Adobe Brand Visibility. Per la procedura, consulta [Recuperare le chiavi API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Facoltativo) Per verificare l’indirizzamento in fase di staging, consulta [Chiave API di staging](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Configurazione
 
 **1. Scarica i file di configurazione**
 
-Scarica i tre file di inclusione di Edge Optimize dall&#39;archivio degli esempi di codice [Optimize at Edge](https://github.com/adobe/llmo-code-samples/tree/main/optimize-at-edge/apache) e inseriscili in una directory sul server Apache (ad esempio, `conf/oae/`):
+Scarica i tre file di inclusione del servizio Edge Optimize dall’[archivio degli esempi di codice per l’ottimizzazione nella rete edge](https://github.com/adobe/llmo-code-samples/tree/main/optimize-at-edge/apache) e inseriscili in una directory sul server Apache (ad esempio, `conf/oae/`):
 
 | File | Scopo |
 |------|---------|
-| `oae-routing.conf` | Rileva i bot di intelligenza artificiale, inserisce le intestazioni di Edge Optimize, indirizza le richieste di pagine HTML al backend e imposta l’isolamento e il failover della cache. |
-| `oae-failover.conf` | Riproduce la richiesta originale rispetto all’origine se Edge Optimize restituisce un errore. |
-| `domains.conf` | Abilita l’ottimizzazione in Edge per dominio e contiene la tua chiave API. |
+| `oae-routing.conf` | Rileva i bot IA, inserisce le intestazioni del servizio Edge Optimize, indirizza le richieste di pagine HTML al back-end e configura il failover e l’isolamento della cache. |
+| `oae-failover.conf` | Riproduce la richiesta originale rispetto all’origine se il servizio Edge Optimize restituisce un errore. |
+| `domains.conf` | Abilita l’ottimizzazione nella rete edge per dominio e contiene la tua chiave API. |
 
-Non è necessario modificare `oae-routing.conf` o `oae-failover.conf`. Utilizzarli così come sono.
+Non è necessario modificare `oae-routing.conf` o `oae-failover.conf`. Utilizzali così come sono.
 
-**2. Abilitare il dominio e impostare la chiave API (`domains.conf`)**
+**2. Abilita il dominio e imposta la chiave API (`domains.conf`)**
 
-Modificare `domains.conf` e aggiungere una riga per ogni dominio che si sta abilitando. Sostituisci l&#39;host con il tuo dominio e `YOUR_API_KEY` con la chiave dell&#39;interfaccia utente di Adobe Brand Visibility. I domini non elencati vengono indirizzati all’origine senza modifiche, pertanto puoi abilitare un dominio alla volta.
+Modifica `domains.conf` e aggiungi una riga per ogni dominio che stai abilitando. Sostituisci l’host con il tuo dominio e la `YOUR_API_KEY` con la chiave che trovi nell’interfaccia di Adobe Brand Visibility. I domini non elencati vengono indirizzati all’origine senza modifiche, pertanto puoi abilitare un dominio alla volta.
 
 ```
 SetEnvIfExpr "%{HTTP_HOST} =~ m#(?i)^(www\.)?example\.com(:\d+)?$#" OAE_DOMAIN_ENABLED=1 OAE_API_KEY=YOUR_API_KEY
 ```
 
-**3. Includi i file nell&#39;host virtuale**
+**3. Includi i file nell’host virtuale**
 
-Aggiungi le due `Include` righe al tuo `<VirtualHost *:443>` esistente. Il file di routing passa **prima** della riscrittura e delle `ProxyPass` regole; il file di failover passa **dopo**. Nell&#39;esempio seguente, le righe contrassegnate con `#NEWLINE` sono le uniche righe aggiunte per l&#39;ottimizzazione in Edge. Tutto il resto (`ServerName`, `ProxyPass` e il resto) è la configurazione esistente non modificata.
+Aggiungi le due righe `Include` al tuo `<VirtualHost *:443>` esistente. Il file di indirizzamento passa **prima** della riscrittura e delle regole di `ProxyPass`; il file di failover passa **dopo**. Nell’esempio di seguito, le righe contrassegnate con `#NEWLINE` sono le uniche righe aggiunte per l’ottimizzazione nella rete edge. Tutto il resto (`ServerName`, `ProxyPass` ecc.) è la configurazione esistente non modificata.
 
 ```
 Define OAE_CONF_DIR conf/oae                       #NEWLINE  directory holding the OAE include files
@@ -79,9 +79,9 @@ Convalida la configurazione e ricarica Apache per applicare le modifiche.
 
 >[!NOTE]
 >
->Le risposte umane e ottimizzate per bot vengono mantenute automaticamente in voci di cache separate (set di file di routing `Vary: x-edgeoptimize-config`). Se il tuo Apache utilizza già `mod_cache`, assicurati che sia `CacheQuickHandler Off` in modo che la ricerca nella cache venga eseguita dopo l&#39;impostazione delle intestazioni di Edge Optimize.
+>Le risposte di utenti reali e quelle ottimizzate per bot vengono mantenute automaticamente in voci di cache separate (set di file di indirizzamento `Vary: x-edgeoptimize-config`). Se il tuo Apache utilizza già `mod_cache`, assicurati che sia `CacheQuickHandler Off` in modo che la ricerca nella cache venga eseguita dopo l’impostazione delle intestazioni di Edge Optimize.
 
-## Consenti ottimizzazione in Edge tramite regole firewall (facoltativo)
+## Consentire l’ottimizzazione nella rete edge tramite le regole del firewall (facoltativo)
 
 {{waf-allowlist-setup}}
 
@@ -114,7 +114,7 @@ curl -svo /dev/null https://www.example.com/page.html \
   --header "user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
 ```
 
-La risposta **non** deve contenere l’intestazione `x-edgeoptimize-request-id`. Il contenuto della pagina e il tempo di risposta devono risultare identici rispetto a prima che sia stata abilitata la funzione Ottimizza su rete edge.
+La risposta **non** deve contenere l’intestazione `x-edgeoptimize-request-id`. Il contenuto della pagina e il tempo di risposta devono risultare identici rispetto a prima che sia stata abilitata la funzione di ottimizzazione nella rete edge.
 
 **3. Differenze tra i due scenari**
 

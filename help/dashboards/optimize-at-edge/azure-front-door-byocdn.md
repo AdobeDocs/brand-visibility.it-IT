@@ -1,6 +1,6 @@
 ---
-title: Ottimizza in Edge - Azure Front Door (BYOCDN)
-description: Scopri come configurare Azure Front Door BYOCDN per l’ottimizzazione in Edge in Adobe Brand Visibility.
+title: Ottimizzazione nella rete edge - Azure Front Door (BYOCDN)
+description: Scopri come configurare Azure Front Door BYOCDN per l’ottimizzazione nella rete edge in Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:54.797Z'
 TQID: 'https://experienceleague.adobe.com/fe-kultqzWQdRdcUjzfNs21UpL6m5zcoAmaQyMMv5kk'
@@ -19,34 +19,34 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 770
-ht-degree: 23%
+ht-degree: 100%
 
 ---
 
 
-# Porta anteriore Azure (BYOCDN)
+# Azure Front Door (BYOCDN)
 
 Questa configurazione indirizza il traffico da IA agentica (richieste da bot IA e da agenti utente LLM) al servizio back-end Edge Optimize (`live.edgeoptimize.net`). Le persone e i bot SEO continuano a ricevere come al solito i contenuti trasmessi dalla tua origine. Per testare la configurazione, al termine cerca nella risposta l’intestazione `x-edgeoptimize-request-id`.
 
-Azure Front Door non esegue codice personalizzato sul server Edge. Il routing è configurato utilizzando un **set di regole** insieme a un **gruppo di origine** dedicato per Edge Optimize. Il failover viene gestito dalle sonde di integrità del gruppo di origine basate sulla priorità di Azure Front Door.
+Azure Front Door non esegue codice personalizzato sulla rete edge. L’indirizzamento è configurato utilizzando un **set di regole** insieme a un **gruppo di origine** dedicato per il servizio Edge Optimize. Il failover viene gestito dalle sonde di integrità del gruppo di origine basate sulla priorità di Azure Front Door.
 
 **Prerequisiti**
 
-Prima di impostare le regole di instradamento di Azure Front Door, verificare di disporre dei seguenti elementi:
+Prima di impostare le regole di indirizzamento di Azure Front Door, assicurati di:
 
 * Accesso al profilo Azure Front Door.
-* Chiave API di ottimizzazione Edge recuperata dall’interfaccia utente di Adobe Brand Visibility. Per la procedura, consulta [Recuperare le chiavi API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Aver recuperato una chiave API per il servizio Edge Optimize dall’interfaccia di Adobe Brand Visibility. Per la procedura, consulta [Recuperare le chiavi API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Facoltativo) Per verificare l’indirizzamento in fase di staging, consulta [Chiave API di staging](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
-## Passaggio 1: creare un gruppo di origine per Edge Optimize
+## Passaggio 1: creare un gruppo di origine per il servizio Edge Optimize
 
-Il profilo Azure Front Door dispone già di un gruppo di origine predefinito che punta all’origine. Crea un gruppo di origine **nuovo** per Edge Optimize:
+Il tuo profilo Azure Front Door dispone già di un gruppo di origine predefinito che punta all’origine. Crea un gruppo di origine **nuovo** per Edge Optimize:
 
 * **Nome:** `edge-optimize-origin-group`
 * **Origini (failover basato su priorità):**
-  * **Priorità 1** - `live.edgeoptimize.net` (intestazione host di origine: `live.edgeoptimize.net`)
+  * **Priorità 1**: `live.edgeoptimize.net` (intestazione host di origine: `live.edgeoptimize.net`)
   * **Priorità 2**: endpoint di dominio (ad esempio, `www.example.com`). Questo è per il failover: se Edge Optimize non è integro, le richieste vengono indirizzate al dominio, che entra nuovamente in Azure Front Door e viene fornito dall’origine predefinita.
 * **Sonde di integrità:** **Abilitate**
   * Percorso: `/health/<your-domain>` (ad esempio, `/health/www.example.com`)
@@ -55,27 +55,27 @@ Il profilo Azure Front Door dispone già di un gruppo di origine predefinito che
 * **Affinità sessione:** **Disabilitata**
 * **Convalida del nome soggetto certificato:** **Abilitato**
 
-![Edge Ottimizza il gruppo di origine con due origini e due sonde di integrità basate sulla priorità](/help/assets/optimize-at-edge/azure-front-door-origin-group.png)
+![Gruppo di origine Edge Optimize con due origini basate su priorità e sonde di integrità](/help/assets/optimize-at-edge/azure-front-door-origin-group.png)
 
 >[!NOTE]
 >
->Il gruppo di origine `edge-optimize-origin-group` visualizza un avviso **&quot;Non associato&quot;** nel portale. Ciò è previsto, poiché vi si fa riferimento tramite una sostituzione del ciclo di lavorazione del set di regole, non direttamente tramite un ciclo di lavorazione.
+>Il gruppo di origine `edge-optimize-origin-group` visualizza un avviso **“Non associato”** nel portale. Ciò è previsto, poiché vi si fa riferimento tramite una sostituzione del percorso nel set di regole, non direttamente tramite un percorso.
 
 ## Passaggio 2: configurare il percorso
 
-Un percorso predefinito viene in genere creato con il profilo Azure Front Door. Il set di regole (passaggio 3) esegue l’override del gruppo di origine per il traffico agente, pertanto non è necessario alcun percorso separato per Edge Optimize.
+Un percorso predefinito viene in genere creato con il profilo Azure Front Door. Il set di regole (passaggio 3) sostituisce il gruppo di origine per il traffico da IA agentica, pertanto non è necessario alcun percorso separato per Edge Optimize.
 
 ## Passaggio 3: creare il set di regole
 
-Vai a **Set di regole** > **Aggiungi un set di regole** e denominalo `EORouting`. Aggiungi tre regole in questo ordine.
+Passa a **Set di regole** > **Aggiungi un set di regole** e denominalo `EORouting`. Aggiungi tre regole in questo ordine.
 
-![Set di regole EORouting che mostra le regole di stripping dell&#39;intestazione e di routing dei bot](/help/assets/optimize-at-edge/azure-front-door-ruleset-routing.png)
+![Set di regole EORouting che mostra le regole per l’eliminazione delle intestazioni e l’indirizzamento dei bot](/help/assets/optimize-at-edge/azure-front-door-ruleset-routing.png)
 
 ### Regola 1: StripIncomingEOHeaders01
 
-Elimina le intestazioni Edge Optimize in arrivo per impedire lo spoofing. Nessuna condizione - si applica a tutte le richieste. Interrompi valutazione: **Disattivato**.
+Elimina le intestazioni Edge Optimize in arrivo per impedire lo spoofing. Nessuna condizione: si applica a tutte le richieste. Interrompi valutazione: **Disattivato**.
 
-**Azioni** — Elimina intestazione richiesta per ciascuno di:
+**Azioni** - Elimina intestazione richiesta per ciascuno di:
 
 * `x-edgeoptimize-url`
 * `x-edgeoptimize-config`
@@ -84,47 +84,47 @@ Elimina le intestazioni Edge Optimize in arrivo per impedire lo spoofing. Nessun
 
 ### Regola 2: EOGPTBotRootGET03
 
-Indirizza le richieste bot sui percorsi delle pagine HTML a Edge Optimize. Interrompi valutazione: **Il**.
+Indirizza le richieste bot sui percorsi delle pagine HTML a Edge Optimize. Interrompi valutazione: **Attivato**.
 
 **Condizioni** (tutte devono corrispondere):
 
-* Metodo di richiesta: **Equal** `GET`
+* Metodo richiesta: **Uguale** `GET`
 * Percorso richiesta: **RegEx** `(^$|^.*/$|(^|.*/)[^./]+$|^.*\.html$)` (corrisponde alla directory principale del sito, ai percorsi che terminano in `/`, ai percorsi di pagina senza estensione e ai percorsi `.html`)
-* Agente utente: **contiene uno di** `chatgpt-user`, `gptbot`, `oai-searchbot`, `adobeedgeoptimize-ai`, `perplexitybot`, `perplexity-user`, `claudebot`, `claude-user`, `claude-searchbot`. Imposta trasformazione stringa su **In minuscolo**.
+* Agente utente: **contiene uno qualsiasi di** `chatgpt-user`, `gptbot`, `oai-searchbot`, `adobeedgeoptimize-ai`, `perplexitybot`, `perplexity-user`, `claudebot`, `claude-user`, `claude-searchbot`. Imposta Trasformazione stringa su **In minuscolo**.
 * `x-edgeoptimize-monitor`: **Non contiene** `1`
 * `x-edgeoptimize-request`: **Non contiene nessuno di** `failover`, `1`
 
 **Azioni**:
 
-* Sovrascrittura intestazione richiesta `x-edgeoptimize-url` = `/{url_path}?{query_string}`
-* Sovrascrittura intestazione richiesta `x-edgeoptimize-config` = `LLMCLIENT=TRUE;`
-* Sovrascrittura intestazione richiesta `x-edgeoptimize-api-key` = `YOUR_API_KEY`
-* Sovrascrittura intestazione richiesta `x-edgeoptimize-monitor` = `1`
-* Sostituzione configurazione route: gruppo di origine → `edge-optimize-origin-group`, protocollo di inoltro → corrispondenza richiesta in ingresso, memorizzazione nella cache → **Disabilitato**
+* Sovrascrittura intestazione della richiesta `x-edgeoptimize-url` = `/{url_path}?{query_string}`
+* Sovrascrittura intestazione della richiesta `x-edgeoptimize-config` = `LLMCLIENT=TRUE;`
+* Sovrascrittura intestazione della richiesta `x-edgeoptimize-api-key` = `YOUR_API_KEY`
+* Sovrascrittura intestazione della richiesta `x-edgeoptimize-monitor` = `1`
+* Sostituzione configurazione del percorso: gruppo di origine → `edge-optimize-origin-group`, Protocollo di inoltro → Corrispondenza richiesta in ingresso, Memorizzazione nella cache → **Disabilitato**
 
 ### Regola 3: HealthProbeRewrite03
 
-Riscrive le richieste del probe di integrità di Azure Front Door in modo che raggiungano l&#39;origine come `/` invece di `/health/<domain>`. Questo consente ad Azure Front Door di monitorare la disponibilità di Edge senza richiedere un endpoint di integrità dedicato sull’origine. Interrompi valutazione: **Il**.
+Riscrive le richieste delle sonde di integrità di Azure Front Door in modo che raggiungano l’origine come `/` anziché come `/health/<domain>`. Questo consente ad Azure Front Door di monitorare la disponibilità di Edge Optimize senza richiedere un endpoint di integrità dedicato sull’origine. Interrompi valutazione: **Attivato**.
 
-![Regola di riscrittura probe integrità](/help/assets/optimize-at-edge/azure-front-door-ruleset-healthprobe.png)
+![Regola di riscrittura della sonda integrità](/help/assets/optimize-at-edge/azure-front-door-ruleset-healthprobe.png)
 
 **Condizioni** (tutte devono corrispondere):
 
-* Percorso URL richiesta: **Inizia con** `/health/`
+* Percorso URL della richiesta: **Inizia con** `/health/`
 * `x-fd-healthprobe`: **Contiene** `1`
 
 **Azioni**:
 
-* Riscrittura URL — Schema Source: `/health/`, Destinazione: `/`
-* Sovrascrittura intestazione risposta `custom-origin-health` = `routed` (diagnostica — può essere rimossa dopo la verifica)
-* Aggiunta intestazione richiesta `user-agent` = ` AdobeEdgeOptimize/1.0` (aggiungere uno spazio iniziale — Azure Front Door aggiunge il valore così com&#39;è)
-* Sostituzione configurazione route: gruppo di origine → `default-origin-group`, protocollo di inoltro → corrispondenza richiesta in ingresso, memorizzazione nella cache → **Disabilitato**
+* Riscrittura URL - Pattern di origine: `/health/`, Destinazione: `/`
+* Sovrascrittura intestazione della risposta `custom-origin-health` = `routed` (diagnostica: può essere rimossa dopo la verifica)
+* Aggiunta all’intestazione della richiesta `user-agent` = ` AdobeEdgeOptimize/1.0` (aggiungi uno spazio iniziale: Azure Front Door aggiunge il valore così com’è)
+* Sostituzione configurazione del percorso: Gruppo di origine → `default-origin-group`, Protocollo di inoltro → Corrispondenza richiesta in ingresso, Memorizzazione nella cache → **Disabilitato**
 
-## Passaggio 4: associare il set di regole al ciclo di lavorazione
+## Passaggio 4: associare il set di regole al percorso
 
-Apri la route, scorri fino alla sezione **Regole** in basso e seleziona il set di regole `EORouting` dal menu a discesa. Se sono presenti set di regole esistenti, utilizzare **Sposta in alto** per posizionare `EORouting` alle **#1**. Le regole di ottimizzazione in Edge intercettano solo il traffico agente e le richieste di loop-back di Edge Optimize: tutto il traffico non viene influenzato dalle altre regole. Salvare e attendere la propagazione (circa 20 minuti).
+Apri il percorso, scorri fino alla sezione **Regole** in basso e seleziona il set di regole `EORouting` dal menu a discesa. Se sono presenti set di regole esistenti, utilizza la funzione **Sposta in alto** per posizionare `EORouting` su **#1**. Le regole di ottimizzazione nella rete edge intercettano solo il traffico da IA agentica e le richieste di loop-back di Edge Optimize: tutto il resto del traffico non viene influenzato da queste regole e passa direttamente alle altre regole. Salva e attendi la propagazione (circa 20 minuti).
 
-## Consenti ottimizzazione in Edge tramite regole firewall (facoltativo)
+## Consentire l’ottimizzazione nella rete edge tramite le regole del firewall (facoltativo)
 
 {{waf-allowlist-setup}}
 
@@ -157,7 +157,7 @@ curl -svo /dev/null https://www.example.com/page.html \
   --header "user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
 ```
 
-La risposta **non** deve contenere l’intestazione `x-edgeoptimize-request-id`. Il contenuto della pagina e il tempo di risposta devono risultare identici rispetto a prima che sia stata abilitata la funzione Ottimizza su rete edge.
+La risposta **non** deve contenere l’intestazione `x-edgeoptimize-request-id`. Il contenuto della pagina e il tempo di risposta devono risultare identici rispetto a prima che sia stata abilitata la funzione di ottimizzazione nella rete edge.
 
 **3. Differenze tra i due scenari**
 

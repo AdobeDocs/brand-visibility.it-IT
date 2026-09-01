@@ -1,6 +1,6 @@
 ---
 title: Inoltro dei registri - Fastly
-description: Scopri come inoltrare i registri CDN da Fastly al bucket S3 di Adobe per la raccolta di dati sul traffico agente in Adobe Brand Visibility.
+description: Scopri come inoltrare i registri CDN da Fastly al bucket S3 di Adobe per la raccolta di dati sul traffico da IA agentica in Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:51:11.580Z'
 TQID: 'https://experienceleague.adobe.com/HPUxzfbvA4DtdNmjgTMvVVv-WqtjPcAUeZmg8JdvL-s'
@@ -19,26 +19,26 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 390
-ht-degree: 72%
+ht-degree: 100%
 
 ---
 
 
 # Inoltro dei registri: Fastly {#log-forwarding-fastly}
 
-Questa pagina spiega come inoltrare i registri CDN da Fastly al bucket S3 di Adobe per la raccolta di dati sul traffico da IA agentica. Per effettuare l’onboarding in Adobe Brand Visibility, utilizza la pagina Configurazione CDN di Adobe Brand Visibility. Al termine del processo di onboarding, segui i passaggi descritti in questa pagina per configurare l’inoltro dei registri nella console web di Fastly.
+Questa pagina spiega come inoltrare i registri CDN da Fastly al bucket S3 di Adobe per la raccolta di dati sul traffico da IA agentica. Per effettuare l’onboarding su Adobe Brand Visibility, utilizzerai la pagina Configurazione della CDN di Adobe Brand Visibility. Al termine del processo di onboarding, segui i passaggi descritti in questa pagina per configurare l’inoltro dei registri nella console web di Fastly.
 
-## Passaggio 1: onboarding in Adobe Brand Visibility {#step-1}
+## Passaggio 1: effettuare l’onboarding su Adobe Brand Visibility {#step-1}
 
 Nella pagina Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vai a **Gestione marchi**.
+1. Passa a **Gestione dei brand**.
 
-1. Fai clic sull&#39;etichetta **CDN**.
+1. Fai clic sull’etichetta **CDN**.
 
-   ![Gestione brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Fai clic su **Inizia**.
 1. Accanto ad **Attiva analisi traffico IA**, fai clic su **Configura**.
@@ -63,8 +63,8 @@ Per creare un endpoint S3, nel **Pannello di controllo di Fastly**:
 | **Posizionamento** | Predefiniti |
 | **Formato registro** | Utilizza la stringa del formato del registro mostrata nella sezione **Stringa del formato del registro** di seguito. |
 | **Formato marca temporale** | `%Y-%m-%dT%H:%M:%S.000` |
-| **Nome bucket** | Copia il **nome bucket** dalla pagina di configurazione di Adobe Brand Visibility. ![Nome bucket](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
-| **Dominio** | Copia il **Nome dominio** dalla pagina di configurazione di Adobe Brand Visibility. ![Nome dominio](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
+| **Nome del bucket** | Copia il **nome del bucket** dalla pagina di configurazione di Adobe Brand Visibility. ![Nome bucket](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
+| **Dominio** | Copia il **nome del dominio** dalla pagina di configurazione di Adobe Brand Visibility. ![Nome dominio](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
 | **Metodo di accesso** | **Credenziali utente** |
 | **Credenziali utente** | Copia la **chiave di accesso** e la **chiave segreta** dalla pagina di configurazione di Adobe Brand Visibility. ![Chiavi di accesso](/help/overview/assets/log-forwarding/common/access-keys.png) |
 | **Periodo** | `300` |

@@ -1,6 +1,6 @@
 ---
 title: Inoltro dei registri - CloudFront
-description: Scopri come inoltrare i registri CDN da CloudFront al bucket S3 di Adobe per la raccolta di dati sul traffico agente in Adobe Brand Visibility.
+description: Scopri come inoltrare i registri CDN da CloudFront al bucket S3 di Adobe per la raccolta di dati sul traffico da IA agentica in Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:47:22.372Z'
 TQID: 'https://experienceleague.adobe.com/0aPeInYmcNRZLHUdABG2cEpT-dXb6GhEMoNUqMLMusY'
@@ -20,26 +20,26 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 473
-ht-degree: 67%
+ht-degree: 100%
 
 ---
 
 
 # Inoltro dei registri: CloudFront {#log-forwarding-cloudfront}
 
-Questa pagina spiega come inoltrare i registri CDN da CloudFront al bucket S3 di Adobe per la raccolta dati relativa al traffico da IA agentica. Per effettuare l’onboarding in Adobe Brand Visibility, utilizza la pagina Configurazione CDN di Adobe Brand Visibility. Al termine del processo di onboarding, segui i passaggi descritti in questa pagina per configurare l’inoltro dei registri nella console della dashboard di CloudFront.
+Questa pagina spiega come inoltrare i registri CDN da CloudFront al bucket S3 di Adobe per la raccolta dati relativa al traffico da IA agentica. Per effettuare l’onboarding su Adobe Brand Visibility, utilizzerai la pagina Configurazione della CDN di Adobe Brand Visibility. Al termine del processo di onboarding, segui i passaggi descritti in questa pagina per configurare l’inoltro dei registri nella console della dashboard di CloudFront.
 
-## Passaggio 1: onboarding in Adobe Brand Visibility {#step-1}
+## Passaggio 1: effettuare l’onboarding su Adobe Brand Visibility {#step-1}
 
 Nella pagina Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vai a **Gestione marchi**.
+1. Passa a **Gestione dei brand**.
 
-1. Fai clic sull&#39;etichetta **CDN**.
+1. Fai clic sull’etichetta **CDN**.
 
-   ![Gestione brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Fai clic su **Inizia**.
 
@@ -71,7 +71,7 @@ Per abilitare la registrazione standard, dalla [console di gestione AWS](https:/
 
 1. Scegli **Aggiungi**, quindi seleziona il servizio di ricezione dei registri, in questo caso **Amazon S3**.
 
-1. Per **Destinazione**, seleziona o crea la risorsa. Immetti il **nome bucket**. Puoi copiare il valore dalla pagina di configurazione CDN di Adobe Brand Visibility.
+1. Per **Destinazione**, seleziona o crea la risorsa. Inserisci il **nome del bucket**. Puoi copiare il valore dalla pagina di configurazione CDN di Adobe Brand Visibility.
 
    ![Nome del bucket CloudFront](/help/overview/assets/log-forwarding/cloudfront/cloudfront-bucket-name.png)
 
@@ -81,7 +81,7 @@ Per abilitare la registrazione standard, dalla [console di gestione AWS](https:/
 
      ![Selezione campo CloudFront](/help/overview/assets/log-forwarding/cloudfront/cloudfront-field-selection.png)
 
-   - **Partizionamento** — copia il **suffisso percorso** dalla pagina di configurazione di Adobe Brand Visibility.
+   - **Partizionamento**: copia il **suffisso del percorso** dalla pagina di configurazione di Adobe Brand Visibility.
 
      ![Partizionamento di CloudFront](/help/overview/assets/log-forwarding/cloudfront/cloudfront-partitioning.png)
 
@@ -95,13 +95,13 @@ Per abilitare la registrazione standard, dalla [console di gestione AWS](https:/
 
 ## Abilitare la registrazione standard per la consegna tra account diversi {#cross-account}
 
-L&#39;**account di origine** (con distribuzione CloudFront) invia i registri di accesso all&#39;**account di destinazione** (il bucket S3 visualizzato nella pagina di configurazione CDN di Adobe Brand Visibility). Entrambi gli account devono disporre delle opportune autorizzazioni.
+L’**account di origine** (con distribuzione CloudFront) invia i registri di accesso all’**account di destinazione** (il bucket S3 visualizzato nella pagina di configurazione della CDN di Adobe Brand Visibility).Entrambi gli account devono disporre delle opportune autorizzazioni.
 
-Ad esempio: l’account di origine `111111111111` invia i registri a un bucket S3 nell&#39;account di destinazione `222222222222`. Puoi utilizzare l’[AWS Command Line Interface](https://aws.amazon.com/it/cli/).
+Ad esempio: l’account di origine `111111111111` invia i registri a un bucket S3 nell’account di destinazione `222222222222`. Puoi utilizzare l’[AWS Command Line Interface](https://aws.amazon.com/it/cli/).
 
 >[!NOTE]
 >
->Nei comandi seguenti, sostituire il valore ARN della destinazione di consegna (`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`) con il valore di **ARN della destinazione di consegna** dalla pagina di configurazione di Adobe Brand Visibility.
+>Nei comandi seguenti, sostituisci il valore ARN della destinazione di consegna (`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`) con il valore **ARN della destinazione di consegna** presente nella pagina di configurazione di Adobe Brand Visibility.
 
 ![ARN della destinazione di consegna](/help/overview/assets/log-forwarding/cloudfront/cloudfront-delivery-destination-arn.png)
 
@@ -117,7 +117,7 @@ Successivamente, devi configurare l’account di origine:
      --log-type ACCESS_LOGS
    ```
 
-1. **Crea la consegna**: collega l’origine alla destinazione; utilizza l’ARN di destinazione del passaggio “Configurare l&#39;account di destinazione”:
+1. **Crea la consegna**: collega l’origine alla destinazione; utilizza l’ARN di destinazione del passaggio “Configurare l’account di destinazione”:
 
    ```bash
    aws logs create-delivery --delivery-source-name s3-cf-delivery \

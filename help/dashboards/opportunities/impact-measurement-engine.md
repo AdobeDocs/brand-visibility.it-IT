@@ -1,83 +1,83 @@
 ---
-title: Motore di misurazione dell'impatto
-description: Scopri in che modo il motore di misurazione dell’impatto convalida l’impatto reale delle ottimizzazioni implementate tramite Opportunity Workspace.
+title: Motore di misurazione dell’impatto
+description: Scopri in che modo il Motore di misurazione dell’impatto convalida l’impatto reale delle ottimizzazioni implementate tramite l’area di lavoro Opportunità.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '769'
-ht-degree: 0%
+ht-degree: 100%
 
 ---
 
 
-# Motore di misurazione dell&#39;impatto
+# Motore di misurazione dell’impatto
 
-Il motore di misurazione dell’impatto verifica se un’ottimizzazione distribuita tramite Opportunity Workspace abbia effettivamente migliorato la visibilità AI, trasformando un consiglio implementato in un risultato misurabile e verificato.
+Il Motore di misurazione dell’impatto convalida se un’ottimizzazione implementata tramite l’area di lavoro Opportunità abbia effettivamente migliorato la tua visibilità IA, trasformando un consiglio implementato in un risultato misurabile e verificato.
 
-Per i tipi di opportunità supportati, ad esempio **Recupera Visibilità dei contenuti**, Impact Measurement Engine misura automaticamente le prestazioni di ottimizzazione e mette in evidenza i risultati chiave in Opportunity Workspace. Quando viene implementata un’ottimizzazione idonea, Adobe Brand Visibility:
+Per i tipi di opportunità supportati, per esempio **Recupera visibilità dei contenuti**, il Motore di misurazione dell’impatto misura automaticamente le prestazioni di ottimizzazione e presenta i risultati chiave nell’area di lavoro Opportunità. Quando viene implementata un’ottimizzazione idonea, Adobe Brand Visibility:
 
-1. Acquisisce le prestazioni della linea di base prima di distribuire l’ottimizzazione.
-1. Distribuisce l’ottimizzazione negli URL selezionati.
-1. Misura le prestazioni in un periodo di valutazione fisso.
+1. Acquisisce le prestazioni della linea di base prima di implementare l’ottimizzazione.
+1. Implementa l’ottimizzazione negli URL selezionati.
+1. Misura le prestazioni nel corso di un periodo di valutazione prefissato.
 1. Confronta i risultati prima e dopo l’ottimizzazione.
-1. Genera un’analisi di impatto in Opportunity Workspace.
+1. Genera un’analisi di impatto nell’area di lavoro Opportunità.
 
-Questo flusso di lavoro offre un&#39;esperienza di ottimizzazione end-to-end, dalla fase di raccomandazione a quella di impatto quantificabile, con il minimo sforzo manuale.
+Questo flusso di lavoro offre un’esperienza di ottimizzazione end-to-end, dalla fase del consiglio a quella dell’impatto quantificabile, con il minimo sforzo manuale.
 
-![Scheda Strategia in Opportunity Workspace che mostra i risultati chiave e il processo di ottimizzazione per una strategia di Visibilità dei contenuti di ripristino completata](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
+![Scheda Strategia nell’area di lavoro Opportunità dei risultati chiave e del processo di ottimizzazione di una strategia Recupera visibilità dei contenuti completata](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
 
-![Riepilogo prestazioni con valori di previsione, post-ottimizzazione e modifica insieme a un grafico Tendenza citazione](/help/dashboards/opportunities/assets/impact-measurement-engine-performance-summary.png)
+![Riepilogo delle prestazioni illustrante i valori per linea di base, post-ottimizzazione e cambiamento insieme a un grafico della Tendenza del tasso di citazioni](/help/dashboards/opportunities/assets/impact-measurement-engine-performance-summary.png)
 
-![Analisi dettagliata che mostra le metriche delle Visibilità dei contenuti e il raggruppamento delle prestazioni dei prompt](/help/dashboards/opportunities/assets/impact-measurement-engine-detailed-analysis.png)
+![Analisi dettagliata che mostra le metriche di visibilità dei contenuti e il raggruppamento delle prestazioni dei prompt](/help/dashboards/opportunities/assets/impact-measurement-engine-detailed-analysis.png)
 
-![Tabella dei migliori esecutori URL e Nuovi URL Suddivisione citata per piattaforma](/help/dashboards/opportunities/assets/impact-measurement-engine-top-url-performers.png)
+![Tabella degli URL dalle prestazioni migliori, e raggruppamento dei Nuovi URL citati per piattaforma](/help/dashboards/opportunities/assets/impact-measurement-engine-top-url-performers.png)
 
 ## Domande frequenti
 
-**Quanto tempo impiegano le misurazioni di ottimizzazione?**
+**Quanto tempo richiedono le misurazioni di ottimizzazione?**
 
-Gli esperimenti di recupero delle Visibilità dei contenuti in genere si completano in circa due settimane. Durante questo periodo, Impact Measurement Engine valuta continuamente l&#39;ottimizzazione implementata prima di generare l&#39;impact analysis.
+Gli esperimenti “Recupera visibilità dei contenuti” richiedono solitamente circa due settimane.Durante questo periodo, il Motore di misurazione dell’impatto valuta continuamente l’ottimizzazione implementata prima di generare l’analisi dell’impatto.
 
-**Come selezionare gli URL per l&#39;ottimizzazione?**
+**Come selezionare gli URL da sottoporre all’ottimizzazione?**
 
-Per risultati significativi, è consigliabile includere almeno 20 URL dal filtro *URL ad alto impatto* in ogni distribuzione. Il filtro *URL ad alto impatto* identifica le pagine che molto probabilmente trarranno beneficio dall&#39;ottimizzazione. Per Recover Visibilità dei contenuti, si tratta di pagine che gli agenti di intelligenza artificiale hanno difficoltà a leggere e che hanno un traffico agente sufficiente per una misurazione affidabile.
+Per risultati significativi, è consigliabile includere almeno 20 URL dal filtro *URL ad alto impatto* in ciascuna implementazione. Il filtro *URL ad alto impatto* identifica le pagine che molto probabilmente trarranno beneficio dall’ottimizzazione. Nel caso di “Recupera visibilità dei contenuti”, si tratta di pagine che gli agenti IA hanno difficoltà a leggere e che presentano un traffico da IA agentica sufficiente ai fini di una misurazione affidabile.
 
-Un campione di dimensioni maggiori consente di tenere conto della variabilità naturale delle risposte di IA e produce risultati più affidabili. Per i clienti di prova, consigliamo di distribuire un massimo di 50 URL in una singola distribuzione, quando possibile.
+Un campione di dimensioni maggiori consente di tenere conto della variabilità naturale delle risposte IA e produce risultati più affidabili. Per i clienti della versione di prova consigliamo, ove possibile, di implementare un massimo di 50 URL in una singola implementazione.
 
-**Devo utilizzare il filtro URL ad alto impatto per distribuire le ottimizzazioni?**
+**Devo utilizzare il filtro URL ad alto impatto per implementare le ottimizzazioni?**
 
-No. Puoi ottimizzare qualsiasi pagina. Tuttavia, le distribuzioni che includono *URL ad alto impatto* hanno più probabilità di qualificarsi per la misurazione dell&#39;impatto e produrre risultati significativi.
+No. Puoi ottimizzare qualsiasi pagina. Tuttavia, le implementazioni che includono *URL ad alto impatto* hanno più probabilità di essere considerate ai fini della misurazione dell’impatto e produrre risultati significativi.
 
-**Che impatto ha l&#39;ottimizzazione delle misure del motore di misurazione Impact?**
+**In che modo il Motore di misurazione dell’impatto misura l’impatto dell’ottimizzazione?**
 
-Quando distribuisci un’opportunità supportata come Recover Visibilità dei contenuti, Impact Measurement Engine genera automaticamente un set dedicato di prompt di misurazione personalizzati in base agli URL selezionati. Questi prompt misurano le prestazioni correnti delle pagine prima che vengano ottimizzate e vengono quindi eseguiti nuovamente durante il periodo di post-ottimizzazione per quantificare le modifiche nelle risposte AI.
+Quando implementi un’opportunità supportata come “Recupera visibilità dei contenuti”, il Motore di misurazione dell’impatto genera automaticamente un set dedicato di prompt di misurazione personalizzati in base agli URL selezionati. Questi prompt misurano le prestazioni correnti delle pagine prima che vengano ottimizzate e vengono quindi eseguiti nuovamente per tutto il periodo di post-ottimizzazione per quantificare i cambiamenti nelle risposte IA.
 
-**Dove è possibile visualizzare i prompt di misurazione? Questi vengono conteggiati nella mia quota Prompt?**
+**Dove posso visualizzare i prompt di misurazione? Vengono conteggiati nella mia quota di prompt?**
 
-I prompt di misurazione utilizzati per l’esperimento sono disponibili nella strategia corrispondente all’interno di Opportunity Workspace. Questi prompt vengono creati specificamente per l&#39;esperimento e rimangono attivi solo durante il periodo di misurazione.
+I prompt di misurazione utilizzati per l’esperimento sono disponibili nella Strategia corrispondente all’interno dell’area di lavoro Opportunità. Questi prompt sono creati appositamente per l’esperimento e rimangono attivi solo durante il periodo di misurazione.
 
-Per garantire una valutazione imparziale, questi vengono tenuti separati dalla libreria Prompt, non vengono conteggiati ai fini della quota Prompt e vengono automaticamente ritirati al termine del periodo di misurazione. In questo modo, le metriche di Presenza dei brand continuative non verranno influenzate dagli esperimenti.
+Per garantire una valutazione imparziale, vengono tenuti separati dalla tua Libreria dei prompt, non vengono conteggiati ai fini della quota di prompt e vengono automaticamente ritirati al termine del periodo di misurazione. In questo modo, le metriche di Presenza del brand in corso non verranno influenzate dagli esperimenti.
 
-**Che tipo di informazioni fornisce il motore di misurazione dell&#39;impatto?**
+**Che tipo di informazioni fornisce il Motore di misurazione dell’impatto?**
 
-Per le distribuzioni di Recover Visibilità dei contenuti, Impact Measurement Engine segnala principalmente le modifiche apportate alla frequenza di citazioni e alla Visibilità dei contenuti, oltre a ulteriori informazioni quali URL con prestazioni migliori, URL appena citati e prompt che mostrano prestazioni migliorate. Queste informazioni sono disponibili nella strategia corrispondente creata in Opportunity Workspace.
+Per le implementazioni “Recupera visibilità dei contenuti”, il Motore di misurazione dell’impatto segnala principalmente le modifiche apportate al tasso di citazioni e alla visibilità dei contenuti, oltre a ulteriori informazioni quali URL con le migliori prestazioni, URL appena citati e prompt che mostrano prestazioni migliorate. Questi insight sono disponibili nella Strategia corrispondente creata nell’area di lavoro Opportunità.
 
-**L&#39;analisi di impatto fornisce informazioni approfondite su ogni URL della distribuzione?**
+**L’analisi dell’impatto fornisce insight su ogni URL dell’implentazione?**
 
-No. Ogni pagina selezionata è ottimizzata, ma il motore di misurazione dell&#39;impatto può misurare solo pagine con dati sufficienti a produrre risultati affidabili. L’analisi utilizza un sottoinsieme rappresentativo degli URL distribuiti per riflettere l’impatto complessivo sull’ottimizzazione.
+No. Ogni pagina selezionata è ottimizzata, ma il Motore di misurazione dell’impatto può misurare solo pagine aventi dati sufficienti per produrre risultati affidabili. L’analisi utilizza un sottoinsieme rappresentativo degli URL implementati per riflettere l’impatto complessivo sull’ottimizzazione.
 
-**La stagionalità potrebbe influire sui risultati dell&#39;analisi?**
+**La stagionalità potrebbe influire sui risultati dell’analisi?**
 
-No. Il motore di misurazione dell’impatto valuta un set fisso di prompt di misurazione prima e dopo la distribuzione, garantendo un confronto tra mele e mele. Anche se la stagionalità può influenzare metriche quali il traffico del sito web o la popolarità della pagina, non influisce sul Tasso di citazione o sui miglioramenti delle Visibilità dei contenuti riportati dall’analisi dell’impatto.
+No. Il Motore di misurazione dell’impatto valuta un set fisso di prompt di misurazione prima e dopo l’implementazione, garantendo un confronto alla pari. Anche se la stagionalità può influenzare metriche quali il traffico sul sito web o la popolarità della pagina, non influisce sul tasso di citazione o sui miglioramenti della visibilità dei contenuti riportati dall’analisi dell’impatto.
 
-**Perché non viene visualizzata un&#39;analisi di impatto per la distribuzione?**
+**Perché non visualizzo un’analisi dell’impatto per la mia implementazione?**
 
-L’analisi di impatto viene generata solo per le distribuzioni idonee. Per essere idonea, una distribuzione deve:
+L’analisi dell’impatto viene generata solo per le implementazioni idonee.Per essere idonea, un’implementazione deve:
 
-* Includi almeno 20 URL dal filtro *URL ad alto impatto*
-* Essere per un&#39;opportunità supportata, ad esempio Recover Visibilità dei contenuti.
+* Includere almeno 20 URL dal filtro *URL ad alto impatto*
+* Riguardare un’opportunità supportata, ad esempio il recupero della visibilità dei contenuti.
 
-Se questi criteri non sono soddisfatti, le pagine vengono comunque ottimizzate, ma potrebbe non essere generata un’analisi di impatto.
+Se questi criteri non sono soddisfatti, le pagine vengono comunque ottimizzate, ma potrebbe non essere generata un’analisi dell’impatto.
 
 **Posso modificare le mie pagine durante il periodo di misurazione?**
 
-È consigliabile evitare ulteriori modifiche al contenuto delle pagine incluse nella distribuzione durante il periodo di misurazione. Mantenere queste pagine invariate garantisce che qualsiasi miglioramento misurato possa essere attribuito con sicurezza all’ottimizzazione implementata.
+Consigliamo di evitare ulteriori modifiche ai contenuti delle pagine incluse nell’implementazione durante il periodo di misurazione.Mantenere queste pagine invariate garantisce che qualsiasi miglioramento misurato possa essere attribuito con sicurezza all’ottimizzazione implementata.

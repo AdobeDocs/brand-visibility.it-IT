@@ -1,6 +1,6 @@
 ---
 title: Recupera visibilità dei contenuti
-description: Scopri come Adobe Brand Visibility identifica le pagine in cui i contenuti critici sono nascosti dagli agenti di intelligenza artificiale e come recuperare tale visibilità utilizzando l’ottimizzazione basata su Edge.
+description: Scopri come Adobe Brand Visibility identifica le pagine in cui i contenuti importanti sono nascosti agli agenti IA e come recuperarne la visibilità utilizzando l’ottimizzazione basata su rete edge.
 feature: Opportunities
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
@@ -18,9 +18,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 933
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
@@ -45,43 +45,43 @@ Questa opportunità può essere ottimizzata mediante l’[ottimizzazione nella r
 
 ## Come funziona
 
-Adobe Brand Visibility analizza le pagine confrontando ciò a cui gli agenti di intelligenza artificiale possono accedere rispetto a ciò che è effettivamente presente sulla pagina. Le pagine che ricevono un traffico da IA agentica elevato ma hanno una bassa visibilità dei contenuti vengono proposte nella tabella degli **URL con suggerimenti**, ordinate per priorità in base al volume di traffico da IA agentica.
+Adobe Brand Visibility analizza le tue pagine confrontando ciò a cui gli agenti IA possono accedere con ciò che è effettivamente presente sulla pagina. Le pagine che ricevono un traffico da IA agentica elevato ma presentano una bassa visibilità dei contenuti vengono mostrate nella tabella **URL con suggerimenti**, ordinate per priorità in base al volume di traffico da IA agentica.
 
-Per ogni URL interessato, Adobe Brand Visibility fornisce:
+Per ciascun URL interessato, Adobe Brand Visibility fornisce:
 
 - **L’analisi IA**: descrizione del contenuto mancante e del motivo della sua rilevanza per la citabilità negli LLM, insieme a un elenco di riferimenti al contenuto che potrebbero essere recuperati
 - **La visibilità dei contenuti**: percentuale di contenuti attualmente visibili agli agenti IA in quella pagina
 - **Il rapporto di guadagno dei contenuti**: moltiplicatore stimato dei contenuti recuperabili se viene applicata l’ottimizzazione
 - **L’anteprima**: confronto di HTML affiancati che mostra l’aspetto attuale della pagina rispetto a quello successivo all’ottimizzazione, affinché tu possa convalidare la modifica prima dell’implementazione
 
-La correzione viene applicata utilizzando[Ottimizza su Edge](/help/dashboards/optimize-at-edge/overview.md), la funzionalità di implementazione basata su Edge di Adobe che offre un’istantanea HTML con pre-rendering completo e ottimizzata per l’IA agli user agent di LLM a livello CDN, recuperando contenuti precedentemente nascosti senza intervenire sul CMS.
+La correzione viene applicata utilizzando l’[ottimizzazione nella rete edge](/help/dashboards/optimize-at-edge/overview.md), la funzionalità di implementazione basata su rete edge di Adobe che offre agli user agent di LLM un’istantanea HTML con pre-rendering completo e ottimizzata per l’IA a livello CDN, recuperando contenuti precedentemente nascosti senza intervenire sul CMS.
 
 <!-- [URLs with suggestions](/help/dashboards/opportunities/assets/recover-content-visibility-urls.png)-->
 
 ## URL con suggerimenti
 
-La tabella degli **URL con suggerimenti** elenca tutte le pagine interessate e può essere filtrata per classificazione. Per ciascun URL puoi:
+La tabella degli **URL con suggerimenti** elenca tutte le pagine interessate e può essere filtrata per classificazione. Per ciascun URL è possibile:
 
 - **Espandere la riga** per visualizzare l’analisi IA, inclusi i contenuti mancanti e il motivo della rilevanza.
 - **Mostrare l’anteprima** del confronto di HTML affiancati tra la pagina corrente e la versione successiva all’ottimizzazione.
 - **Contrassegnarlo come corretto** dopo aver risolto il problema.
 - **Ignorare** i suggerimenti non pertinenti.
 
-I suggerimenti sono organizzati in tre viste: **Suggerimenti correnti**, **Suggerimenti corretti** e **Suggerimenti ignorati**. Una volta implementato, un suggerimento passa in Suggerimenti corretti con stato **Ottimizzato** e un’azione **Visualizza live** per verificare che l’ottimizzazione sia attiva per il traffico da IA agentica. È inoltre possibile ripristinare la versione precedente dei suggerimenti corretti in qualsiasi momento.
+I suggerimenti sono organizzati in tre viste: **Suggerimenti correnti**, **Suggerimenti risolti** e **Suggerimenti ignorati**. Una volta implementato, un suggerimento passa in Suggerimenti risolti con stato **Ottimizzato** e un’azione **Visualizza live** per verificare che l’ottimizzazione sia attiva per il traffico da IA agentica. È inoltre possibile ripristinare la versione precedente dei suggerimenti risolti in qualsiasi momento.
 
-![Suggerimenti corretti con stato Ottimizzato](/help/dashboards/opportunities/assets/recover-content-visibility-fixed.png)
+![Suggerimenti risolti con stato Ottimizzato](/help/dashboards/opportunities/assets/recover-content-visibility-fixed.png)
 
 ## Implementazione dell’ottimizzazione
 
-Dopo aver rivisto i suggerimenti e selezionato gli URL da ottimizzare, fai clic su **Implementa ottimizzazioni** per pubblicare la correzione su Edge CDN. Una finestra di dialogo di conferma **Implementa su Edge** mostra gli URL selezionati, il loro tipo (Pre-rendering) e il suggerimento applicato. Dopo l’implementazione, una schermata conferma gli URL ottimizzati correttamente.
+Dopo aver rivisto i suggerimenti e selezionato gli URL da ottimizzare, fai clic su **Implementa ottimizzazioni** per pubblicare la correzione al livello edge della rete CDN. La finestra di dialogo di conferma **Implementa su rete edge** mostra gli URL selezionati, il loro tipo (Pre-rendering) e il suggerimento applicato. Dopo l’implementazione, una schermata conferma gli URL ottimizzati correttamente.
 
 >[!NOTE]
 >
->L’implementazione delle ottimizzazioni richiede il completamento del processo di onboarding Ottimizza su Edge. Se non hai ancora effettuato l’onboarding, facendo clic su **Implementa ottimizzazioni** ti consentirà di passare al processo di onboarding. Per informazioni complete sul funzionamento di Ottimizza su Edge, sui provider CDN supportati e sul processo di onboarding, consulta la pagina [Ottimizza su Edge](/help/dashboards/optimize-at-edge/overview.md).
+>Per implementare le ottimizzazioni, deve essere stato completato il processo di onboarding della funzionalità di ottimizzazione nella rete edge. Se non hai ancora effettuato l’onboarding, facendo clic su **Implementa ottimizzazioni** ti consentirà di passare al processo di onboarding. Per informazioni complete su come funziona l’ottimizzazione nella rete edge, sui provider CDN supportati e sul processo di onboarding, consulta la pagina [Ottimizzazione nella rete edge](/help/dashboards/optimize-at-edge/overview.md).
 
-![Finestra di dialogo Ottimizza su Edge](/help/dashboards/opportunities/assets/recover-content-visibility-deploy.png)
+![Finestra di dialogo Implementa nella rete edge](/help/dashboards/opportunities/assets/recover-content-visibility-deploy.png)
 
-## Prova nella demo
+## Provalo nella demo
 
 Guarda in azione l’opportunità Recupera visibilità dei contenuti utilizzando l’ambiente demo di Frescopa.
 
@@ -95,16 +95,16 @@ La maggior parte dei siti web moderni si basa su JavaScript per caricare contenu
 
 **Questa ottimizzazione interessa i visitatori umani o i bot della SEO?**
 
-No. Ottimizza su Edge è mirato solo agli user agent di IA. I visitatori umani e i bot della SEO ricevono la pagina originale esattamente come prima, senza variazioni della loro esperienza o delle loro prestazioni.
+No. L’ottimizzazione nella rete edge è rivolta solo agli agenti utente IA. I visitatori umani e i bot della SEO ricevono la pagina originale esattamente come prima, senza variazioni della loro esperienza o delle loro prestazioni.
 
 **Devo cambiare il mio CMS o coinvolgere sviluppatori?**
 
-No. L’ottimizzazione è applicata alla CDN Edge non richiede modifiche di authoring, implementazioni del codice o coinvolgimento degli sviluppatori. Una volta effettuato l’onboarding per ottimizzare in Edge, puoi distribuire e ripristinare le modifiche in pochi minuti direttamente dall’interfaccia di Adobe Brand Visibility.
+No. L’ottimizzazione viene applicata al livello edge della rete CDN e non richiede modifiche di authoring, implementazioni del codice né il coinvolgimento di sviluppatori. Una volta effettuato l’onboarding per l’ottimizzazione nella rete edge, puoi implementare e ripristinare la versione precedente delle modifiche in pochi minuti direttamente dall’interfaccia di Adobe Brand Visibility.
 
 **Cosa succede se il contenuto della mia pagina cambia dopo la distribuzione?**
 
-Per Recover Visibilità dei contenuti, Adobe Brand Visibility utilizza le impostazioni TTL della cache ridotta in modo che qualsiasi aggiornamento del contenuto sul sito attivi un aggiornamento in pochi minuti. Gli agenti IA riceveranno sempre la versione più aggiornata del contenuto.
+Per l’opportunità Recupera visibilità dei contenuti, Adobe Brand Visibility utilizza impostazioni TTL di cache ridotta, in modo che qualsiasi aggiornamento dei contenuti sul sito possa attivare un aggiornamento in pochi minuti. Gli agenti IA riceveranno sempre la versione più aggiornata del contenuto.
 
-**Come posso iniziare a usare Ottimizza su Edge?**
+**Come posso iniziare a usare l’ottimizzazione nella rete edge?**
 
-Consulta la pagina [Ottimizza su Edge](/help/dashboards/optimize-at-edge/overview.md) per il processo di onboarding completo, le guide alla configurazione CDN e i prerequisiti.
+Consulta la pagina [Ottimizzazione nella rete edge](/help/dashboards/optimize-at-edge/overview.md) per il processo di onboarding completo, le guide alla configurazione CDN e i prerequisiti.

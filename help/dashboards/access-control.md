@@ -1,6 +1,6 @@
 ---
 title: Controllo degli accessi
-description: Scopri le differenze tra gli utenti assegnati ai prodotti e quelli organizzativi in Adobe Brand Visibility, cosa visualizzano gli utenti di sola lettura nell’interfaccia utente e come gli amministratori assegnano l’accesso in Adobe Admin Console.
+description: Scopri le differenze tra utenti assegnati ai prodotti e utenti organizzativi in Adobe Brand Visibility, cosa possono visualizzare gli utenti di sola lettura nell’interfaccia utente e come gli amministratori assegnano l’accesso in Adobe Admin Console.
 feature: Customer Configuration
 autotag-review: '2026-07-15T16:44:26.227Z'
 TQID: 'https://experienceleague.adobe.com/km1BB-gqTl1U92LhHxbXtoH4MTA2tLXS3mPx5u9rEoQ'
@@ -17,16 +17,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 619
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # Controllo degli accessi
 
-Adobe Brand Visibility supporta il controllo degli accessi di base, in base agli utenti tipo. Questa funzionalità è disponibile solo per i **clienti a pagamento** ed è abilitata su richiesta. Non è disponibile per chi usa la versione di prova.
+Adobe Brand Visibility supporta il controllo degli accessi di base, in funzione degli utenti tipo.Questa funzionalità è disponibile solo per i **clienti a pagamento** ed è abilitata su richiesta. Non è disponibile per chi usa la versione di prova.
 
 >[!IMPORTANT]
 >
@@ -37,14 +37,14 @@ Adobe Brand Visibility supporta il controllo degli accessi di base, in base agli
 Se sei assegnato al prodotto, disponi delle stesse funzionalità di un utente organizzativo standard, oltre alle seguenti autorizzazioni:
 
 * Accesso in scrittura in [Configurazione cliente](/help/dashboards/customer-configuration.md) per prompt, categorie, argomenti e impostazioni correlate.
-* Distribuzione delle ottimizzazioni di [Ottimizza su Edge](/help/dashboards/optimize-at-edge/overview.md) e gestione dei suggerimenti.
+* Implementazione delle [ottimizzazioni nella rete edge](/help/dashboards/optimize-at-edge/overview.md) e gestione dei suggerimenti.
 * Gestione delle configurazioni di Google Search Console.
-* Gestione delle configurazioni “Ottimizza su Edge” e “CDN”.
+* Gestione delle configurazioni per ottimizzazione nella rete edge e CDN.
 * Esegui l’onboarding di un nuovo sito.
 
 ## Utenti organizzativi {#organizational-users}
 
-Gli utenti organizzativi sono utenti standard **non** assegnati al prodotto. Se sei un utente dell&#39;organizzazione, hai accesso **in sola lettura** alle [dashboard di Adobe Brand Visibility](/help/dashboards/dashboards-overview.md) e alle visualizzazioni correlate. Si applicano le seguenti restrizioni.
+Gli utenti organizzativi sono utenti standard **non** assegnati al prodotto. Se sei un utente organizzativo, disponi dell’accesso **in sola lettura** alle [dashboard di Adobe Brand Visibility](/help/dashboards/dashboards-overview.md) e alle viste correlate.Si applicano le seguenti restrizioni.
 
 ### Configurazione cliente {#customer-configuration-restrictions}
 
@@ -98,7 +98,7 @@ Per queste pagine:
 
   ![Avviso in linea quando è obbligatorio l’accesso all’implementazione](/help/dashboards/assets/access-control-deploy-alert.png)
 
-  ![Azioni per l’implementazione di Ottimizza su Edge nascoste per gli utenti di sola lettura](/help/dashboards/assets/access-control-optimize-at-edge.png)
+  ![Le azioni per implementare l’ottimizzazione nella rete edge sono nascoste per gli utenti con accesso in sola lettura](/help/dashboards/assets/access-control-optimize-at-edge.png)
 
 ### Configurazione dei prompt per Google Search Console {#gsc-restrictions}
 
@@ -118,7 +118,7 @@ Per queste pagine:
 Un **amministratore di sistema** della tua organizzazione può utilizzare [Adobe Admin Console](https://adminconsole.adobe.com/) per assegnare Adobe Brand Visibility a un utente o a un gruppo.
 
 1. Accedi ad [Adobe Admin Console](https://adminconsole.adobe.com/) con un account con diritti amministrativi per la tua organizzazione.
-1. Assegna il profilo di prodotto Adobe Brand Visibility (o la licenza di prodotto equivalente della tua organizzazione) all’utente o al gruppo che deve ricevere le funzionalità assegnate al prodotto.
+1. Assegna il profilo dl prodotto Adobe Brand Visibility (o il diritto per un prodotto equivalente della tua organizzazione) all’utente o al gruppo che deve ricevere le funzionalità assegnate al prodotto.
 
 Per i passaggi dettagliati, consulta [Gestione dei prodotti in Admin Console](https://helpx.adobe.com/it/enterprise/using/manage-products.html) e [Gestire i gruppi di utenti](https://helpx.adobe.com/it/enterprise/using/user-groups.html).
 

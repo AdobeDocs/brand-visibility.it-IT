@@ -1,6 +1,6 @@
 ---
 title: Analisi Wikipedia
-description: Scopri come Adobe Brand Visibility analizza la presenza della tua azienda su Wikipedia e fornisce consigli per migliorare la visibilità dei brand nei risultati delle Ricerche IA.
+description: Scopri come Adobe Brand Visibility analizza la presenza della tua azienda su Wikipedia e fornisce consigli per migliorare la visibilità del brand nei risultati di ricerca IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:40.599Z'
 TQID: 'https://experienceleague.adobe.com/6hIopMgj9ZrnFAV3XqzS1XIotYtBZc4GTKlcLbl8uiU'
@@ -16,9 +16,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 984
-ht-degree: 88%
+ht-degree: 100%
 
 ---
 
@@ -41,7 +41,7 @@ Il tuo articolo viene analizzato in base a cinque dimensioni:
 
 ## Come funziona
 
-Adobe Brand Visibility raccoglie la pagina Wikipedia della tua azienda e la confronta con un insieme di concorrenti del settore identificati automaticamente in base alla tua categoria aziendale. Per ciascuna dimensione, calcola il tuo divario rispetto alla media del settore e genera consigli specifici e prioritari con origini dati di supporto.
+Adobe Brand Visibility estrae la pagina Wikipedia della tua azienda e la confronta con la concorrenza del settore, identificata automaticamente in base alla tua categoria di business. Per ciascuna dimensione, calcola il tuo divario rispetto alla media del settore e genera consigli specifici e prioritari con origini dati di supporto.
 
 I risultati vengono visualizzati in tre schede:**Suggerimenti e indicazioni**, **Confronto di mercato** e **Il tuo articolo**.
 
@@ -73,7 +73,7 @@ I consigli vengono mostrati solo quando la condizione pertinente è soddisfatta 
 | Aggiungere la sezione leadership e dirigenza | Media |
 | Aggiungere immagini per raggiungere gli standard del settore | Media |
 | Aggiungere categorie per migliorare la reperibilità | Bassa |
-| Stato della qualità dell’articolo | Informativa |
+| Stato della qualità dell’articolo | Informativo |
 
 Ciascun consiglio comprende:
 
@@ -103,7 +103,7 @@ Comprende:
 - **Raggruppamento della qualità dei riferimenti**: categorizzazione dei riferimenti (autorevole, settore, accademico, PR azienda, altro).
 - **Dati infobox**: tutti i campi attualmente popolati nella tua infobox.
 
-## Prova nella demo
+## Provalo nella demo
 
 Guarda in azione l’opportunità Analisi di Wikipedia utilizzando l’ambiente demo di Frescopa.
 
@@ -125,11 +125,11 @@ I concorrenti vengono identificati automaticamente in base alla classificazione 
 
 **Come posso modificare la mia pagina Wikipedia?**
 
-Le modifiche a Wikipedia devono essere effettuate direttamente su Wikipedia seguendo le relative [linee guida editoriali](https://en.wikipedia.org/wiki/Wikipedia:Editing_policy). Adobe Brand Visibility fornisce le specifiche raccomandazioni e le fonti di dati necessarie; le modifiche sono direttamente disponibili su Wikipedia. Se il tuo articolo è stato contrassegnato per problemi di tono, rivedi il [criterio del punto di vista neutro](https://it.wikipedia.org/wiki/Wikipedia:Punto_di_vista_neutrale) di Wikipedia prima di apportare modifiche.
+Le modifiche a Wikipedia devono essere effettuate direttamente su Wikipedia seguendo le relative [linee guida editoriali](https://en.wikipedia.org/wiki/Wikipedia:Editing_policy). Adobe Brand Visibility fornisce i consigli specifici e le fonti dei dati necessarie. Le modifiche sono effettuate su Wikipedia. Se il tuo articolo è stato contrassegnato per problemi di tono, rivedi il [criterio del punto di vista neutro](https://it.wikipedia.org/wiki/Wikipedia:Punto_di_vista_neutrale) di Wikipedia prima di apportare modifiche.
 
 **Posso applicare i consigli direttamente da Adobe Brand Visibility?**
 
-Non direttamente. Le modifiche a Wikipedia devono essere apportate sulla stessa Wikipedia. Adobe Brand Visibility spiega esattamente cosa correggere, perché è importante e dove trovare le fonti di supporto per il backup delle modifiche.
+Non direttamente. Le modifiche a Wikipedia devono essere apportate sulla stessa Wikipedia. Adobe Brand Visibility indica esattamente cosa correggere, perché è importante e dove trovare le fonti di supporto per il backup delle modifiche.
 
 **Con quale frequenza viene aggiornata l’analisi?**
 

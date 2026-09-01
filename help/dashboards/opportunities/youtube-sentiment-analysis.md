@@ -1,6 +1,6 @@
 ---
 title: Analisi del sentiment YouTube
-description: Scopri come Adobe Brand Visibility analizza i video e i commenti di YouTube per formulare consigli per migliorare la percezione e la visibilità del tuo marchio nella Ricerca IA dei risultati.
+description: Scopri come Adobe Brand Visibility analizza i video e i commenti di YouTube per proporre consigli su come migliorare la percezione e la visibilità del tuo brand nei risultati delle ricerche IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
 TQID: 'https://experienceleague.adobe.com/qWlMzK13noSQULxakuUKHlDGZ-307yJjGJ4vsru2W6M'
@@ -16,9 +16,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1257
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -45,7 +45,7 @@ Il tuo brand viene analizzato in base a sei dimensioni:
 
 ## Come funziona
 
-Adobe Brand Visibility monitora i video YouTube citati dai sistemi di intelligenza artificiale per i prompt nel set di prompt della dashboard di Presenza dei brand. Quando vengono rilevati video citati, il sistema analizza tali video e i relativi commenti per individuare menzioni del brand, sentiment, share of voice e citazioni generate dall’IA. Questo strumento confronta le prestazioni del tuo brand con quelle della concorrenza di mercato e dei brand correlati, identifica gli argomenti ricorrenti che influenzano il sentiment e genera consigli per colmare le lacune nella percezione.
+Adobe Brand Visibility monitora i video di YouTube citati dai sistemi di IA in base ai prompt presenti nel set di prompt della dashboard Presenza del brand. Quando vengono rilevati video citati, il sistema analizza tali video e i relativi commenti per individuare menzioni del brand, sentiment, share of voice e citazioni generate dall’IA. Questo strumento confronta le prestazioni del tuo brand con quelle della concorrenza di mercato e dei brand correlati, identifica gli argomenti ricorrenti che influenzano il sentiment e genera consigli per colmare le lacune nella percezione.
 
 Se nel set di prompt non sono presenti video di YouTube, questa opportunità non verrà visualizzata nella dashboard.
 
@@ -53,7 +53,7 @@ I risultati vengono visualizzati in due schede:**Consigli** e **Prestazioni**.
 
 ## Suggerimenti
 
-Questa scheda mostra i consigli per migliorare la percezione del tuo brand su YouTube. I consigli sono organizzati in tre sottoschede: **Consigli attuali**, **Consigli corretti** e **Consigli ignorati**.
+Questa scheda mostra i consigli per migliorare la percezione del tuo brand su YouTube. I consigli sono organizzati in tre sottoschede: **Suggerimenti correnti**, **Sggerimenti risolti** e **Suggerimenti ignorati**.
 
 ![Scheda suggerimenti](/help/dashboards/opportunities/assets/youtube-sentiment-suggestions.png)
 
@@ -134,7 +134,7 @@ Una tabella di argomenti ricorrenti identificati nei contenuti analizzati, che m
 
 La tabella **Argomenti** viene visualizzata nella stessa vista Prestazioni della tabella Video. Consulta la figura nella sezione [Video](#videos) precedente.
 
-## Prova nella demo
+## Provalo nella demo
 
 Scopri l’opportunità di analisi del sentiment di YouTube in azione utilizzando l’ambiente dimostrativo di Frescopa.
 
@@ -154,7 +154,7 @@ Questa opportunità viene visualizzata solo quando i video di YouTube vengono ri
 
 Il sentiment complessivo riflette il tono aggregato dei contenuti in cui viene menzionato il brand: favorevole, neutro o sfavorevole. Viene calcolato separatamente per video e commenti, in quanto questi possono differire in modo significativo.
 
-**Che cos&#39;è la share of voice?**
+**Che cos’è la share of voice?**
 
 La share of voice è la percentuale di menzioni totali del tuo brand all’interno di un singolo contenuto o di tutti i contenuti analizzati, calcolata rispetto a tutti gli altri brand menzionati.
 

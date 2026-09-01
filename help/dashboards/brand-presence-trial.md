@@ -1,6 +1,6 @@
 ---
-title: Presenza dei brand (versione di prova)
-description: Scopri come utilizzare l’esperienza di prova del dashboard Presenza dei brand per comprendere come viene percepito il brand a livello di risposte generate dall’intelligenza artificiale.
+title: Presenza del brand (versione di prova)
+description: Scopri come utilizzare la dashboard Presenza del brand per comprendere come viene percepito il tuo brand a livello di risposte generate dall’IA.
 feature: Brand Presence
 autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
@@ -17,26 +17,26 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1364
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
 
-# Presenza del brand {#brand-presence}
+# La funzione Presenza del brand {#brand-presence}
 
 La dashboard Presenza del brand fornisce una panoramica dettagliata di come viene percepito il tuo brand a livello di risposte generate dall’IA. Mostra dove, con quale frequenza e in quale contesto viene menzionato il tuo brand. Puoi utilizzare la dashboard per misurare la visibilità, tenere traccia delle citazioni ed esplorare le tendenze del sentiment. La dashboard è suddivisa in diverse sezioni, ciascuna delle quali fornisce insight diversi. Sono inoltre disponibili filtri personalizzabili per aiutarti a perfezionare i dati visualizzati.
 
-![Panoramica Presenza dei brand (di prova) con filtri, metriche chiave, monitoraggio del mercato, analisi del sentiment e approfondimenti sui dati](/help/dashboards/assets/brand-presence-trial-overview.png)
+![Panoramica della presenza del brand (versione di prova) con filtri, metriche chiave, tracciamento del mercato, analisi del sentiment e insight sui dati](/help/dashboards/assets/brand-presence-trial-overview.png)
 
-Se stai passando da questa esperienza di prova all&#39;esperienza avanzata basata su Semrush, consulta [Passaggio da prova a avanzata](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced).
+Se stai passando dall’esperienza della versione di prova a quella avanzata basata su Semrush, consulta [Transizione dalla versione di prova a quella avanzata](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced).
 
-Passa a **Presenza dei brand**. Nell’elenco a discesa del brand, seleziona il brand che desideri analizzare oppure scegli **Tutti i brand** per visualizzare la visibilità dell’intero set di brand.
+Passa a **Presenza del brand**. Nell’elenco a discesa del brand, seleziona il brand che desideri analizzare oppure scegli **Tutti i brand** per visualizzare la visibilità dell’intero set di brand.
 
 <!-- ![Brand Presence overview](/help/dashboards/assets/brand-main.png)-->
 
-Questa pagina descrive quanto segue:
+Questa pagina descrive in dettaglio quanto segue:
 
 * [Filtri](#filters)
 * [Metriche di panoramica](##key-metrics)
@@ -51,7 +51,7 @@ Nella parte superiore della pagina, puoi applicare i filtri per definire la vist
 * **Intervallo di date**: seleziona l’arco temporale per i dati da visualizzare. Ad esempio, le ultime 4 settimane. Puoi anche personalizzare il periodo di tempo selezionando l’opzione **Settimane personalizzate**.
 * **Categoria**: filtra i risultati visualizzati in base a categorie predefinite o personalizzate.
 * **Argomento**: filtra per argomento per analizzare i temi dei contenuti e le aree tematiche in cui il tuo brand appare nelle risposte IA.
-* **Piattaforma**: scegli quale motore di IA analizzare. Adobe Brand Visibility attualmente supporta ChatGPT, le panoramiche di IA di Google, la modalità di intelligenza artificiale di Google, il Co-pilota di Microsoft, Google Gemini e Perplexity.
+* **Piattaforma**: scegli quale motore di IA analizzare. Attualmente Adobe Brand Visibility supporta ChatGPT, Google AI Overviews, Google AI Mode, Microsoft Copilot, Google Gemini e Perplexity.
 * **Origine prompt**: scegli l’origine dei prompt. L’origine può essere inserita dall’utente o generata dall’IA.
 * **Branding del prompt**: filtra i risultati in base a prompt con brand o senza brand.
 * **Area geografica**: filtra i risultati per area geografica. Al momento del lancio non tutte le aree geografiche saranno disponibili.
@@ -80,7 +80,7 @@ Gli indicatori di tendenza per ciascuna metrica chiave mostrano come questi valo
 
 ## Tracciamento del mercato {#market-tracking}
 
-Nella sezione Tracciamento del mercato puoi selezionare fino a cinque altri marchi e confrontare le loro menzioni e citazioni con il tuo marchio. In questo modo, puoi visualizzare e confrontare le tue prestazioni rispetto ad altri brand.
+Nella sezione Tracciamento del mercato puoi selezionare fino a cinque altri brand e confrontarne le menzioni e le citazioni rispetto al tuo brand.In questo modo, puoi visualizzare ed eseguire il benchmarking delle tue prestazioni rispetto ad altri brand.
 
 ![Tracciamento del mercato](/help/dashboards/assets/other-comparison.png)
 
@@ -88,7 +88,7 @@ Quando fai clic su **Applica filtri**, gli altri brand sono selezionati dall’e
 
 ## Analisi del sentiment {#sentiment-analysis}
 
-Nella sezione Analisi del Sentiment puoi tenere traccia di come il tuo marchio viene percepito nelle risposte AI campionate. La metrica di sentiment può essere positiva, neutra o negativa. Ad esempio, può essere positiva se le risposte evidenziano la qualità del prodotto o negativa se menzionano un servizio scadente. Il grafico tendenze mostra i cambiamenti nella percezione del brand su base settimanale. Questa sezione viene compilata solo dopo che il tuo brand è stato menzionato.
+Nella sezione Analisi del sentiment puoi tenere traccia di come il tuo brand viene percepito nelle risposte IA campionate.La metrica relativa al sentiment può essere positiva, neutra o negativa.Ad esempio, può essere positiva se le risposte evidenziano la qualità del prodotto o negativa se menzionano un servizio scadente. Il grafico tendenze mostra i cambiamenti nella percezione del brand su base settimanale. Questa sezione viene compilata solo dopo che il tuo brand è stato menzionato.
 
 ![Analisi del sentiment](/help/dashboards/assets/sentiment-trend.png)
 

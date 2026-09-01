@@ -17,9 +17,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
 source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 741
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -38,11 +38,11 @@ Passa a **Traffico da referral** e seleziona il sito di cui vuoi visualizzare gl
 <!-- -->
 
 >[!NOTE]
->Puoi anche connettere **Customer Journey Analytics** (CJA) per popolare la scheda **Business Impact**, una volta che CJA è stato abilitato per la tua organizzazione. Per ulteriori dettagli, consulta [Integrazione Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md).
+>Puoi anche connettere **Customer Journey Analytics** (CJA) per popolare la scheda **Impatto sul business**, una volta che CJA è stato abilitato per la tua organizzazione. Per ulteriori dettagli, consulta [Integrazione con Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md).
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
-Questa pagina descrive quanto segue:
+Questa pagina descrive in dettaglio quanto segue:
 
 * [Configurazione](#setup)
 * [Filtri](#filters)
@@ -85,7 +85,7 @@ Una volta selezionato il filtro, fai clic su **Applica filtri** per applicare la
 
 La dashboard evidenzia le prestazioni di referral complessive visualizzando metriche chiave, tra cui:
 
-* **Traffico da referral da LLM**: il traffico totale dagli utenti umani che hanno fatto clic sui collegamenti delle citazioni nelle risposte generate dall&#39;intelligenza artificiale.
+* **Traffico da referral da LLM**: il traffico totale proveniente da utenti reali che hanno fatto clic sui collegamenti delle citazioni nelle risposte generate dall’IA.
 * **Tasso di consenso**: percentuale di visitatori che accettano un prompt di consenso.
 * **Tasso di rimbalzo**: percentuale di sessioni da origini di referral che non hanno avuto alcun evento di coinvolgimento.
 
@@ -101,7 +101,7 @@ The Top Referral URLs list surfaces your site's most visited pages from referral
 
 ## Dettagli origini di referral e Analisi prestazioni URL {#traffic-details}
 
-Le tabelle Dettagli origini di referral e Analisi prestazioni URL consentono di valutare sia il volume di traffico che la qualità. Fai clic su ogni scheda per ulteriori dettagli:
+Le tabelle Dettagli origini di referral e Analisi prestazioni URL consentono di valutare sia il volume di traffico che la qualità. Fai clic su ciascuna scheda per ulteriori dettagli:
 
 ![Dettagli traffico da referral](/help/dashboards/assets/traffic-details.png)
 

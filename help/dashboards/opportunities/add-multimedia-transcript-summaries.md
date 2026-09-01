@@ -1,6 +1,6 @@
 ---
-title: Aggiungi riepiloghi di trascrizioni multimediali
-description: Scopri come Adobe Brand Visibility identifica le pagine in cui le informazioni chiave sono incorporate nel video senza testo leggibile dal computer e come rivedere e distribuire i riepiloghi delle trascrizioni generati dall’intelligenza artificiale con l’opzione Ottimizza in Edge.
+title: Aggiungere riepiloghi delle trascrizioni multimediali
+description: Scopri come Adobe Brand Visibility identifica le pagine in cui le informazioni chiave sono incorporate in un video (e non come testo leggibile dal sistema) e come rivedere e implementare i riepiloghi delle trascrizioni generati dall’IA con l’ottimizzazione nella rete edge.
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:13.112Z'
 TQID: 'https://experienceleague.adobe.com/lsMTVS4cFaGnhZonULQE4MB31bMdkzxoKA62o4IBcz0'
@@ -18,89 +18,89 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 779
-ht-degree: 9%
+ht-degree: 100%
 
 ---
 
 
-# Aggiungi riepiloghi di trascrizioni multimediali
+# Aggiungere riepiloghi delle trascrizioni multimediali
 
 >[!NOTE]
 >
-> **Accesso anticipato** — Aggiungi riepiloghi di trascrizioni multimediali è disponibile in Accesso anticipato. La disponibilità, l’idoneità e parti del flusso di lavoro possono cambiare con la maturazione della funzionalità. Se hai domande sull’accesso, contatta il team del tuo account di Adobe.
+> **Accesso anticipato:** l’opportunità Aggiungi riepiloghi delle trascrizioni multimediali è disponibile in Accesso anticipato. La disponibilità, l’idoneità e le parti del flusso di lavoro possono cambiare con il progredire della funzionalità. Se hai domande sull’accesso, contatta il team Adobe Account.
 
-L’opportunità Add Multimedia Transcript Summaries identifica le pagine in cui risiedono informazioni importanti in video o altri supporti senza trascrizioni o brevi riepiloghi testuali che gli agenti di intelligenza artificiale possono leggere. Introduce **riepiloghi di trascrizioni generati dall&#39;intelligenza artificiale** inseriti nel contesto dei contenuti multimediali e della pagina circostante. Consente di recuperare informazioni chiave sul marchio che altrimenti verrebbero perse rendendo i contenuti multimediali comprensibili agli agenti di intelligenza artificiale.
+L’opportunità Aggiungi riepiloghi delle trascrizioni multimediali identifica le pagine in cui informazioni importanti si trovano all’interno di video o altri file multimediali senza trascrizioni o brevi riepiloghi testuali che gli agenti IA possono leggere. Introduce **riepiloghi delle trascrizioni generati dall’IA** basati sul contesto dei file multimediali e della pagina circostante. Consente di recuperare informazioni chiave sul brand che altrimenti verrebbero perse rendendo i contenuti multimediali comprensibili agli agenti IA.
 
-Per ogni URL interessato, puoi rivedere la **patch contenuto**, i dettagli **implementazione** proposti (ad esempio, il selettore CSS di destinazione e l&#39;operazione) e **razionale**, quindi distribuire con [Ottimizza in Edge](/help/dashboards/optimize-at-edge/overview.md) in modo che il traffico agente riceva il HTML arricchito senza la necessità di modifiche al sistema di gestione dei contenuti (CMS).
+Per ciascun URL interessato, puoi rivedere la **patch di contenuto** proposta, i dettagli di **implementazione** (ad esempio, il selettore CSS e l’operazione target) e la **base logica**, quindi implementarla con l’[ottimizzazione nella rete edge](/help/dashboards/optimize-at-edge/overview.md) in modo che il traffico da IA agentica riceva l’HTML arricchito senza la necessità di apportare modifiche nel sistema per la gestione dei contenuti (CMS).
 
-## Come risolve il problema
+## Come corregge il problema
 
-Le correzioni vengono applicate utilizzando [Ottimizza in Edge](/help/dashboards/optimize-at-edge/overview.md), che:
+Le correzioni vengono applicate utilizzando l’[ottimizzazione nella rete edge](/help/dashboards/optimize-at-edge/overview.md), che:
 
-- Fornisce agli agenti di intelligenza artificiale uno snapshot HTML pre-renderizzato.
-- Arricchisce la pagina con il testo di riepilogo delle trascrizioni nel HTML che recupera (ad esempio, vicino al video in linea pertinente).
-- Funziona a livello CDN (nessuna modifica di CMS).
-- È solo IA — nessun impatto sui visitatori umani o sui bot SEO (Search Engine Optimization).
-- Distribuisce in pochi minuti ed è **completamente reversibile** dall&#39;interfaccia di Adobe Brand Visibility.
+- Fornisce agli agenti IA una istantanea HTML con pre-rendering.
+- Arricchisce la pagina con il testo di riepilogo della trascrizione nell’HTML recuperato, ad esempio, vicino al video in linea pertinente.
+- Funziona a livello CDN, nessuna modifica CMS.
+- È riservata esclusivamente all’IA: nessun impatto sui visitatori umani o sui bot SEO.
+- Si implementa in pochi minuti ed è **completamente reversibile** dall’interfaccia di Adobe Brand Visibility.
 
 ## Come funziona
 
-Adobe Brand Visibility contrassegna le pagine a traffico elevato in cui manca testo leggibile al computer per i contenuti multimediali incorporati, in base alla configurazione e alla struttura della pagina. Gli URL interessati vengono visualizzati nella tabella **URL con suggerimenti** della scheda **Suggerimenti correnti**, in cui è possibile espandere una riga per esaminare ogni **patch di contenuto**, la relativa modalità di applicazione e il motivo per cui è consigliabile.
+Adobe Brand Visibility segnala le pagine con traffico elevato in cui sono incorporati dei file multimediali privi di testo che possa essere letto da un sistema, in base alla configurazione e alla struttura della pagina. Gli URL interessati vengono visualizzati nella tabella **URL con suggerimenti** della scheda **Suggerimenti correnti**, in cui puoi espandere una riga per esaminare ogni **patch di contenuto**, la relativa modalità di applicazione e il motivo per cui è consigliabile.
 
-Per ogni pagina, sono disponibili:
+Per ciascuna pagina, sono disponibili:
 
-**Riepilogo multimediale** - Riepiloghi strutturati derivati dal contenuto video.
-**Anteprima** - Prima e dopo il confronto delle pagine.
+**Riepilogo di file multimediali**: riepiloghi strutturati derivati dai contenuti video.
+**Anteprima**: confronto tra la pagina prima e dopo.
 
-![URL con suggerimenti sui suggerimenti correnti, riga espansa con patch di contenuto, dettagli di implementazione e motivazione](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-expand.png)
+![URL con suggerimenti in Suggerimenti correnti, riga espansa con patch di contenuto, dettagli di implementazione e base logica](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-expand.png)
 
-Nella tabella **URL con suggerimenti** sono elencate le pagine in cui la trascrizione o il testo di riepilogo faciliterebbero l&#39;individuazione dell&#39;agente. I suggerimenti sono organizzati in **Suggerimenti correnti**, **Suggerimenti corretti** e **Suggerimenti ignorati**. Per ciascun URL puoi:
+Nella tabella **URL con suggerimenti** sono elencate le pagine in cui la trascrizione o il testo di riepilogo faciliterebbero l’individuazione agentica. I suggerimenti sono organizzati in: **Suggerimenti correnti**, **Suggerimenti risolti** e **Suggerimenti ignorati**. Per ciascun URL è possibile:
 
-- **Espandere la riga** per visualizzare il testo **Patch contenuto**, i dettagli **Implementazione** (inclusa l&#39;operazione DOM pianificata e il selettore CSS) e **Motivo** della modifica.
-- **Anteprima** del confronto prima e dopo per il traffico agente.
-- **Contrassegna come fisso** se l&#39;opportunità è stata gestita al di fuori di Adobe Brand Visibility.
+- **Espandere la riga** per visualizzare il testo **Patch di contenuto**, i dettagli di **Implementazione**, inclusa l’operazione DOM pianificata e il selettore CSS, e la **base logica** della modifica.
+- **Visualizzare l’anteprima** del confronto prima e dopo per il traffico da IA agentica.
+- **Contrassegnare come risolto** se l’opportunità è stata gestita al di fuori di Adobe Brand Visibility.
 - **Ignorare** i suggerimenti non pertinenti.
 
-È possibile modificare il testo della patch dalla riga se supportato (controllo matita), quindi utilizzare le caselle di controllo riga per selezionare l’elemento da distribuire. Il piè di pagina mostra quanti sono selezionati e fornisce **Contrassegna come Fisso**, **Ignora suggerimenti** e **Distribuisci ottimizzazioni**.
+Puoi modificare il testo della patch dalla riga se supportato (controllo matita), e utilizzare le caselle di controllo delle righe per selezionare l’elemento da implementare. Il piè di pagina mostra il numero di elementi selezionati e fornisce le opzioni **Contrassegna come risolto**, **Ignora suggerimenti** e **Implementa ottimizzazioni**.
 
 ### Implementazione dell’ottimizzazione
 
-Quando sei pronto per pubblicare al server Edge, fai clic su **Distribuisci ottimizzazioni**. In una finestra di dialogo **Distribuisci in Edge** sono elencati gli URL, i selettori e le operazioni che si stanno per eseguire. Rivedi l&#39;elenco, quindi scegli **Distribuisci** o **Annulla**.
+Quando è tutto pronto per la pubblicazione nella rete edge, fai clic su **Implementa ottimizzazioni**. Nella finestra di dialogo **Implementa nella rete edge** sono elencati gli URL, i selettori e le operazioni che stai per eseguire. Rivedi l’elenco, quindi scegli **Implementa** o **Annulla**.
 
-![Finestra di dialogo Distribuisci su Edge per patch del contenuto di riepilogo delle trascrizioni multimediali](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-deploy-dialog.png)
+![Finestra di dialogo Implementa nella rete edge per le patch di contenuti di riepilogo delle trascrizioni multimediali](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-deploy-dialog.png)
 
-Dopo una distribuzione riuscita, **Distribuzione completata** conferma il numero di ottimizzazioni eseguite. Chiudi la finestra di dialogo e apri **Suggerimenti corretti** per verificare lo stato.
+Una volta completata correttamente l’implementazione, **Implementazione completata** conferma il numero di ottimizzazioni eseguite. Chiudi la finestra di dialogo e apri **Suggerimenti risolti** per verificare lo stato.
 
-![Conferma completamento distribuzione](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-deploy-confirm.png)
+![Conferma dell’implementazione completata](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-deploy-confirm.png)
 
 >[!NOTE]
 >
-> L’implementazione delle ottimizzazioni richiede il completamento del processo di onboarding Ottimizza su Edge. Se non hai ancora effettuato l’onboarding, facendo clic su **Implementa ottimizzazioni** ti consentirà di passare al processo di onboarding. Per informazioni complete sul funzionamento di Ottimizza su Edge, sui provider CDN supportati e sul processo di onboarding, consulta la pagina [Ottimizza su Edge](/help/dashboards/optimize-at-edge/overview.md).
+> Per implementare le ottimizzazioni, deve essere stato completato il processo di onboarding della funzionalità di ottimizzazione nella rete edge. Se non hai ancora effettuato l’onboarding, facendo clic su **Implementa ottimizzazioni** ti consentirà di passare al processo di onboarding. Per informazioni complete su come funziona l’ottimizzazione nella rete edge, sui provider CDN supportati e sul processo di onboarding, consulta la pagina [Ottimizzazione nella rete edge](/help/dashboards/optimize-at-edge/overview.md).
 
-### Suggerimenti corretti e visualizzazione live
+### Suggerimenti risolti e visualizzazione live
 
-Su **suggerimenti corretti**, gli URL distribuiti mostrano **Ottimizzati** nella colonna dello stato. Espandi una riga per rivedere la **Patch di contenuti** attiva, i dettagli dell&#39;**Implementazione** e la **Motivazione**. Puoi inoltre utilizzare **Dettagli** per Analytics o **Visualizza Live**, se disponibile, per confermare il traffico agente ricevuto.
+In **Suggerimenti risolti**, gli URL implementati mostrano **Ottimizzato** nella colonna dello stato. Espandi una riga per rivedere la **Patch di contenuto** attiva, i dettagli di **Implementazione** e la **Base logica**. Puoi inoltre utilizzare **Dettagli** per l’analisi o **Visualizza live**, se disponibile, per verificare il traffico da IA agentica ricevuto.
 
-![Sono stati corretti suggerimenti con stato Ottimizzato, patch contenuto espanso e rollback](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-fixed.png)
+![Suggerimenti risolti con stato Ottimizzato, Patch di contenuto espanso e Rollback](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-fixed.png)
 
-Per eseguire il rollback in blocco, seleziona le righe ottimizzate utilizzando le caselle di controllo, quindi utilizza **Rollback** nell&#39;intestazione.
+Per eseguire il rollback in blocco, seleziona le righe ottimizzate utilizzando le caselle di controllo, quindi utilizza **Rollback** nell’intestazione.
 
-![Sono stati corretti alcuni suggerimenti con righe selezionate prima del rollback](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-select-in-fixed.png)
+![Suggerimenti risolti con righe selezionate prima del rollback](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-select-in-fixed.png)
 
 ## Rollback
 
-Se cambi idea, puoi ripristinare un’ottimizzazione implementata. Da **suggerimenti corretti**, selezionare le righe da ripristinare, quindi fare clic su **Rollback**.
+Se cambi idea, puoi eseguire il rollback di un’ottimizzazione implementata. Da **Suggerimenti risolti**, seleziona le righe da ripristinare, quindi fai clic su **Rollback**.
 
-Nella finestra di dialogo **Rollback** sono elencati i suggerimenti di cui verrà eseguito il rollback e viene visualizzato un avviso che informa che le ottimizzazioni distribuite verranno rimosse dal percorso live per il traffico agente. Conferma, quindi fai clic su **Rollback** o **Annulla**.
+La finestra di dialogo **Rollback** elenca i suggerimenti di cui verrà eseguito il rollback, oltre ad avvisare che le ottimizzazioni implementate verranno rimosse dal percorso live per il traffico da IA agentica. Conferma, quindi fai clic su **Rollback** o **Annulla**.
 
-![Finestra di dialogo di ripristino contenente suggerimenti da ripristinare](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-rollback-dialog.png)
+![Finestra di dialogo Rollback che elenca i suggerimenti da ripristinare](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-rollback-dialog.png)
 
-Al termine dell&#39;operazione verrà visualizzato un riepilogo di **Rollback completato**. Chiuderlo per tornare al dashboard.
+Al termine dell’operazione, verrà visualizzato il riepilogo **Rollback completato**. Chiudi il riepilogo per tornare alla dashboard.
 
-![Rollback completato. Rollback Completato](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-rollback-confirm.png)
+![Rollback completato: rollback completati correttamente](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-rollback-confirm.png)
 
-## Prova nella demo
+## Provalo nella demo
 
-Esplora il flusso di lavoro Aggiungi riepiloghi di trascrizioni multimediali nella [demo Frescopa](https://play.bv.now/org/demo-org).
+Esplora il flusso di lavoro Aggiungi riepiloghi delle trascrizioni multimediali nella [demo di Frescopa](https://play.bv.now/org/demo-org).

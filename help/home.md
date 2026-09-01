@@ -1,6 +1,6 @@
 ---
 title: Adobe Brand Visibility
-description: Rafforzate il vostro marchio con Adobe Brand Visibility (già LLM Optimizer). Tieni traccia delle menzioni, scopri informazioni approfondite e vinci la ricerca basata sull’intelligenza artificiale. Inizia a ottimizzare oggi stesso!
+description: Potenzia il tuo brand con Adobe Brand Visibility (in precedenza noto come LLM Optimizer). Tieni traccia delle menzioni, scopri gli insight e domina la ricerca basata sull’IA. Inizia a ottimizzare oggi stesso.
 autotag-review: '2026-07-15T17:53:08.251Z'
 TQID: 'https://experienceleague.adobe.com/75QCJ6I-rVCzPHJgzuRrgSC8EG-zwyx7TgAEoADZVqQ'
 product_v2:
@@ -20,22 +20,22 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5c3ed055865948f0764f1fc085a53da3fb75f606
-workflow-type: tm+mt
-source-wordcount: 702
-ht-degree: 55%
+workflow-type: ht
+source-wordcount: 688
+ht-degree: 100%
 
 ---
 
 # Adobe Brand Visibility
 
-Adobe Brand Visibility è un’applicazione generativa basata sull’intelligenza artificiale per l’ottimizzazione dei motori generativi, progettata per aiutare i brand a migliorare la visibilità, l’accuratezza e l’influenza in ambienti di ricerca basati sull’intelligenza artificiale. Fornisce insight sulla presenza dei brand nelle risposte generate dall’IA, offre consigli prescrittivi sui contenuti e automatizza le correzioni di ottimizzazione.
+Adobe Brand Visibility è un’applicazione basata sull’IA generativa per l’ottimizzazione per motori generativi, concepita per aiutare i brand a migliorare la propria visibilità, accuratezza e influenza in ambienti di ricerca basati sull’IA. Fornisce insight sulla presenza del brand nelle risposte generate dall’IA, offre consigli prescrittivi sui contenuti e automatizza le correzioni per l’ottimizzazione.
 
 
 >[!NOTE]
 >
->LLM Optimizer si è evoluta in Adobe Brand Visibility, combinando le funzionalità di ottimizzazione di Adobe con le analisi di mercato di Semrush in un unico flusso di lavoro. Ora i clienti possono passare senza problemi dalla comprensione dei punti in cui presentano lacune di visibilità AI all’assegnazione di priorità alle opportunità e all’implementazione di ottimizzazioni che migliorano la visibilità dei brand.
+>LLM Optimizer si è evoluto in Adobe Brand Visibility, combinando le funzionalità di ottimizzazione di Adobe con l’intelligence di mercato di Semrush in un unico flusso di lavoro.Ora la clientela può passare senza problemi dall’individuazione delle lacune nella visibilità dell’IA all’assegnazione delle priorità delle opportunità e all’implementazione di ottimizzazioni volte a migliorare la visibilità del brand.
 
-## Introduzione a Adobe Brand Visibility
+## Introduzione ad Adobe Brand Visibility
 
 <!--
 CARDS
@@ -76,7 +76,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./overview/overview.md" target="_blank" rel="referrer" title="Panoramica di Adobe Brand Visibility">Panoramica di Adobe Brand Visibility</a>
                     </p>
-                    <p class="is-size-6">Scopri come Adobe Brand Visibility migliora la visibilità dei brand nelle ricerche basate sull’intelligenza artificiale.</p>
+                    <p class="is-size-6">Scopri come Adobe Brand Visibility migliora la visibilità del brand nelle ricerche basate sull’IA.</p>
                 </div>
                 <a href="./overview/overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Scopri di più</span>
@@ -99,7 +99,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./overview/quick-start.md" target="_blank" rel="referrer" title="Guida rapida">Guida rapida</a>
                     </p>
-                    <p class="is-size-6">Scopri come iniziare a utilizzare Adobe Brand Visibility.</p>
+                    <p class="is-size-6">Scopri come iniziare a utilizzare subito Adobe Brand Visibility.</p>
                 </div>
                 <a href="./overview/quick-start.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Scopri di più</span>
@@ -122,7 +122,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./overview/whats-new.md" target="_blank" rel="referrer" title="Novità di Adobe Brand Visibility">Novità di Adobe Brand Visibility</a>
                     </p>
-                    <p class="is-size-6">Ecco come si è evoluto LLM Optimizer in Adobe Brand Visibility.</p>
+                    <p class="is-size-6">Ecco come LLM Optimizer si è evoluto in Adobe Brand Visibility.</p>
                 </div>
                 <a href="./overview/whats-new.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Scopri di più</span>
@@ -164,8 +164,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./overview/best-practices-topics-prompts.md" title="Best practice per l’impostazione di categorie, argomenti, prompt e il tracciamento di altri brand" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/best-practices/abv-add-topic.png" alt="Best practice per l’impostazione di categorie, argomenti, prompt e il tracciamento di altri brand"
+                    <a href="./overview/best-practices-topics-prompts.md" title="Best practice per la configurazione di categorie, argomenti e prompt e per il tracciamento di altri brand" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/best-practices/abv-add-topic.png" alt="Best practice per la configurazione di categorie, argomenti e prompt e per il tracciamento di altri brand"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -173,9 +173,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./overview/best-practices-topics-prompts.md" target="_blank" rel="referrer" title="Best practice per l’impostazione di categorie, argomenti, prompt e il tracciamento di altri brand">Best practice per impostare categorie, argomenti, prompt e tenere traccia di altri marchi</a>
+                        <a href="./overview/best-practices-topics-prompts.md" target="_blank" rel="referrer" title="Best practice per la configurazione di categorie, argomenti e prompt e per il tracciamento di altri brand">Best practice per la configurazione di categorie, argomenti e prompt e per il tracciamento di altri brand</a>
                     </p>
-                    <p class="is-size-6">Scopri come configurare Adobe Brand Visibility per il monitoraggio del brand personalizzato e l’analisi strategica dei contenuti.</p>
+                    <p class="is-size-6">Scopri come configurare Adobe Brand Visibility per il monitoraggio personalizzato del brand e l’analisi strategica dei contenuti.</p>
                 </div>
                 <a href="./overview/best-practices-topics-prompts.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Scopri di più</span>
@@ -187,8 +187,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./tutorials/best-practices.md" title="Best practice per l’ottimizzazione LLM tramite Adobe Brand Visibility" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/best-practices/abv-new-category.png" alt="Best practice per l’ottimizzazione LLM tramite Adobe Brand Visibility"
+                    <a href="./tutorials/best-practices.md" title="Best practice per l’ottimizzazione LLM con Adobe Brand Visibility" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/best-practices/abv-new-category.png" alt="Best practice per l’ottimizzazione LLM con Adobe Brand Visibility"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -196,9 +196,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./tutorials/best-practices.md" target="_blank" rel="referrer" title="Best practice per l’ottimizzazione LLM tramite Adobe Brand Visibility">Best practice per l'ottimizzazione LLM tramite Adobe Brand Visibility</a>
+                        <a href="./tutorials/best-practices.md" target="_blank" rel="referrer" title="Best practice per l’ottimizzazione LLM con Adobe Brand Visibility">Best practice per l’ottimizzazione LLM con Adobe Brand Visibility</a>
                     </p>
-                    <p class="is-size-6">Scopri in che modo Adobe Brand Visibility può aiutarti a promuovere l’autorità del brand nelle Ricerche IA e nella scoperta.</p>
+                    <p class="is-size-6">Scopri in che modo Adobe Brand Visibility può aiutarti a promuovere l’autorevolezza del tuo brand nelle ricerche e nell’individuazione basate sull’IA.</p>
                 </div>
                 <a href="./tutorials/best-practices.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Scopri di più</span>
@@ -221,7 +221,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./dashboards/dashboards-overview.md" target="_blank" rel="referrer" title="Panoramica delle dashboard">Panoramica delle dashboard</a>
                     </p>
-                    <p class="is-size-6">Scopri come usare le dashboard per ottenere insight e consigli per il tuo sito.</p>
+                    <p class="is-size-6">Scopri come ottenere insight e consigli per il tuo sito con le dashboard.</p>
                 </div>
                 <a href="./dashboards/dashboards-overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Scopri di più</span>
@@ -232,7 +232,7 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-## Ottimizza su rete Edge
+## Ottimizzazione nella rete edge
 
 <!--
 CARDS
@@ -250,8 +250,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./dashboards/optimize-at-edge/overview.md" title="Ottimizza su rete Edge" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-optimize-on-edge.png" alt="Ottimizza su rete Edge"
+                    <a href="./dashboards/optimize-at-edge/overview.md" title="Ottimizzazione nella rete edge" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-optimize-on-edge.png" alt="Ottimizzazione nella rete edge"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -259,9 +259,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./dashboards/optimize-at-edge/overview.md" target="_blank" rel="referrer" title="Ottimizza su rete Edge">Ottimizzazione nella rete Edge</a>
+                        <a href="./dashboards/optimize-at-edge/overview.md" target="_blank" rel="referrer" title="Ottimizzazione nella rete edge">Ottimizzazione nella rete edge</a>
                     </p>
-                    <p class="is-size-6">Scopri come distribuire le ottimizzazioni in Adobe Brand Visibility senza la necessità di apportare modifiche all’authoring.</p>
+                    <p class="is-size-6">Scopri come implementare le ottimizzazioni in Adobe Brand Visibility senza la necessità di apportare modifiche a livello di authoring.</p>
                 </div>
                 <a href="./dashboards/optimize-at-edge/overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Scopri di più</span>

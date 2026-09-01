@@ -1,6 +1,6 @@
 ---
 title: Analisi del sentiment Reddit
-description: Scopri come Adobe Brand Visibility analizza i thread di Reddit per evidenziare i consigli che migliorano la percezione e la visibilità del tuo marchio nei risultati delle Ricerche IA.
+description: Scopri come Adobe Brand Visibility analizza i thread di Reddit per proporre consigli che migliorano la percezione e la visibilità del tuo brand nei risultati di ricerca IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
@@ -15,9 +15,9 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1165
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -42,7 +42,7 @@ Il tuo brand viene analizzato in base a quattro dimensioni:
 
 ## Come funziona
 
-Adobe Brand Visibility monitora i thread Reddit citati dai sistemi AI per i prompt nel set di prompt del dashboard di Presenza dei brand. Quando vengono rilevati i thread citati, li analizza insieme ai relativi commenti per individuare menzioni del brand, sentiment, share of voice e citazioni IA. Confronta le prestazioni del tuo brand con quelle dei concorrenti del mercato, identifica gli argomenti ricorrenti che promuovono il sentiment e genera consigli per risolvere i divari di percezione.
+Adobe Brand Visibility monitora i thread di Reddit citati dai sistemi di IA per individuare i prompt presenti nel set di prompt della dashboard Presenza del brand. Quando vengono rilevati i thread citati, li analizza insieme ai relativi commenti per individuare menzioni del brand, sentiment, share of voice e citazioni IA. Confronta le prestazioni del tuo brand con quelle dei concorrenti del mercato, identifica gli argomenti ricorrenti che promuovono il sentiment e genera consigli per risolvere i divari di percezione.
 
 Se non vengono citati thread di Reddit per i prompt presenti nel set di prompt, questa opportunità non viene visualizzata nella dashboard.
 
@@ -50,7 +50,7 @@ I risultati vengono visualizzati in due schede:**Consigli** e **Prestazioni**.
 
 ## Suggerimenti
 
-Questa scheda mostra i consigli per migliorare la percezione del tuo brand su Reddit. I consigli sono organizzati in tre sottoschede: **Consigli attuali**, **Consigli corretti** e **Consigli ignorati**.
+Questa scheda mostra i consigli per migliorare la percezione del tuo brand su Reddit. I consigli sono organizzati in tre sottoschede: **Suggerimenti correnti**, **Sggerimenti risolti** e **Suggerimenti ignorati**.
 
 ![Scheda suggerimenti](/help/dashboards/opportunities/assets/reddit-sentiment-suggestions.png)
 
@@ -125,7 +125,7 @@ Facendo clic su **Dettagli** in qualsiasi argomento si apre un pannello di appro
 - **Analisi**: riepilogo della discussione del tuo brand nei thread di Reddit associati a tale argomento.
 - **Origini**: gli specifici thread di Reddit che contribuiscono al segnale di sentiment dell’argomento.
 
-## Prova nella demo
+## Provalo nella demo
 
 Guarda in azione l’opportunità Analisi del sentiment di Reddit utilizzando l’ambiente demo di Frescopa.
 

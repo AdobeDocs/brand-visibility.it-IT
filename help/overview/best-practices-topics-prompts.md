@@ -27,29 +27,29 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1488
-ht-degree: 68%
+ht-degree: 100%
 
 ---
 
-# Best practice per configurare categorie, argomenti, prompt e altri marchi da monitorare
+# Best practice per la configurazione di categorie, argomenti, prompt e altri brand di cui tenere traccia
 
-Questa sezione descrive le best practice per decidere come impostare categorie, argomenti, prompt e altri brand da monitorare. Include inoltre informazioni sulla libreria di prompt di settore, sviluppata da Adobe con un’ampia ricerca condotta con la collaborazione di esperti del settore.
+Questa sezione descrive le best practice per decidere come desideri impostare categorie, argomenti, prompt e altri brand di cui tenere traccia. Include inoltre informazioni sulla libreria di prompt di settore, sviluppata da Adobe con un’ampia ricerca condotta con la collaborazione di esperti del settore.
 
-Questa configurazione è un primo passo fondamentale. Le decisioni prese determinano il modo in cui le informazioni vengono adattate al contesto del tuo business. Eventuali modifiche future apportate alle categorie reimposteranno i dati storici.
+Questa configurazione costituisce un primo passo fondamentale. Le decisioni prese determinano il modo in cui le informazioni vengono adattate al contesto del tuo business. Eventuali modifiche future apportate alle categorie reimposteranno i dati storici.
 
-Nel dashboard [[!UICONTROL Gestione dei marchi]](/help/dashboards/customer-configuration.md) puoi definire il modo in cui il tuo marchio viene monitorato e analizzato nella piattaforma di ottimizzazione LLM.
+Nella dashboard [[!UICONTROL Gestione dei brand]](/help/dashboards/customer-configuration.md) puoi definire in che modo il tuo brand verrà monitorato e analizzato nella piattaforma LLM Optimizer.
 
-Qui puoi personalizzare le categorie (ad esempio, business unit o linee di prodotti), tenere traccia di altri marchi e aggiungere alias di menzione del brand per acquisire tutte le varianti del brand in tutti i prompt. Grazie a questa configurazione, la piattaforma è in grado di personalizzare gli insight in base al contesto del tuo business, per un’analisi accurata della visibilità, del traffico e delle opportunità.
+Qui puoi personalizzare le categorie (ad esempio, unità di business o linee di prodotti), tenere traccia di altri brand e aggiungere alias di menzione del brand per acquisire tutte le varianti del tuo brand nei prompt. Questa configurazione fa sì che la piattaforma possa personalizzare gli insight in base al tuo contesto di business, per un’analisi accurata della visibilità, del traffico e delle opportunità.
 
-Per impostazione predefinita, ogni organizzazione inizia con un marchio attivo e altri marchi suggeriti tra cui scegliere.
+Per impostazione predefinita, ciascuna organizzazione inizia con un brand attivo e altri brand suggeriti tra cui scegliere.
 
-![Gestione dei marchi - navigazione nelle app (esperienza incentrata sul marchio)](/help/assets/brand-centric-experience/llmo-app-shell.png)
+![Gestione dei brand: navigazione nell’app (esperienza incentrata sul brand)](/help/assets/brand-centric-experience/llmo-app-shell.png)
 
-![Gestione dei marchi - panoramica sulla configurazione](/help/assets/brand-centric-experience/brands-management-configuration.png)
+![Gestione dei brand: panoramica della configurazione](/help/assets/brand-centric-experience/brands-management-configuration.png)
 
-Per impostare argomenti e richieste per un marchio specifico, utilizzare la dashboard **Libreria prompt**.
+Per configurare argomenti e prompt per un brand specifico, utilizza la dashboard **Libreria di prompt**.
 
 <!-- Add link to Prompt Library page when available-->
 
@@ -61,17 +61,17 @@ Per aiutarti a iniziare con prompt e argomenti, Adobe ha creato una libreria di 
 
 Per utilizzare la libreria di prompt di settore:
 
-1. Passare alla **Libreria prompt**.
-1. Selezionare **Scarica libreria prompt** per scaricare il file della libreria da Adobe Brand Visibility.
+1. Passa alla dashboard **Libreria dei prompt**.
+1. Seleziona **Scarica libreria dei prompt** per scaricare il file della libreria da Adobe Brand Visibility.
 1. Rivedi gli **Argomenti** e i **Prompt** suggeriti per il settore del tuo brand nella relativa scheda e scegli le opzioni più rilevanti.
 1. Rivedi la **colonna Fase percorso cliente** per visualizzare le opzioni dei prompt lungo il ciclo di vita del cliente (ad esempio, dall’individuazione alla conversione fino alla conservazione). I prompt della fase iniziale/alta del funnel hanno priorità elevata, ma considera anche le opzioni per le fasi successive per promuovere la conservazione, abilitare l’assistenza clienti e così via.
-1. Modifica gli argomenti o i prompt in base alle esigenze per supportare al meglio i tuoi obiettivi e obiettivi prima di caricare gli argomenti e i prompt in Adobe Brand Visibility (ad esempio, aggiungi il nome del tuo marchio o prodotto e aggiungi la terminologia del tuo marchio). I prompt possono essere aggiunti a Adobe Brand Visibility manualmente o tramite il caricamento in blocco utilizzando il modello *.csv* fornito.
+1. Modifica gli argomenti o i prompt in base alle tue esigenze per supportare al meglio i tuoi obiettivi e finalità prima di caricare gli argomenti e i prompt su Adobe Brand Visibility (ad esempio, aggiungi il nome del tuo brand o del tuo prodotto, aggiungi terminologia in linea con il brand). Puoi aggiungere i prompt ad Adobe Brand Visibility manualmente o tramite il caricamento in blocco utilizzando il modello *.csv* fornito.
 
 <!--![Industry prompt library download](/help/assets/best-practices/download-prompts.png) - add screenshot to steps-->
 
 >[!TIP]
 >
-> Utilizza una combinazione di prompt specifici del dominio consigliati da Adobe Brand Visibility durante la configurazione iniziale e dalla libreria dei prompt di settore per curare la tua strategia dei prompt.
+> Per curare la tua strategia dei prompt, utilizza una combinazione di prompt dalla Libreria di prompt di settore, e prompt specifici per il tuo dominio consigliati da Adobe Brand Visibility durante la configurazione iniziale.
 
 ### Ricerche alla base della libreria di prompt
 
@@ -83,11 +83,11 @@ La libreria di prompt di settore è stata sviluppata attraverso un’iniziativa 
 
 Argomenti principali ricercati da clienti nei diversi settori:
 
-* **Auto:** risoluzione dei problemi relativi all&#39;auto, confronto tra veicoli e finanziamento/leasing
+* **Automobili:** risoluzione di problemi relativi alle automobili, confronto di veicoli e modalità di finanziamento/leasing
 * **Servizi finanziari:** ricerca di prodotti finanziari
-* **Sanità:** ricerca di sintomi o problemi di salute, confronto delle opzioni di trattamento e comprensione dei risultati di laboratorio o dei termini medici
-* **Telecomunicazioni:** Confronto tra piani, condizioni contrattuali e promozioni e controllo del servizio nell&#39;area locale
-* **Viaggi aerei:** Preparazione a un viaggio, ricerca e prenotazione di un viaggio
+* **Assistenza sanitaria:** ricerca di sintomi o problemi di salute, confronto delle opzioni di trattamento e comprensione di referti di laboratorio o termini medici
+* **Telecomunicazioni:** confronto tra piani, condizioni contrattuali e promozioni e verifica del servizio nell’area locale
+* **Viaggi aerei:** preparazione al viaggio, ricerca e prenotazione del viaggio
 
 Tendenze nel comportamento di ricerca IA e nei prompt in strumenti LLM da parte di clienti:
 
@@ -116,7 +116,7 @@ Di seguito trovi una panoramica dei tipi di approcci possibili e quando sceglier
 Per decidere come impostare le categorie, rispondi a questa domanda: **Chi dovrà intervenire sui risultati che emergono dai rapporti?**
 
 * Se sei un *responsasile business*, scegli l’approccio **SBU**.
-* Se sei *responsabile per il sito web o i contenuti*, scegli l&#39;approccio **URL_DIR**.
+* Se sei *responsabile per il sito web o i contenuti*, scegli l’approccio **URL_DIR**.
 * Se sei un *responsabile di merchandising/offerte*, scegli l’approccio **categorie di prodotti/servizi**.
 
 <!--How do you pick a region? Or is that handled differently?-->
@@ -146,7 +146,7 @@ Gli argomenti consentono di comprendere l’intento dell’utente, ovvero mostra
 >
 >Gli argomenti sono universali per **tutte** le categorie, ovvero rimangono coerenti indipendentemente dalla categoria a cui sono assegnati. Rappresentano insiemi di domande o prompt che condividono un intento comune.
 
-Per decidere quali argomenti adottare, crea un breve elenco semplice (massimo 6-12). Ad esempio:
+Per decidere quali argomenti adottare, crea un breve elenco non gerarchico (massimo 6-12). Ad esempio:
 
 * Prodotti/servizi
 * Procedure (configurazione/utilizzo)
@@ -160,22 +160,22 @@ Per decidere quali argomenti adottare, crea un breve elenco semplice (massimo 6-
 
 ![Aggiunta di argomenti in Adobe Brand Visibility](/help/assets/best-practices/add-new-topic1.png)
 
-Quando crei l’elenco di argomenti, considera quanto segue:
+Quando crei l’elenco di argomenti, tieni presente quanto segue:
 
-* Qualcuno può capire l&#39;argomento in 5 secondi dal testo del prompt? In caso contrario, semplifica o cambia il nome dell’argomento.
+* Si può capire l’argomento in 5 secondi, in base al testo del prompt? In caso contrario, semplifica o cambia il nome dell’argomento.
 * Un team diverso si occuperà della correzione di argomenti diversi? Se sì, hai scelto argomenti utili.
 
 <!-- Last bullet point does not make sense. Clarification needed. Also not sure what is meant by "editor"?-->
 
-Alri suggerimenti utili:
+Altri suggerimenti utili:
 
 * Utilizza la conoscenza del tuo business o sito per definire argomenti in linea con gli obiettivi strategici del tuo brand.
 * Considera come si colloca il tuo brand rispetto ad altri brand per argomenti specifici.
 
 >[!IMPORTANT]
 >
-> * Mantieni gli argomenti basati sull’intento, non organizzativi.
-> * Non aggiungere categorie/filtri per marchio/non marchio/area geografica, in quanto è possibile filtrare specificamente per questo nel dashboard **[!UICONTROL Presenza dei brand]**.
+> * Mantieni gli argomenti basati sull’intento, non sulla struttura organizzativa.
+> * Non aggiungere categorie e filtri per brand/non brand/area geografica, in quanto puoi filtrarli in modo specifico nella dashboard **[!UICONTROL Presenza del brand]**.
 > * Gli argomenti coprire diverse categorie. **Non puoi** definire argomenti univoci per ogni categoria.
 > * Un singolo prompt **può** esistere in diversi argomenti o categorie.
 
@@ -193,16 +193,16 @@ Best practice per i prompt:
 
 >[!TIP]
 >
->* Puoi utilizzare strumenti come Adobe Brand Visibility e Google Search Console con filtri regex per identificare strutture di domande comuni (ad esempio, &quot;come&quot;, &quot;cosa&quot;, &quot;quando&quot;, &quot;dove&quot;) e scoprire quali prompt vengono utilizzati dalle persone per visitare il tuo sito.
+>* Puoi utilizzare strumenti come Adobe Brand Visibility e Google Search Console con filtri regex per identificare strutture di domande comuni (per esempio, “come”, “cosa”, “quando”, “dove”) e scoprire quali prompt sono utilizzati dalle persone per visitare il tuo sito.
 >* Per scoprire i prompt rilevanti per il tuo sito o brand, puoi utilizzare i dati sulle ricerche nel sito, le domande frequenti nelle pagine dei risultati dei motori di ricerca o chiedere direttamente ai chatbot LLM quali domande la clientela potrebbe porre sul tuo brand.
 
 ## Best practice per il tracciamento di altri brand
 
-Il tracciamento di altri brand consente di monitorare la visibilità e le menzioni nelle risposte LLM per prompt e argomenti importanti per la tua azienda.
+Il tracciamento di altri brand ti consente di monitorare la visibilità e le menzioni nelle risposte LLM relative ai prompt e agli argomenti importanti per tuo business.
 
-[!UICONTROL **Altri marchi da monitorare**] sono disponibili in **Gestione dei marchi** > **Monitoraggio del mercato** e consente di aggiungere altri, inclusi i concorrenti, per tenere traccia della loro visibilità per prompt e argomenti specifici.
+La sezione [!UICONTROL **Altri brand di cui tenere traccia**] è disponibile in **Gestione dei brand** > **Tracciamento del mercato** e ti permette di aggiungerne altri, inclusa la concorrenza, per tenere traccia della loro visibilità per prompt e argomenti specifici.
 
-Con altri marchi da monitorare, puoi vedere con quale frequenza altri marchi vengono menzionati insieme al tuo marchio in diverse regioni e categorie e confrontarne la visibilità con la tua.
+Grazie all’opzione di tracciamento di altri brand, puoi scoprire con quale frequenza altri brand vengono menzionati insieme al tuo in diverse aree geografiche e categorie, oltre a confrontarne la loro visibilità con la tua.
 
 >[!TIP]
 >
@@ -210,7 +210,7 @@ Con altri marchi da monitorare, puoi vedere con quale frequenza altri marchi ven
 
 ## Ulteriori informazioni
 
-* [Gestione dei marchi](/help/dashboards/customer-configuration.md) è il luogo in cui puoi configurare le categorie e altri marchi da monitorare.
-* [Nella libreria dei prompt](/help/dashboards/customer-configuration.md) è possibile configurare argomenti e prompt.
-* [Best practice per Adobe Brand Visibility](/help/tutorials/best-practices.md) descrive le best practice per l&#39;ottimizzazione LLM
+* In [Gestione dei marchi](/help/dashboards/customer-configuration.md) puoi configurare le categorie e altri brand di cui tenere traccia.
+* In [Libreria dei prompt](/help/dashboards/customer-configuration.md) puoi configurare i tuoi argomenti e prompt.
+* [Best practice di Adobe Brand Visibility](/help/tutorials/best-practices.md) descrive le best practice per l’ottimizzazione LLM
 

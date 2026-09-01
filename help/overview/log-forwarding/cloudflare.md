@@ -1,6 +1,6 @@
 ---
 title: Inoltro dei registri - Cloudflare
-description: Scopri come inoltrare i registri CDN da Cloudflare al bucket S3 di Adobe per la raccolta di dati sul traffico agente in Adobe Brand Visibility.
+description: Scopri come inoltrare i registri CDN da Cloudflare al bucket S3 di Adobe per la raccolta di dati sul traffico da IA agentica in Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:45:52.167Z'
 TQID: 'https://experienceleague.adobe.com/6D7Xe-ysQOSsNMONyart2HaTfdyQR64l0r3AeFNsOpI'
@@ -19,26 +19,26 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 388
-ht-degree: 64%
+ht-degree: 100%
 
 ---
 
 
 # Inoltro dei registri: Cloudflare {#log-forwarding-cloudflare}
 
-Questa pagina spiega come inoltrare i registri CDN da Cloudflare al bucket S3 di Adobe per la raccolta dati relativa al traffico da IA agentica. Per effettuare l’onboarding in Adobe Brand Visibility, utilizza la pagina Configurazione CDN di Adobe Brand Visibility. Al termine del processo di onboarding, segui i passaggi descritti in questa pagina per configurare l’inoltro dei registri nella console della dashboard di Cloudflare.
+Questa pagina spiega come inoltrare i registri CDN da Cloudflare al bucket S3 di Adobe per la raccolta dati relativa al traffico da IA agentica. Per effettuare l’onboarding su Adobe Brand Visibility, utilizzerai la pagina Configurazione della CDN di Adobe Brand Visibility. Al termine del processo di onboarding, segui i passaggi descritti in questa pagina per configurare l’inoltro dei registri nella console della dashboard di Cloudflare.
 
-## Passaggio 1: onboarding in Adobe Brand Visibility {#step-1}
+## Passaggio 1: effettuare l’onboarding su Adobe Brand Visibility {#step-1}
 
 Nella pagina Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Vai a **Gestione marchi**.
+1. Passa a **Gestione dei brand**.
 
-1. Fai clic sull&#39;etichetta **CDN**.
+1. Fai clic sull’etichetta **CDN**.
 
-   ![Gestione brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Fai clic su **Inizia**.
 
@@ -77,7 +77,7 @@ Nella [dashboard Cloudflare](https://dash.cloudflare.com/login), segui questi pa
 
      ![Sottocartelle giornaliere](/help/overview/assets/log-forwarding/cloudflare/cloudflare-daily-subfolders.png)
 
-   - **Area bucket**: copiare il valore dalla pagina Configurazione CDN di Adobe Brand Visibility.
+   - **Area geografica del bucket**: copia il valore dalla pagina Configurazione CDN di Adobe Brand Visibility.
 
      <!-- ![Region](/help/overview/assets/log-forwarding/cloudflare/cloudflare-region.png)-->
 
@@ -85,7 +85,7 @@ Nella [dashboard Cloudflare](https://dash.cloudflare.com/login), segui questi pa
 
    Dopo aver completato i passaggi precedenti, seleziona **Continua**.
 
-1. Per provare la proprietà, Cloudflare invierà un file alla destinazione designata. Per trovare il token, fai clic sul pulsante **Apri** nella scheda **Panoramica** del file di verifica della proprietà. Copia il token di proprietà dalla pagina di configurazione CDN di Adobe Brand Visibility, quindi incollalo nel dashboard di Cloudflare per verificare l’accesso al bucket. Immetti il token di proprietà e seleziona **Continua**.
+1. Per provare la proprietà, Cloudflare invierà un file alla destinazione designata. Per trovare il token, fai clic sul pulsante **Apri** nella scheda **Panoramica** del file di verifica della proprietà. Copia il token di proprietà dalla pagina di configurazione CDN di Adobe Brand Visibility, quindi incollalo nella dashboard di Cloudflare per verificare l’accesso al bucket.Immetti il token di proprietà e seleziona **Continua**.
 
    <!--![Ownership token](/help/overview/assets/log-forwarding/cloudflare/cloudflare-ownership-token.png)-->
 
@@ -95,7 +95,7 @@ Nella [dashboard Cloudflare](https://dash.cloudflare.com/login), segui questi pa
 
    - Inserisci il **nome del processo**.
 
-   - In **Invia i campi seguenti**, vedi i valori nella pagina di configurazione di Adobe Brand Visibility.
+   - Per **Invia i seguenti campi**, vedi i valori nella pagina di configurazione di Adobe Brand Visibility.
 
      ![Campi Logpush](/help/overview/assets/log-forwarding/cloudflare/cloudflare-logpush-fields.png)
 
