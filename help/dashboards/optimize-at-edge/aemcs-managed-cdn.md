@@ -1,6 +1,6 @@
 ---
 title: Ottimizzazione sulla rete edge - CDN gestita da AEM Cloud Service (Fastly)
-description: Scopri come configurare AEM Cloud Service Managed CDN (Fastly) per l’ottimizzazione in Edge in Adobe Brand Visibility.
+description: Scopri come configurare la rete CDN gestita da AEM Cloud Service (Fastly) per l’ottimizzazione nella rete edge in Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T16:49:32.275Z'
 TQID: 'https://experienceleague.adobe.com/2-IzfF1iTEzW-gpqPA-t3mffRuhMxaKi1Dp0A62IZ9U'
@@ -24,7 +24,7 @@ topic_v2:
 source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -49,7 +49,7 @@ Per accedere a questa funzione:
 
 Per iniziare a indirizzare il traffico da IA agentica al servizio Edge Optimize:
 
-1. Vai a **Gestione marchi** e fai clic sull&#39;etichetta **CDN**.
+1. Passa a **Gestione dei brand** e fai clic sull’etichetta **CDN**.
 
    ![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -81,9 +81,9 @@ Se viene visualizzato un errore durante l’attivazione o la disattivazione dell
 
 Utilizza l’elenco seguente per identificare l’errore e segui le indicazioni.
 
-1. **L&#39;utente non ha accesso al prodotto Adobe Brand Visibility**
+1. **L’utente non dispone dell’accesso al prodotto Adobe Brand Visibility**
 
-   **Causa:** l&#39;account utente non dispone del contesto di prodotto Adobe Brand Visibility nel profilo Adobe IMS. Questo è necessario per i clienti a pagamento al fine di configurare l’indirizzamento CDN.
+   **Causa:** l’account utente non dispone del contesto di prodotto Adobe Brand Visibility nel tuo profilo Adobe IMS. Questo è necessario per i clienti a pagamento al fine di configurare l’indirizzamento CDN.
 
    **Consiglio:** verifica che l’amministratore della tua organizzazione ti abbia assegnato il profilo di prodotto **Utenti Adobe LLM Optimizer** in Adobe Admin Console.
 
@@ -101,7 +101,7 @@ Utilizza l’elenco seguente per identificare l’errore e segui le indicazioni.
 
 4. **Errore durante la verifica del sito**
 
-   **Causa:** Adobe Brand Visibility non è stato in grado di raggiungere il sito durante la configurazione del routing. Ciò può accadere se il sito non è accessibile, se non è raggiungibile o se la richiesta è scaduta.
+   **Causa:** Adobe Brand Visibility non è stato in grado di raggiungere il sito durante la configurazione dell’indirizzamento. Ciò può accadere se il sito non è accessibile, se non è raggiungibile o se la richiesta è scaduta.
 
    **Consiglio:** verifica che il sito sia accessibile al pubblico e restituisca una risposta valida, quindi riprova.
 
@@ -109,19 +109,19 @@ Utilizza l’elenco seguente per identificare l’errore e segui le indicazioni.
 
    **Causa:** il sito ha restituito uno stato HTTP imprevisto (non 2xx o 301) quando è stato analizzato durante la configurazione.
 
-   **Consiglio:** Verificare che il sito restituisca una risposta corretta (2xx) per l&#39;URL di base registrato in Adobe Brand Visibility, quindi riprovare.
+   **Consiglio:** verifica che il sito restituisca una risposta corretta (2xx) per l’URL di base registrato in Adobe Brand Visibility, quindi riprova.
 
 6. **Autenticazione non riuscita con il servizio IMS upstream**
 
    **Causa:** la sessione potrebbe essere scaduta o si è verificato un problema di autenticazione con Adobe IMS durante la richiesta di indirizzamento.
 
-   **Consiglio:** Esci da Adobe Brand Visibility e accedi di nuovo, quindi prova ad abilitare di nuovo il routing.
+   **Consiglio:** disconnettiti da Adobe Brand Visibility e accedi di nuovo, quindi prova ad abilitare nuovamente l’indirizzamento.
 
 Se il problema persiste, contatta il team Adobe Account o `abv-at-edge@adobe.com`.
 
 ## (Facoltativo) Verificare la configurazione
 
-Dopo aver completato la configurazione dell’indirizzamento, puoi verificare che il traffico proveniente da bot IA venga indirizzato al servizio di Ottimizzazione sulla rete Edge e che il traffico da persone non sia interessato da alcuna modifica.
+Dopo aver completato la configurazione dell’indirizzamento, puoi verificare che il traffico proveniente da bot IA venga indirizzato al servizio di Ottimizzazione nella rete edge e che il traffico da persone non sia interessato da alcuna modifica.
 
 1. **Test del traffico da bot (deve risultare ottimizzato)**
 
@@ -157,9 +157,9 @@ Dopo aver completato la configurazione dell’indirizzamento, puoi verificare ch
    | `x-edgeoptimize-request-id` | Presente: contiene un ID di richiesta univoco | Assente |
    | `x-edgeoptimize-fo` | Presente solo in caso di failover (valore: `1`) | Assente |
 
-4. **Verifica stato routing in Adobe Brand Visibility**
+4. **Verifica lo stato dell’indirizzamento in Adobe Brand Visibility**
 
-   Puoi anche confermare il routing nell’interfaccia utente di Adobe Brand Visibility. Vai a **Gestione marchi** e fai clic sull&#39;etichetta **CDN**. Quando l’indirizzamento è attivo, la sezione **Implementare le ottimizzazioni negli agenti IA** mostra **Completato**.
+   Puoi anche confermare l’indirizzamento nell’interfaccia di Adobe Brand Visibility. Passa a **Gestione dei brand** e fai clic sull’etichetta **CDN**. Quando l’indirizzamento è attivo, la sezione **Implementare le ottimizzazioni negli agenti IA** mostra **Completato**.
 
    ![Implementare le ottimizzazioni negli agenti IA - Completato](/help/assets/optimize-at-edge/cs-fastly-disable-button.png)
 

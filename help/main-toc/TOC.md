@@ -1,12 +1,12 @@
 ---
 user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
-user-guide-description: Rafforzate il vostro marchio con Adobe Brand Visibility. Tieni traccia delle menzioni, scopri insight e domina la ricerca basata sull’IA. Assumi il controllo della visibilità e inizia subito a ottimizzarla.
+user-guide-description: Migliora la visibilità del brand con Adobe Brand Visibility. Tieni traccia delle menzioni, scopri insight e domina la ricerca basata sull’IA. Assumi il controllo della visibilità e inizia subito a ottimizzarla.
 color: red
 source-git-commit: dcc8af3b2faa3aa9ea7530ee7a9b2487fbcb7c40
 workflow-type: tm+mt
 source-wordcount: '223'
-ht-degree: 78%
+ht-degree: 100%
 
 ---
 
@@ -14,7 +14,7 @@ ht-degree: 78%
 # Adobe Brand Visibility {#using}
 
 + [Adobe Brand Visibility](/help/home.md)
-+ Adobe Brand Visibility Essentials{#essentials}
++ Informazioni essenziali su Adobe Brand Visibility{#essentials}
   + [Novità di Adobe Brand Visibility](/help/overview/whats-new.md)
   + [Panoramica di Adobe Brand Visibility](/help/overview/overview.md)
   + [Guida rapida](/help/overview/quick-start.md)
@@ -26,9 +26,9 @@ ht-degree: 78%
   + [Visibilità IA](/help/dashboards/ai-visibility.md)
   + [Gestione dei prompt](/help/dashboards/prompt-management.md)
   + Visibilità del brand{#brand-visibility}
-    + [Panoramica di Brand Visibility](/help/dashboards/brand-visibility-overview.md)
+    + [Panoramica della visibilità del brand](/help/dashboards/brand-visibility-overview.md)
     + [Presenza dei brand (con tecnologia Semrush)](/help/dashboards/brand-presence-semrush.md)
-    + [Presenza dei brand (versione di prova)](/help/dashboards/brand-presence-trial.md)
+    + [Presenza del brand (versione di prova)](/help/dashboards/brand-presence-trial.md)
   + [Traffico da IA agentica](/help/dashboards/agentic-traffic.md)
   + [Traffico da referral](/help/dashboards/referral-traffic.md)
   + [Inspector URL](/help/dashboards/url-inspector.md)
@@ -42,7 +42,7 @@ ht-degree: 78%
     + [Aggiungi domande frequenti pertinenti](/help/dashboards/opportunities/add-relevant-faqs.md)
     + [Aggiungere riepiloghi delle trascrizioni multimediali](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
     + [Aggiungere un sommario](/help/dashboards/opportunities/add-table-of-contents.md)
-    + [Semplifica contenuti complessi](/help/dashboards/opportunities/simplify-complex-content.md)
+    + [Semplificare contenuti complessi](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Analisi Wikipedia](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [Analisi del sentiment YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
     + [Analisi del sentiment Reddit](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
@@ -72,12 +72,12 @@ ht-degree: 78%
     + [CloudFront (BYOCDN)](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md)
     + [Azure Front Door (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
     + [Apache HTTP Server](/help/dashboards/optimize-at-edge/apache-http-server.md)
-  + [Motore di misurazione dell&#39;impatto](/help/dashboards/opportunities/impact-measurement-engine.md)
+  + [Motore di misurazione dell’impatto](/help/dashboards/opportunities/impact-measurement-engine.md)
   + [Controllo degli accessi](/help/dashboards/access-control.md)
   + [Integrazione con Adobe Analytics](/help/dashboards/adobe-analytics-integration.md)
   + [Integrazione con Google Analytics](/help/dashboards/google-analytics-integration.md)
   + [Integrazione con Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md)
-  + [Suggerimenti Semrush](/help/dashboards/semrush-suggestions.md)
+  + [Suggerimenti per Semrush](/help/dashboards/semrush-suggestions.md)
   + [Tentativo di citazione](/help/dashboards/citation-attempt.md)
   + [Utenti tipo sintetici](/help/dashboards/synthetic-personas.md)
 + {hide-from-toc}[Utilizzo nascosto v1](hidden-use-v1.md)

@@ -1,6 +1,6 @@
 ---
 title: Recupero delle chiavi API
-description: Come recuperare da Adobe Brand Visibility le chiavi API di ottimizzazione di Edge per produzione e staging.
+description: Come recuperare da Adobe Brand Visibility le chiavi API del servizio Edge Optimize per produzione e staging.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
@@ -20,24 +20,24 @@ topic_v2:
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
 source-wordcount: 332
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
 
 # Recupero delle chiavi API
 
-Prima di configurare la rete CDN, recupera le chiavi API di Edge Optimize dall’interfaccia utente di Adobe Brand Visibility. È necessaria una chiave API di **produzione** per il traffico live. Facoltativamente, puoi anche recuperare una chiave API di **staging** per testare prima l’indirizzamento su un nome host di staging.
+Prima di configurare la rete CDN, recupera le chiavi API del servizio Edge Optimize dall’interfaccia di Adobe Brand Visibility. È necessaria una chiave API di **produzione** per il traffico live. Facoltativamente, puoi anche recuperare una chiave API di **staging** per testare prima l’indirizzamento su un nome host di staging.
 
 ## Chiave API di produzione
 
-1. Vai a **Gestione marchi** e fai clic sull&#39;etichetta **CDN**.
+1. Passa a **Gestione dei brand** e fai clic sull’etichetta **CDN**.
 
    ![Gestione dei brand: inoltro del registro CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 2. Individua la sezione **Implementare le ottimizzazioni negli agenti IA**. Fai clic sul pulsante **Abilita**.
 
-   ![Implementare le ottimizzazioni negli agenti IA](/help/assets/optimize-at-edge/cs-fastly-enable-button.png)
+   ![Implementare le ottimizzazioni negli agenti IA - In sospeso](/help/assets/optimize-at-edge/cs-fastly-enable-button.png)
 
 3. Nella finestra di dialogo di conferma, seleziona **Abilita**.
 
@@ -63,7 +63,7 @@ Per convalidare l’indirizzamento in un ambiente inferiore prima di abilitare l
 
 **Passaggi**
 
-1. Vai a **Gestione marchi** e fai clic sull&#39;etichetta **CDN**.
+1. Passa a **Gestione dei brand** e fai clic sull’etichetta **CDN**.
 2. In **Implementare le ottimizzazioni negli agenti IA**, seleziona **Aggiungi dominio di staging** (o **Dominio staging** se è già configurato un dominio di staging).
 3. Immetti l’URL di staging completo, includendo `https://`, e seleziona **Imposta dominio**.
 4. Copia la chiave API di **staging** dalla finestra di dialogo di conferma.
