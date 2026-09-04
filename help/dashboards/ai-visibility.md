@@ -1,9 +1,14 @@
 ---
 title: Visibilità IA
 description: In Adobe Brand Visibility (in precedenza noto come LLM Optimizer), scopri come utilizzare la dashboard Visibilità IA per eseguire il benchmarking del modo in cui il tuo brand viene visualizzato nelle esperienze di ricerca e individuazione basate sull’IA, con tecnologia Semrush Enterprise AIO.
-source-git-commit: 193065aab85f970c9627476b2b9be92db06dba8d
-workflow-type: ht
-source-wordcount: '2476'
+autotag-review: '2026-09-04T18:56:45.224Z'
+TQID: 'https://experienceleague.adobe.com/hkyfOtcPOAd4O3JZ5skQoaPPgx-HRVqUWFi9ihiI0t4'
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+workflow-type: tm+mt
+source-wordcount: 2476
 ht-degree: 100%
 
 ---
@@ -123,7 +128,7 @@ Le schede **Prompt e argomenti analizzati** e **Opportunità argomento** consent
 
 La funzione Ricerca prompt ti consente di individuare i prompt, le domande e gli argomenti che influenzano la visibilità IA.
 
-La Ricerca prompt può essere utilizzata per esplorare la domanda di ricerca IA, identificare i prompt rilevanti per la tua attività e capire quali brand e domini sono attualmente visualizzati in tali conversazioni IA.Anziché partire dal tuo dominio, parti da un argomento: inseriscilo e la Ricerca prompt mostrerà gli argomenti correlati, le domande fatte dalle persone e i brand e le fonti che compaiono già nelle risposte IA per tali ricerche.
+La Ricerca prompt può essere utilizzata per esplorare la domanda di ricerca IA, identificare i prompt rilevanti per la tua attività e capire quali brand e domini sono attualmente visualizzati in tali conversazioni IA. Anziché partire dal tuo dominio, parti da un argomento: inseriscilo e la Ricerca prompt mostrerà gli argomenti correlati, le domande fatte dalle persone e i brand e le fonti che compaiono già nelle risposte IA per tali ricerche.
 
 ![Stato vuoto della ricerca prompt con filtri per argomenti, mercati e modelli](/help/dashboards/assets/ai-visibility-prompt-research-empty-state.png)
 
