@@ -21,9 +21,9 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1738
-ht-degree: 99%
+ht-degree: 100%
 
 ---
 
@@ -92,7 +92,7 @@ Per la configurazione manuale, devi collegare manualmente il processo di lavoro 
 
 >[!NOTE]
 >
->La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull&#39;onboarding, contatta il team del tuo account Adobe o invia un messaggio e-mail a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull’onboarding, contatta il team Adobe Account o invia un’e-mail a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opzione 2: configurazione manuale
 
@@ -263,7 +263,7 @@ const FAILOVER_ON_5XX = false;
 | Richieste non riuscite con host non valido | `EDGE_OPTIMIZE_TARGET_HOST` include il protocollo, ad esempio `https://`. | Utilizza solo il nome di dominio senza protocollo (ad esempio: `example.com` e non `https://example.com`). |
 | Errore 530 durante il failover | Cloudflare non è in grado di connettersi all’origine oppure la richiesta di failover contiene intestazioni non valide. | Assicurati che la funzione di failover rimuova le intestazioni del servizio Edge Optimize. Verifica che l’origine sia accessibile e che il DNS sia configurato correttamente. |
 
-## Consentire l’ottimizzazione nella rete edge tramite le regole del firewall (facoltativo)
+## Consentire l’ottimizzazione nella rete Edge tramite le regole del firewall (facoltativo)
 
 {{waf-allowlist-setup}}
 

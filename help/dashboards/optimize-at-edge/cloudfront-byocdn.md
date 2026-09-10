@@ -20,9 +20,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 2589
-ht-degree: 98%
+ht-degree: 100%
 
 ---
 
@@ -44,8 +44,8 @@ Prima di configurare CloudFront, assicurati di:
 
 Esistono due modi per configurare CloudFront per l’ottimizzazione nella rete edge:
 
-* [**Opzione 1: installazione guidata in Adobe Brand Visibility (scelta consigliata)**](#option-1-guided-setup-in-adobe-brand-visibility) - Utilizzare Adobe Brand Visibility per distribuire la configurazione di routing.
-* [**Opzione 2: configurazione manuale**](#option-2-manual-setup) - Configurare il routing nella console AWS.
+* [**Opzione 1: configurazione guidata in Adobe Brand Visibility (scelta consigliata)**](#option-1-guided-setup-in-adobe-brand-visibility). Utilizza Adobe Brand Visibility per implementare la configurazione dell’indirizzamento.
+* [**Opzione 2: configurazione manuale**](#option-2-manual-setup). Configura l’indirizzamento nella console di AWS.
 
 ## Opzione 1: configurazione guidata in Adobe Brand Visibility
 
@@ -63,7 +63,7 @@ Esistono due modi per configurare CloudFront per l’ottimizzazione nella rete e
 
 >[!NOTE]
 >
->La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull&#39;onboarding, contatta il team del tuo account Adobe o invia un messaggio e-mail a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull’onboarding, contatta il team Adobe Account o invia un’e-mail a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opzione 2: configurazione manuale
 
@@ -323,7 +323,7 @@ Per impostazione predefinita, la scelta rapida da tastiera **Visualizza registri
 
 4. Fai clic su **Salva modifiche**.
 
-### Consentire l’ottimizzazione nella rete edge tramite le regole del firewall (facoltativo)
+### Consentire l’ottimizzazione nella rete Edge tramite le regole del firewall (facoltativo)
 
 {{waf-allowlist-setup}}
 
