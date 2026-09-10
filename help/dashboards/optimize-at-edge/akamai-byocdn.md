@@ -4,24 +4,15 @@ description: Scopri come configurare Akamai BYOCDN per l’ottimizzazione nella 
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -47,7 +38,7 @@ Esistono due modi per configurare Akamai per l’ottimizzazione nella rete edge:
 
 ## Opzione 1: configurazione guidata in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3497593/?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
 
 La configurazione guidata richiede un client API Akamai EdgeGrid nel tuo account Akamai, con accesso **Property Manager (PAPI) - READ-WRITE** al gruppo e al contratto della proprietà di destinazione, nonché l’autorizzazione ad attivare le versioni delle proprietà negli ambienti Akamai di staging e produzione. Adobe Brand Visibility utilizza queste credenziali solo per la configurazione e non le memorizza.
 
@@ -80,7 +71,7 @@ Se non disponi già di un client API appropriato, creane uno in Akamai Control C
 
 >[!NOTE]
 >
->La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull&#39;onboarding, contatta il team del tuo account Adobe o invia un messaggio e-mail a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull’onboarding, contatta il team Adobe Account o invia un’e-mail a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opzione 2: configurazione manuale
 
@@ -134,14 +125,14 @@ Imposta la variabile della chiave della cache `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` s
 
 ### &#x200B;5. Modificare le intestazioni delle richieste in ingresso
 
-Imposta le seguenti intestazioni per le richieste in entrata:
-`x-edgeoptimize-api-key` alla chiave API recuperata da Adobe Brand Visibility
+Imposta le seguenti intestazioni per le richieste in ingresso:
+`x-edgeoptimize-api-key` con la chiave API recuperata da Adobe Brand Visibility
 `x-edgeoptimize-config` a `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` a `{{builtin.AK_URL}}`
 
 ![Modifica le intestazioni delle richieste in ingresso](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-### Consentire l’ottimizzazione nella rete edge tramite le regole del firewall (facoltativo)
+### Consentire l’ottimizzazione nella rete Edge tramite le regole del firewall (facoltativo)
 
 {{waf-allowlist-setup}}
 
@@ -167,16 +158,16 @@ Imposta l’intestazione `x-forwarded-host` su `{{builtin.AK_HOST}}`
 
 ### &#x200B;9. Failover del sito
 
-La configurazione di failover del sito è composta da due parti: il comportamento di failover (che viene configurato all’interno della regola di indirizzamento optimize-at-edge principale) e una regola distinta per l’intestazione a scopo di test del failover.
+La configurazione del failover del sito è composta da due parti: il comportamento di failover (che viene configurato all’interno della regola di indirizzamento optimize-at-edge principale) e una regola distinta per l’intestazione a scopo di test del failover.
 
-#### 9a. Comportamento failover sito (all&#39;interno della regola di routing principale di ottimizzazione in corrispondenza del server Edge)
+#### 9a. Comportamento di failover del sito (nella regola di indirizzamento optimize-at-edge principale)
 
 Nella regola di indirizzamento principale di ottimizzazione nella rete edge, crea una regola secondaria denominata **Comportamento di failover del sito**. Impostala su **Corrispondenza con ogni** e aggiungi i seguenti criteri:
 
 * **Codice di stato della risposta** compreso tra `400` e `599`.
 * **Timeout origine** è `Yes`.
 
-Aggiungere il comportamento Failover del sito e lo snippet XML avanzato alla regola figlio.
+Aggiungi il comportamento di failover del sito e lo snippet XML avanzato alla regola secondaria.
 
 >[!IMPORTANT]
 >
@@ -198,7 +189,7 @@ Aggiungi l’intestazione di richiesta `x-edgeoptimize-request` con il valore `f
 
 ![Comportamenti di failover](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. Regola intestazione test di failover (regola di pari livello)
+#### 9b. Regola di intestazione per test di failover (regola correlata)
 
 >[!IMPORTANT]
 >

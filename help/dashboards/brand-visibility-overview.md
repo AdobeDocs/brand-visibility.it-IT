@@ -2,9 +2,9 @@
 title: Panoramica della visibilità del brand
 description: Scopri come la funzione Visibilità del brand misura la visibilità IA della tua organizzazione rispetto alla strategia di prompt configurata.
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '771'
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -93,4 +93,4 @@ L’organizzazione dei prompt è stata aggiornata anche nell’esperienza avanza
 
 >[!NOTE]
 >
->Alcune metriche nell’esperienza avanzata utilizzano metodologie aggiornate e fonti di dati aggiuntive. Di conseguenza, i valori possono differire da quelli mostrati durante l’esperienza della versione di prova. Quando si confrontano le prestazioni storiche, utilizzare **Menzioni** e **Citazioni** per il confronto più simile alle metriche di prova e concentrarsi sulle tendenze generali anziché sui confronti diretti delle metriche uno a uno.
+>Alcune metriche nell’esperienza avanzata utilizzano metodologie aggiornate e fonti di dati aggiuntive. Di conseguenza, i valori possono differire da quelli mostrati durante l’esperienza della versione di prova. Quando confronti le prestazioni cronologiche, utilizza **Menzioni** e **Citazioni** per un confronto più simile alle metriche della versione di prova e concentrati sulle tendenze generali, anziché sui confronti diretti tra singole metriche.

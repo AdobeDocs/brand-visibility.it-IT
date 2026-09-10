@@ -4,25 +4,15 @@ description: Scopri come configurare CloudFront BYOCDN per l’ottimizzazione ne
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:25.674Z'
 TQID: 'https://experienceleague.adobe.com/yIEUTzlnvOX-WBf276KQcAN8sGYDpZNVibJt024VMWU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 2589
-ht-degree: 98%
+ht-degree: 100%
 
 ---
 
@@ -44,12 +34,12 @@ Prima di configurare CloudFront, assicurati di:
 
 Esistono due modi per configurare CloudFront per l’ottimizzazione nella rete edge:
 
-* [**Opzione 1: installazione guidata in Adobe Brand Visibility (scelta consigliata)**](#option-1-guided-setup-in-adobe-brand-visibility) - Utilizzare Adobe Brand Visibility per distribuire la configurazione di routing.
-* [**Opzione 2: configurazione manuale**](#option-2-manual-setup) - Configurare il routing nella console AWS.
+* [**Opzione 1: configurazione guidata in Adobe Brand Visibility (scelta consigliata)**](#option-1-guided-setup-in-adobe-brand-visibility). Utilizza Adobe Brand Visibility per implementare la configurazione dell’indirizzamento.
+* [**Opzione 2: configurazione manuale**](#option-2-manual-setup). Configura l’indirizzamento nella console di AWS.
 
 ## Opzione 1: configurazione guidata in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3502239/?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
 
 1. Apri **Configurazione CDN** per l’URL che desideri configurare.
 2. In **Implementa le ottimizzazioni negli agenti IA**, se necessario seleziona **Abilita**.
@@ -63,7 +53,7 @@ Esistono due modi per configurare CloudFront per l’ottimizzazione nella rete e
 
 >[!NOTE]
 >
->La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull&#39;onboarding, contatta il team del tuo account Adobe o invia un messaggio e-mail a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>La configurazione guidata è disponibile come funzione di accesso anticipato per gli account idonei. Per assistenza sull’onboarding, contatta il team Adobe Account o invia un’e-mail a [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Opzione 2: configurazione manuale
 
@@ -323,7 +313,7 @@ Per impostazione predefinita, la scelta rapida da tastiera **Visualizza registri
 
 4. Fai clic su **Salva modifiche**.
 
-### Consentire l’ottimizzazione nella rete edge tramite le regole del firewall (facoltativo)
+### Consentire l’ottimizzazione nella rete Edge tramite le regole del firewall (facoltativo)
 
 {{waf-allowlist-setup}}
 

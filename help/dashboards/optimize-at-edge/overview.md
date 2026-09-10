@@ -4,30 +4,15 @@ description: Scopri come implementare le ottimizzazioni in Adobe Brand Visibilit
 feature: Opportunities
 autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: e9001ce2-5245-4a8e-8601-dd958009072f
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021id: a6256a78-8814-462c-9627-86699b39cee1id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64fid: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: e9001ce2-5245-4a8e-8601-dd958009072fid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 3288
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -181,7 +166,7 @@ Per una procedura dettagliata, i passaggi di implementazione e le domande freque
 
 Per ogni opportunità, puoi visualizzare in anteprima e live, modificare e implementare, le ottimizzazioni nella rete edge, nonché ripristinare la versione precedente.
 
->[!VIDEO](https://video.tv.adobe.com/v/3477992/?captions=ita&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3477983/?learn=on&enablevpops)
 
 ### Anteprima
 
@@ -243,12 +228,12 @@ Se fai clic su **Implementa ottimizzazioni** prima aver completato la configuraz
 
 D. Cosa succede quando i contenuti vengono aggiornati all’origine?
 
-La versione ottimizzata della pagina viene fornita dalla cache, a meno che la pagina di origine sottostante non sia cambiata. Tuttavia, quando l’origine cambia per **Recupera visibilità dei contenuti**, il sistema si aggiorna automaticamente in modo che gli agenti IA ricevano sempre i contenuti più aggiornati. Questo perché vengono utilizzate impostazioni TTL (Time To Live) ridotte per la cache, nell’ordine di pochi minuti, in modo che ogni aggiornamento dei contenuti sul tuo sito attivi una nuova ottimizzazione all’interno di tale intervallo. Per opportunità sui contenuti come **Aggiungi riepiloghi ottimizzati per LLM**, Adobe Brand Visibility monitora le modifiche apportate alla pagina di origine. Se viene rilevata una modifica, l’ottimizzazione viene sospesa e segnalata la necessità di revisione manuale, così da evitare divergenze dei contenuti tra la pagina visibile agli agenti e quella visibile alle persone. Per rilevare gli aggiornamenti, Adobe Brand Visibility si basa sull&#39;intestazione di risposta HTTP `Last-Modified` della pagina sorgente. Ogni volta che viene distribuita un’ottimizzazione per una pagina, questa intestazione viene controllata per determinare se il contenuto sorgente è stato modificato dopo la distribuzione del suggerimento. Se l&#39;intestazione `Last-Modified` è assente, l&#39;ottimizzazione viene ignorata, poiché non esiste un segnale affidabile per rilevare che la pagina è stata aggiornata.
+La versione ottimizzata della pagina viene fornita dalla cache, a meno che la pagina di origine sottostante non sia cambiata. Tuttavia, quando l’origine cambia per **Recupera visibilità dei contenuti**, il sistema si aggiorna automaticamente in modo che gli agenti IA ricevano sempre i contenuti più aggiornati. Questo perché vengono utilizzate impostazioni TTL (Time To Live) ridotte per la cache, nell’ordine di pochi minuti, in modo che ogni aggiornamento dei contenuti sul tuo sito attivi una nuova ottimizzazione all’interno di tale intervallo. Per opportunità sui contenuti come **Aggiungi riepiloghi ottimizzati per LLM**, Adobe Brand Visibility monitora le modifiche apportate alla pagina di origine. Se viene rilevata una modifica, l’ottimizzazione viene sospesa e segnalata la necessità di revisione manuale, così da evitare divergenze dei contenuti tra la pagina visibile agli agenti e quella visibile alle persone. Per rilevare gli aggiornamenti, Adobe Brand Visibility si basa sull’intestazione della risposta HTTP `Last-Modified` della pagina di origine. Ogni volta che viene trasmessa un’ottimizzazione per una pagina, questa intestazione viene controllata per determinare se il contenuto di origine è stato modificato dopo l’implementazione del suggerimento. Se l’intestazione `Last-Modified` è assente, l’ottimizzazione viene ignorata, poiché non vi è alcun segnale affidabile per rilevare che la pagina è stata aggiornata.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
-D: Devo eliminare la cache CDN per consentire le ottimizzazioni?
+D. Devo eliminare la cache CDN per consentire le ottimizzazioni?
 
-In generale, no. La rimozione è necessaria solo se un criterio di cache a livello di CDN impone la distribuzione di contenuto non aggiornato, ignorando il servizio Ottimizza a Edge. In tal caso, una volta distribuito il suggerimento, elimina la cache CDN solo per il traffico LLM.
+In generale, no. L’eliminazione è necessaria solo se un criterio di cache a livello di CDN impone la trasmissione di contenuto non aggiornato, ignorando il servizio di ottimizzazione nella rete Edge. In tal caso, una volta implementato il suggerimento, elimina la cache CDN solo per il traffico LLM.
 
 D. L’ottimizzazione nella rete edge è valida solo per i siti che utilizzano il servizio Adobe Edge Delivery (EDS)?
 
