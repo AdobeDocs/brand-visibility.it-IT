@@ -283,4 +283,4 @@ CARDS
 
 ## Altre risorse
 
-Per brevi esercitazioni video pratiche sulle Ricerche IA e sulla visibilità dei brand nelle risposte AI, visita la [Università Adobe Brand Visibility](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/overview).
+Per brevi esercitazioni video pratiche sulle Ricerche IA e sulla visibilità dei brand nelle risposte AI, visita la [Università Adobe Brand Visibility](https://experienceleague.adobe.com/it/docs/brand-visibility-learn/tutorials/overview).
