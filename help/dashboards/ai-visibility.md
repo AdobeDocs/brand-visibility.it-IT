@@ -715,8 +715,8 @@
 <target xml:lang="en-XX"><ph id="1" ctype="x-STRONG_EMPHASIS">**</ph>Traccia<ph id="2" ctype="x-STRONG_EMPHASIS">**</ph>: aggiunge un argomento (tutti i prompt) o un singolo prompt nei prompt da te monitorati attivamente in LLM Optimizer, trasformando una lacuna competitiva in componente della tua strategia di prompt in corso.</target>
 </trans-unit>
 <trans-unit id="tu178" xml:space="preserve">
-<source xml:lang="en-US">For additional information about the underlying AI visibility methodology and data sources, see the <ph id="1" ctype="x-LINK">[</ph>Semrush Enterprise AIO product overview<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</source>
-<target xml:lang="en-XX">Per ulteriori informazioni sulla metodologia di visibilità IA sottostante e sulle origini dati, consulta la <ph id="1" ctype="x-LINK">[</ph>panoramica del prodotto Semrush Enterprise AIO<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</target>
+<source xml:lang="en-US">For additional information about the underlying AI visibility methodology and data sources, see the <ph id="1" ctype="x-LINK">&lbrack;</ph>Semrush Enterprise AIO product overview<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</source>
+<target xml:lang="en-XX">Per ulteriori informazioni sulla metodologia di visibilità IA sottostante e sulle origini dati, consulta la <ph id="1" ctype="x-LINK">&lbrack;</ph>panoramica del prodotto Semrush Enterprise AIO<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</target>
 </trans-unit>
 </body>
 </file>
