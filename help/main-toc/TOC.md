@@ -7,9 +7,7 @@ source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
 workflow-type: tm+mt
 source-wordcount: '225'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Brand Visibility {#using}
 

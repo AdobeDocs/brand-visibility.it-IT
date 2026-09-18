@@ -6,19 +6,21 @@ autotag-review: '2026-09-04T18:58:13.878Z'
 TQID: 'https://experienceleague.adobe.com/aLGE49Om5xzB82qKeyhnRJADw5uCiKpV2ZQgPXH4Rqg'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
 workflow-type: tm+mt
-source-wordcount: 588
+source-wordcount: '588'
 ht-degree: 100%
-
 ---
-
 
 # Apache HTTP Server
 
@@ -85,7 +87,7 @@ Convalida la configurazione e ricarica Apache per applicare le modifiche.
 >
 >Le risposte di utenti reali e quelle ottimizzate per bot vengono mantenute automaticamente in voci di cache separate (set di file di indirizzamento `Vary: x-edgeoptimize-config`). Se il tuo Apache utilizza già `mod_cache`, assicurati che sia `CacheQuickHandler Off` in modo che la ricerca nella cache venga eseguita dopo l’impostazione delle intestazioni di Edge Optimize.
 
-## Consentire l’ottimizzazione nella rete edge tramite le regole del firewall (facoltativo)
+## Consentire l’ottimizzazione nella rete Edge tramite le regole del firewall (facoltativo)
 
 {{waf-allowlist-setup}}
 

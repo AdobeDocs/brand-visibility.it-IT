@@ -1,131 +1,129 @@
 ---
 title: Affermazioni sul brand
-description: Scopri in che modo Brand Claims in Adobe Brand Visibility rivela ciò che i sistemi di intelligenza artificiale dicono sul tuo marchio, così da identificare le percezioni, dare priorità alle affermazioni e agire.
+description: Scopri in che modo “Affermazioni sul brand” in Adobe Brand Visibility rivela cosa dicono i sistemi di IA sul tuo brand, così da identificare le percezioni, dare priorità alle affermazioni e agire.
 source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
 workflow-type: tm+mt
 source-wordcount: '1234'
-ht-degree: 1%
-
+ht-degree: 100%
 ---
-
 
 # Affermazioni sul brand {#brand-claims}
 
-Le dichiarazioni per i marchi consentono di comprendere in che modo i sistemi di intelligenza artificiale descrivono il marchio, i prodotti e i servizi nelle risposte generate dall’intelligenza artificiale.
+“Affermazioni sul brand” ti aiuta a comprendere come i sistemi di IA descrivono il tuo brand, i prodotti e i servizi nelle risposte generate dall’IA.
 
-Le risposte generate da IA spesso contengono dichiarazioni fattuali, confronti, opinioni e altre asserzioni su un marchio. Brand Claims identifica e organizza queste affermazioni in modo da comprendere le percezioni che i sistemi di intelligenza artificiale stanno creando sul tuo marchio, identificare le affermazioni che potrebbero richiedere attenzione e determinare dove intervenire per rafforzare la tua presenza dei brand.
+Le risposte generate dall’IA spesso contengono affermazioni fattuali, confronti, opinioni e altre asserzioni relative a un brand. “Affermazioni sul brand” individua e organizza queste affermazioni per aiutarti a comprendere le percezioni sul tuo brand create dai sistemi di IA, identificare le affermazioni che richiedono attenzione e stabilire dove intervenire per rafforzarne la presenza.
 
-Brand Claims integra **Presenza dei brand**. Mentre Presenza dei brand ti aiuta a capire se e come il tuo marchio appare nelle risposte generate dall’intelligenza artificiale, Brand Claims ti aiuta a capire cosa dicono i sistemi di intelligenza artificiale del tuo marchio.
+“Affermazioni sul brand” integra la **Presenza del brand**. Mentre la “Presenza del brand” ti aiuta a capire se e come il tuo brand appare nelle risposte generate dall’IA, le “Affermazioni sul brand” ti aiuta a comprendere cosa dicono i sistemi di IA sul tuo brand.
 
-Utilizzare le dichiarazioni dei marchi per:
+Utilizza “Affermazioni sul brand” per:
 
-* Comprendi i sistemi di IA per le attestazioni associati al tuo marchio.
-* Identificare percezioni favorevoli, sfavorevoli e neutrali.
-* Assegnare la priorità alle attestazioni che richiedono attenzione.
-* Comprendi le sorgenti che modellano il modo in cui il brand viene rappresentato.
-* Rivedi le azioni consigliate per risolvere le richieste importanti.
-* Collegare le richieste di rimborso alle strategie di ottimizzazione e alle opportunità offsite rilevanti.
+* Comprendere le affermazioni che i sistemi di IA associano al tuo brand.
+* Identificare le percezioni favorevoli, sfavorevoli e neutre.
+* Assegnare la priorità alle affermazioni che potrebbero richiedere attenzione.
+* Comprendere le origini che contribuiscono a determinare come viene rappresentato il brand.
+* Rivedere le azioni consigliate per intervenire sulle affermazioni importanti.
+* Collegare le affermazioni alle strategie di ottimizzazione e alle opportunità rilevanti all’esterno del sito.
 
 >[!NOTE]
 >
->Brand Claims acquisisce **ciò che i sistemi di intelligenza artificiale dicono sul tuo marchio**. Un&#39;affermazione emersa non significa che la dichiarazione sia stata verificata come fatto in modo indipendente. Esaminare le risposte e le origini associate quando si valuta una richiesta di risarcimento e si determina l&#39;azione appropriata.
+>Affermazioni sul brand acquisisce **ciò che i sistemi di IA dicono sul tuo brand**. Il fatto che un’affermazione venga visualizzata non significa che questa sia stata verificata in modo indipendente. Rivedi le risposte e le origini associate quando valuti una un’affermazione e determini l’azione più appropriata.
 
-## Funzionamento di Brand Claims {#how-it-works}
+## Come funziona Affermazioni sul brand {#how-it-works}
 
-Brand Claims analizza le risposte generate dall&#39;intelligenza artificiale raccolte tramite **i prompt di Presenza dei brand** ed estrae le singole asserzioni relative al tuo marchio.
+Affermazioni sul brand analizza le risposte generate dall’IA raccolte tramite **i prompt di Presenza del brand** ed estrae le singole asserzioni relative al tuo marchio.
 
-Le richieste di rimborso si basano quindi su ciò che i sistemi di intelligenza artificiale dicono in risposta ai prompt che stai tracciando. Una risposta può anche introdurre informazioni che vanno oltre il soggetto letterale del prompt. Ad esempio, una richiesta relativa a un prodotto può causare una risposta di IA che illustra prezzo, sostenibilità, garanzia o altri attributi. Le Brand Claims possono identificare queste istruzioni aggiuntive quando compaiono nella risposta.
+Le affermazioni si basano quindi su ciò che i sistemi di IA dicono in risposta ai prompt che stai tracciando. Una risposta potrebbe anche introdurre informazioni che vanno oltre l’argomento indicato esplicitamente nel prompt. Ad esempio, un prompt relativo a un prodotto potrebbe generare una risposta di IA che illustra prezzo, sostenibilità, garanzia o altri attributi. Affermazioni sul brand può identificare queste affermazioni aggiuntive quando compaiono nella risposta.
 
-Brand Claims non rileva dichiarazioni su soggetti che non compaiono mai nelle risposte analizzate. Mantenere una copertura tempestiva nella Presenza dei brand è quindi importante per comprendere la gamma di percezioni che i sistemi di intelligenza artificiale associano al tuo marchio.
+Affermazioni sul brand non individua affermazioni relative ad argomenti che non compaiono mai nelle risposte analizzate. Mantenere una copertura pertinente dei prompt nella Presenza del brand è quindi importante per comprendere la gamma di percezioni che i sistemi di IA associano al brand.
 
-Le dichiarazioni possono essere analizzate utilizzando segnali quali:
+Le affermazioni possono essere analizzate utilizzando segnali quali:
 
 | Segnale | Cosa ti aiuta a capire |
 |---|---|
-| Sentiment | Se la richiesta è favorevole, sfavorevole o neutra nei confronti del tuo marchio. |
-| Categoria | L&#39;area del marchio o dell&#39;azienda associata alla richiesta di risarcimento. |
-| Rilevanza del brand | Indica quanto direttamente la richiesta di rimborso si riferisce al tuo marchio. |
-| Tipo di attestazione | Il tipo di asserzione che viene fatta sul tuo marchio. |
-| Ricorrenza | Frequenza con cui un’asserzione o una percezione compare nelle risposte AI. |
-| Origini | Le fonti citate dai sistemi di IA al momento della presentazione della richiesta. |
+| Sentiment | Se l’affermazione è favorevole, sfavorevole o neutra nei confronti del brand. |
+| Categoria | L’area del brand o dell’azienda associata all’affermazione. |
+| Rilevanza del brand | Quanto direttamente l’affermazione è correlata al brand. |
+| Tipo di affermazione | Il tipo di asserzione relativa al brand. |
+| Ricorrenza | Frequenza con cui un’afffermazione o una percezione compare nelle risposte IA. |
+| Origini | Le origini citate dai sistemi di IA quando formulano l’affermazione. |
 
-Questi segnali aiutano a distinguere le dichiarazioni isolate da percezioni ricorrenti che possono richiedere maggiore attenzione.
+Questi segnali aiutano a distinguere affermazioni isolate da percezioni ricorrenti che potrebbero richiedere maggiore attenzione.
 
-## Panoramica sulle richieste di rimborso per i marchi {#overview}
+## Panoramica su Affermazioni sul brand {#overview}
 
-La scheda **Panoramica** fornisce un riepilogo del modo in cui i sistemi di intelligenza artificiale rappresentano il brand selezionato.
+La scheda **Panoramica** fornisce un riepilogo del modo in cui i sistemi di IA rappresentano il brand selezionato.
 
-![Scheda Panoramica richieste di rimborso marchio che mostra il totale delle richieste identificate, i passaggi successivi consigliati, le richieste principali, la distribuzione del sentiment e le origini principali](/help/dashboards/assets/brand-claims-overview.png)
+![Scheda Panoramica Affermazioni sul brand che mostra il numero totale delle affermazioni identificate, i passaggi successivi consigliati, le affermazioni principali, la distribuzione del sentiment e le origini principali](/help/dashboards/assets/brand-claims-overview.png)
 
-Nella parte superiore della pagina è possibile visualizzare il numero totale di richieste di rimborso identificate nei dati più recenti e la quantità di tali informazioni provenienti dal proprio sito. **Passaggi successivi consigliati** evidenzia le attestazioni e le azioni che richiedono la tua attenzione.
+Nella parte superiore della pagina è possibile visualizzare il numero totale di affermazioni identificate nei dati più recenti e la quantità di tali informazioni provenienti dal proprio sito. **Passaggi successivi consigliati** evidenzia le affermazioni e le azioni che richiedono la tua attenzione.
 
-Operazioni disponibili:
+Puoi:
 
-* **Rivedi i consigli** per una richiesta di risarcimento con priorità, in modo da capire perché sono importanti e quali azioni puoi intraprendere.
-* **Visualizza attestazioni** associate a opportunità fuori sede per esaminare in che modo le origini esterne possono influenzare la rappresentazione del tuo marchio.
+* **Rivedi i consigli** relativa a un’affermazione prioritaria per comprendere perché è importante e quali azioni puoi intraprendere.
+* **Visualizza le affermazioni** associate a opportunità esterne al sito per esaminare in che modo le origini esterne possono contribuire a determinare la rappresentazione del tuo brand.
 
-**Le principali attestazioni** presentano attestazioni con priorità che consentono di concentrarsi su percezioni importanti del marchio. Ogni attestazione può includere informazioni contestuali, ad esempio la categoria e il sentiment. Seleziona **Dettagli** per esaminare una singola richiesta di risarcimento.
+**Affermazioni principali** mette in evidenza le affermazioni prioritarie e consente di concentrarsi sulle percezioni importanti relative al brand. Ogni affermazione può includere informazioni contestuali, ad esempio la categoria e il sentiment. Seleziona **Dettagli** per esaminare una singola affermazione.
 
-**Distribuzione dei Sentiment** mostra come le dichiarazioni sul tuo marchio sono distribuite tra sentiment favorevoli, neutrali e sfavorevoli. Questo consente di comprendere rapidamente la percezione complessiva riflessa nelle attestazioni identificate dalle risposte AI.
+**Distribuzione del sentiment** mostra come le affermazioni relative al brand vengono distribuite tra sentiment favorevoli, neutri e sfavorevoli. Questo consente di comprendere rapidamente la percezione complessiva riflessa nelle affermazioni identificate dalle risposte IA.
 
-**Le origini primarie** identificano le origini che modellano le percezioni generate dall&#39;intelligenza artificiale del tuo marchio. Utilizza queste informazioni per capire se i sistemi di intelligenza artificiale stanno fondando attestazioni nel contenuto di tua proprietà o si affidano a sorgenti esterne.
+**Origini principali** identifica le origini che contribuiscono a determinare le percezioni generate dall’IA relative al brand. Utilizza queste informazioni per capire se i sistemi di IA basano le affermazioni sui contenuti di tua proprietà o se fanno affidamento a origini esterne.
 
-## Esplora le richieste di rimborso per i marchi {#explore}
+## Eslorare Affermazioni sul brand {#explore}
 
-Selezionare la scheda **Richieste di rimborso marchio** per esplorare l&#39;insieme completo di attestazioni identificate per il marchio.
+Seleziona la scheda **Affermazioni sul brand** per esplorare l’insieme completo delle affermazioni identificate per il tuo brand.
 
-Nella tabella **Tutte le attestazioni** sono visualizzati i cluster di attestazioni corrispondenti ai filtri attualmente selezionati. Affermazioni simili sono raggruppate per aiutarti ad analizzare le percezioni ricorrenti senza rivedere ogni singola asserzione. Il sistema di attestazioni di base distingue tra cluster di asserzioni rigorosi e percezioni più ampie degli addetti al marketing per rendere i temi ripetuti più facili da comprendere.
+La tabella **Tutte le affermazioni** mostra i cluster di affermazioni corrispondenti ai filtri attualmente selezionati. Affermazioni simili sono raggruppate per aiutarti ad analizzare le percezioni ricorrenti senza rivedere ogni singola asserzione. Il sistema di affermazioni sottostante distingue tra cluster di affermazioni in senso stretto e percezioni di marketing più ampie, per facilitare la comprensione dei temi ricorrenti.
 
-![Scheda Dichiarazioni marchio con la tabella Tutte le attestazioni che raggruppa attestazioni simili in cluster, con colonne attestazioni, prove, origini principali e azioni](/help/dashboards/assets/brand-claims-all-claims.png)
+![Scheda Affermazioni sul brand con la tabella Tutte le affermazioni che raggruppa affermazioni simili in cluster, con le colonne affermazione, riscontro, fonti principali e azioni](/help/dashboards/assets/brand-claims-all-claims.png)
 
-Per ogni richiesta di risarcimento, è possibile esaminare:
+Per ogni affermazione, è possibile rivedere:
 
 | Campo | Descrizione |
 |---|---|
-| Richiesta di rimborso | L’affermazione o la percezione identificata del brand, insieme alle classificazioni applicabili come categoria e sentiment. |
-| Riscontro | Indica la frequenza con cui viene visualizzata l’attestazione e, se del caso, se vi sono associate citazioni. |
-| Fonti principali | Identifica un&#39;origine associata alla richiesta di risarcimento. |
-| Azioni | Seleziona **Dettagli** per approfondire la richiesta di risarcimento. |
+| Affermazione | L’affermazione o la percezione identificata sul brand, insieme alle classificazioni applicabili come categoria e sentiment. |
+| Riscontro | Indica la frequenza con cui compare l’affermazione e, se applicabile, se ad essa sono associate delle citazioni. |
+| Fonti principali | Identifica una fonte associata all’affermazione. |
+| Azioni | Seleziona **Dettagli** per esaminare nel dettaglio l’affermazione. |
 
-È inoltre possibile filtrare l’elenco delle attestazioni utilizzando i filtri nella parte superiore.
+È inoltre possibile filtrare l’elenco delle affermazioni utilizzando i filtri nella parte superiore.
 
-## Visualizzare una richiesta di risarcimento {#view-a-claim}
+## Visualizzare un’affermazione {#view-a-claim}
 
-Selezionare una richiesta di risarcimento da esaminare più dettagliatamente.
+Seleziona un’affermazione da esaminare più dettagliatamente.
 
-![Visualizzazione dettagli richiesta di risarcimento individuale con le schede Panoramica, Consigli e Risposte](/help/dashboards/assets/brand-claims-claim-detail.png)
+![Visualizzazione dettagli affermazione singola con le schede Panoramica, Consigli e Risposte](/help/dashboards/assets/brand-claims-claim-detail.png)
 
-La scheda **Panoramica** riepiloga la situazione associata all&#39;attestazione e fornisce un&#39;istruzione di posizionamento che descrive la direzione desiderata per gestirla.
+La scheda **Panoramica** riepiloga la situazione associata all’affermazione e fornisce una dichiarazione di posizionamento che descrive la direzione desiderata per gestirla.
 
-Puoi anche esaminare le **origini che modellano questa risposta** per capire quali fonti esterne o di proprietà contribuiscono alla percezione generata dall&#39;intelligenza artificiale.
+Puoi anche rivedere le **fonti che determinano questa risposta** per capire quali fonti esterne o di proprietà contribuiscono alla percezione generata dall’IA.
 
-La scheda **Recommendations** fornisce azioni consigliate per risolvere il problema. I consigli possono includere entrambi:
+La scheda **Consigli** fornisce azioni consigliate per intervenire sull’affermazione. I consigli possono includere:
 
-* **Le azioni di proprietà** sono azioni che puoi eseguire tramite contenuti o esperienze controllati dalla tua organizzazione, ad esempio per chiarire i messaggi o rafforzare i contenuti sul tuo sito.
-* **Le azioni guadagnate** sono azioni associate a sorgenti esterne che potrebbero influenzare il modo in cui i sistemi di intelligenza artificiale rappresentano il tuo marchio.
+* **Azioni di proprietà**, cioè azioni che puoi intraprendere tramite contenuti o esperienze controllati dalla tua organizzazione, ad esempio chiarendo il messaggio o rafforzando i contenuti sul tuo sito.
+* **Azioni esterne**, cioè azioni associate a fonti esterne che potrebbero influenzare il modo in cui i sistemi di IA rappresentano il tuo brand.
 
-I consigli sono generati dalle percezioni identificate e possono includere azioni come riformulare i contenuti di proprietà, contrastare una narrazione esistente, correggere una fonte, amplificare una percezione favorevole o monitorare l’attestazione.
+I consigli sono generati dalle percezioni identificate e possono includere azioni come: riformulazione di contenuti di proprietà, modifica di una comunicazione esistente, correzione di una fonte, amplificazione di una percezione favorevole o monitoraggio dell’affermazione.
 
-La scheda **Risposte** consente di esaminare le risposte generate da IA associate all&#39;attestazione. Ciò consente di comprendere dove è apparsa la richiesta e il contesto in cui è stata presentata dal sistema di IA.
+La scheda **Risposte** consente di rivedere le risposte generate dall’IA associate all’affermazione. Ciò consente di comprendere dove è apparsa l’affermazione e il contesto in cui il sistema di IA l’ha formulata.
 
-## Creare una strategia per gestire una richiesta di risarcimento {#create-strategy}
+## Creare una strategia per gestire un’affermazione {#create-strategy}
 
-Quando una richiesta di risarcimento richiede un intervento, selezionare **Crea questa strategia** dai relativi consigli.
+Quando un’affermazione richiede un intervento, seleziona **Crea questa strategia** tra i consigli.
 
-![Scheda Consigli per un risarcimento che mostra le azioni possedute e guadagnate e il pulsante Crea questa strategia](/help/dashboards/assets/brand-claims-create-strategy.png)
+![Scheda Consigli per un’affermazione che mostra le azioni di proprietà ed esterne e il pulsante Crea questa strategia](/help/dashboards/assets/brand-claims-create-strategy.png)
 
-La strategia risultante viene aggiunta a **Opportunity Workspace**, dove è possibile organizzare le azioni consigliate in opportunità e gestirne l&#39;avanzamento.
+La strategia risultante viene aggiunta all’**Area di lavoro opportunità**, dove è possibile organizzare le azioni consigliate in opportunità e gestirne l’avanzamento.
 
-![Opportunity Workspace mostra una strategia organizzata in opportunità](/help/dashboards/assets/brand-claims-opportunity-workspace.png)
+![Area di lavoro opportunità che mostra una strategia organizzata in opportunità](/help/dashboards/assets/brand-claims-opportunity-workspace.png)
 
-Ad esempio, una percezione sfavorevole dei prezzi di un brand potrebbe comportare raccomandazioni per rafforzare la narrazione dei prezzi sul sito web del brand e affrontare contenuti influenti di terze parti. Tali raccomandazioni possono quindi diventare opportunità nell&#39;ambito di una strategia.
+Ad esempio, una percezione sfavorevole relativa ai prezzi di un brand potrebbe portare a consigli volti a rafforzare la comunicazione sui prezzi sul sito web del brand e a intervenire sui contenuti di terze parti che esercitano un’influenza. Tali consigli possono quindi diventare opportunità nell’ambito di una strategia.
 
-## Esplora opportunità fuori sede {#offsite-opportunities}
+## Esplorare le opportunità esterne al sito {#offsite-opportunities}
 
-Le percezioni generate dall’intelligenza artificiale possono essere influenzate da contenuti che non rientrano nelle proprietà dell’organizzazione. Le attestazioni del marchio identificano le fonti citate associate alle attestazioni e possono collegare tali fonti a opportunità offsite rilevanti. L’analisi sottostante supporta origini come le pagine citate, YouTube, Reddit e Wikipedia quando sono disponibili opportunità corrispondenti.
+Le percezioni generate dall’IA possono essere influenzate da contenuti che non rientrano nelle proprietà dell’organizzazione. Affermazioni sul brand identifica le fonti citate associate alle affermazioni e può collegare tali fonti a opportunità esterne al sito rilevanti. L’analisi sottostante supporta fonti come le pagine citate, YouTube, Reddit e Wikipedia quando sono disponibili opportunità corrispondenti.
 
-Da Brand Claims, puoi analizzare queste opportunità per comprendere meglio come i contenuti esterni possano influenzare le risposte generate dall’intelligenza artificiale sul tuo marchio.
+Da Affermazioni sul brand puoi esaminare queste opportunità per comprendere meglio come i contenuti esterni possano influenzare le risposte generate dall’IA sul tuo brand.
 
-![Elenco di attestazioni di marchio filtrato dal predefinito con opportunità, che mostra un&#39;attestazione influenzata dai video YouTube citati](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
+![Elenco di Affermazioni sul brand filtrato con il predefinito Con opportunità, che mostra un’affermazione influenzata da video YouTube citati](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
 
-Ad esempio, un&#39;affermazione influenzata da contenuti YouTube ad alta portata può portare a un **Analisi del Sentiment YouTube**, in cui puoi rivedere i suggerimenti con priorità, le prove di supporto e le azioni consigliate per affrontare la percezione.
+Ad esempio, un’affermazione influenzata da contenuti YouTube ad alta portata potrebbe portare a un’**Analisi del sentiment YouTube**, in cui puoi rivedere i suggerimenti con priorità, le prove di supporto e le azioni consigliate per gestire la percezione.
