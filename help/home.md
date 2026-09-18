@@ -5,27 +5,36 @@ autotag-review: '2026-07-15T17:53:08.251Z'
 TQID: 'https://experienceleague.adobe.com/75QCJ6I-rVCzPHJgzuRrgSC8EG-zwyx7TgAEoADZVqQ'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: "Brand Visibility"
 usetq: true
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 5c3ed055865948f0764f1fc085a53da3fb75f606
-workflow-type: ht
-source-wordcount: 688
-ht-degree: 100%
-
+    internal-label: Administration
+source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
+workflow-type: tm+mt
+source-wordcount: '719'
+ht-degree: 95%
 ---
-
 # Adobe Brand Visibility
 
 Adobe Brand Visibility è un’applicazione basata sull’IA generativa per l’ottimizzazione per motori generativi, concepita per aiutare i brand a migliorare la propria visibilità, accuratezza e influenza in ambienti di ricerca basati sull’IA. Fornisce insight sulla presenza del brand nelle risposte generate dall’IA, offre consigli prescrittivi sui contenuti e automatizza le correzioni per l’ottimizzazione.
@@ -33,7 +42,7 @@ Adobe Brand Visibility è un’applicazione basata sull’IA generativa per l’
 
 >[!NOTE]
 >
->LLM Optimizer si è evoluto in Adobe Brand Visibility, combinando le funzionalità di ottimizzazione di Adobe con l’intelligence di mercato di Semrush in un unico flusso di lavoro.Ora la clientela può passare senza problemi dall’individuazione delle lacune nella visibilità dell’IA all’assegnazione delle priorità delle opportunità e all’implementazione di ottimizzazioni volte a migliorare la visibilità del brand.
+>LLM Optimizer si è evoluto in Adobe Brand Visibility, combinando le funzionalità di ottimizzazione di Adobe con l’intelligence di mercato di Semrush in un unico flusso di lavoro. Ora la clientela può passare senza problemi dall’individuazione delle lacune nella visibilità dell’IA all’assegnazione delle priorità delle opportunità e all’implementazione di ottimizzazioni volte a migliorare la visibilità del brand.
 
 ## Introduzione ad Adobe Brand Visibility
 
@@ -271,3 +280,7 @@ CARDS
     </div>
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
+
+## Altre risorse
+
+Per brevi esercitazioni video pratiche sulle Ricerche IA e sulla visibilità dei brand nelle risposte AI, visita la [Università Adobe Brand Visibility](https://experienceleague.adobe.com/it/docs/brand-visibility-learn/tutorials/overview).
