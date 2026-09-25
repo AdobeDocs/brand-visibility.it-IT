@@ -6,26 +6,34 @@ autotag-review: '2026-07-15T18:08:26.657Z'
 TQID: 'https://experienceleague.adobe.com/nEVOXJiQZIqfs2Q-tpA3DeiBNwpZAjhMSyIVuNlACdM'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
   - id: a6256a78-8814-462c-9627-86699b39cee1
+    internal-label: Commerce
   - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+    internal-label: Technical GEO
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1270
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1343'
+ht-degree: 77%
 ---
-
 
 # Opportunità di ottimizzazione
 
@@ -56,15 +64,16 @@ Di seguito è riportata una tabella delle opportunità attualmente supportate:
 | [Recuperare la visibilità dei contenuti](/help/dashboards/opportunities/recover-content-visibility.md) | GEO tecnica | Contrassegna le pagine in cui il contenuto critico è nascosto dagli agenti IA. Mostra gli URL interessati e i contenuti previsti che possono essere recuperati. | Esegui il pre-rendering delle pagine al livello CDN utilizzando l’ottimizzazione nella rete edge per rendere disponibili agli agenti IA più contenuti senza l’esecuzione di codici JavaScript. |
 | [Aggiungi sommario](/help/dashboards/opportunities/add-table-of-contents.md) | GEO tecnica | Rileva le pagine prive di una chiara organizzazione strutturale o di intestazioni di navigazione, ossia quelle che gli agenti IA hanno difficoltà ad analizzare per associarne i contenuti alle domande degli utenti. Mostra gli URL interessati e dove è consigliato un sommario strutturato. | Rivedi il sommario strutturato suggerito con titoli collegati a un ancoraggio che corrispondono alle sezioni principali della pagina, quindi implementalo al livello edge della rete CDN con l’ottimizzazione nella rete edge, in modo da inserire un sommario nell’HTML, migliorando così la struttura della pagina e consentendo ai modelli di estrarre, mappare e citare più facilmente le sezioni pertinenti. |
 | [Analisi Wikipedia](/help/dashboards/opportunities/wikipedia-analysis.md) | Siti esterni | Analizza la pagina Wikipedia della tua azienda rispetto ai concorrenti del settore in termini di riferimenti, sezioni, lunghezza dei contenuti, immagini e completezza dell’Infobox. Identifica lacune specifiche quando la pagina è inferiore ai benchmark di settore. | Rivedi i consigli strategici generati dall’IA per migliorare la presenza su Wikipedia, tra cui l’aggiunta di riferimenti, l’arricchimento dell’infobox, l’espansione delle sezioni e il miglioramento della qualità degli articoli. |
-| [Analisi del sentiment YouTube (Beta)](/help/dashboards/opportunities/youtube-sentiment-analysis.md) | Siti esterni, social e community | Analizza i video di YouTube citati per il set di prompt relativi alla presenza del brand per individuare menzioni del brand, sentiment, share of voice e argomenti ricorrenti. Viene visualizzata solo quando i video di YouTube sono rilevati come citazioni per il set di prompt. | Rivedi i consigli prioritari per migliorare la percezione del brand in tutti i contenuti di YouTube, tra cui le azioni suggerite e i team responsabili della loro implementazione. |
-| [Analisi del sentiment Reddit (Beta)](/help/dashboards/opportunities/reddit-sentiment-analysis.md) | Siti esterni, social e community | Analizza i thread di Reddit citati per il set di prompt relativi alla presenza del brand per individuare menzioni del brand, sentiment, share of voice e argomenti ricorrenti. Viene visualizzata solo quando i thread di Reddit sono rilevati come citazioni per il set di prompt. | Rivedi i consigli prioritari per migliorare la percezione del brand in tutti i contenuti di Reddit, tra cui le azioni suggerite e i team responsabili della loro implementazione. |
-| [Analisi del sentiment delle citazioni (Beta)](/help/dashboards/opportunities/cited-sentiment-analysis.md) | Siti esterni, social e community | Analizza gli URL più citati per il set di prompt relativi alla presenza del brand per individuare menzioni del brand, sentiment, share of voice e argomenti ricorrenti. | Rivedi i consigli prioritari per migliorare la percezione del brand in tutte le pagine citate di più dai sistemi di IA quando rispondono a prompt relativi al tuo brand. |
+| [Analisi della visibilità e della reputazione di YouTube citata](/help/dashboards/opportunities/youtube-sentiment-analysis.md) | Siti esterni, social e community | Analizza i video YouTube citati dai motori di intelligenza artificiale per il set di prompt Presenze dei brand. Questa opportunità misura il modo in cui il tuo marchio viene menzionato, ritratto e impilato rispetto ad altri marchi nel mercato, su menzioni dei brand, sentiment, share of voice e argomenti ricorrenti. Viene visualizzato solo quando i video YouTube vengono rilevati come citazioni. | Rivedi i consigli con priorità per rafforzare la visualizzazione del brand nei video citati dall’intelligenza artificiale, con le azioni suggerite e i team responsabili. |
+| [Analisi di visibilità e reputazione Reddit citata](/help/dashboards/opportunities/reddit-sentiment-analysis.md) | Siti esterni, social e community | Analizza i thread Reddit citati dai motori di intelligenza artificiale per il set di prompt di Presenza dei brand. Questa opportunità misura il modo in cui il tuo marchio viene menzionato, ritratto e impilato rispetto ad altri marchi nel mercato, su menzioni dei brand, sentiment, share of voice e argomenti ricorrenti. Viene visualizzato solo quando i thread Reddit vengono rilevati come citazioni. | Rivedi i consigli con priorità per rafforzare la visualizzazione del brand nei thread citati dall’intelligenza artificiale, con le azioni suggerite e i team responsabili. |
+| [Analisi della visibilità e della reputazione delle origini Web citate](/help/dashboards/opportunities/cited-sentiment-analysis.md) | Siti esterni, social e community | Analizza le pagine web più citate dai motori di intelligenza artificiale per il set di prompt Presenze dei brand. Verifica se tali pagine rappresentano il tuo marchio in modo completo e favorevole e dove puoi correggere, rafforzare o guadagnare citazioni. Esamina menzioni dei brand, share of voice e temi ricorrenti nelle pagine citate dalla massima autorità. | Rivedi i consigli con priorità per rafforzare la visualizzazione del brand sulle pagine delle città AI, con le azioni suggerite e i team responsabili. |
 | [Arricchisci il catalogo prodotti (Beta)](/help/dashboards/opportunities/enrich-product-catalog.md) | Contenuto (nel sito), Adobe Commerce | Identifica i prodotti del catalogo Commerce i cui nomi o descrizioni sono troppo generici, tecnicamente densi o ambigui per consentire l’interpretazione da parte degli LLM. Mostra PDP valutati, contesto del traffico da IA agentica e arricchimenti narrativi generati dall’IA. | Rivedi e modifica i nomi e le descrizioni dei prodotti proposti, quindi implementa le ottimizzazioni per pubblicare gli aggiornamenti direttamente nel catalogo Adobe Commerce (con rollback da Suggerimenti risolti). |
 | [Arricchisci pagine dettagli prodotto](/help/dashboards/opportunities/enrich-product-detail-pages.md) | GEO tecnica, Adobe Commerce | Per le vetrine Adobe Commerce, confronta i dati completi del catalogo con quelli a cui gli agenti IA possono accedere in ciascuna pagina dei dettagli del prodotto; mette in evidenza le PDP in cui varianti, specifiche, attributi e campi catalogo correlati non sono presenti nell’HTML visibile dall’agente, con priorità per il traffico da IA agentica. | Evidenzia le informazioni del catalogo recuperabili che non sono visibili agli agenti e il motivo per cui sono importanti per l’individuazione dei prodotti basata su LLM; implementale con l’ottimizzazione nella rete edge per fornire al traffico da IA agentica un’istantanea HTML con pre-rendering completo e ottimizzata per l’IA al livello edge della rete CDN, in modo che gli agenti ricevano dal catalogo un contesto avanzato sui prodotti senza che sia necessario apportare modifiche al CMS o al catalogo. |
 
 ## Area di lavoro opportunità
 
-Quando decidi di agire su un’opportunità, nell’[Area di lavoro Opportunità](/help/dashboards/opportunities/opportunity-workspace.md) puoi pianificare, eseguire e tenere traccia dell’iniziativa di ottimizzazione risultante. Raggruppa in strategie le opportunità correlate per consentirti di assegnare la proprietà, monitorare l’avanzamento e misurare i risultati con il Motore di misurazione dell’impatto.
+Quando decidi di agire su un’opportunità,
+[Opportunity Workspace](/help/dashboards/opportunities/opportunity-workspace.md) è il luogo in cui pianifica, esegui e tieni traccia dell&#39;iniziativa di ottimizzazione risultante. Raggruppa le opportunità correlate in modo da poter assegnare la proprietà, monitorare l’avanzamento e misurare i risultati con il motore di misurazione dell’impatto.
 
 ## Ottimizzazione automatica {#auto-optimization}
 
@@ -78,7 +87,8 @@ As stated above, the content visibility opportunity, flags pages where key conte
 
 ### Strumenti aggiuntivi
 
-Il [controllo di visibilità degli LLM](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc) è un’estensione di Chrome che consente di visualizzare esattamente la quantità di contenuto della pagina web a cui gli LLM possono accedere e ciò che rimane nascosto. Progettato come strumento diagnostico indipendente e gratuito, non richiede alcuna licenza o configurazione del prodotto. Con un solo clic, gli utenti possono valutare la leggibilità automatica di qualsiasi sito, visualizzando un confronto affiancato tra ciò che gli agenti IA visualizzano e ciò che gli utenti vedono. Inoltre, stima la quantità di contenuti che potrebbe essere recuperata utilizzando Adobe Brand Visibility.
+Controllo visibilità [LLM](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc)
+è un’estensione di Chrome che consente di vedere esattamente a quanta parte del contenuto della pagina web possono accedere i moduli LLM e anche ciò che rimane nascosto. Progettato come strumento diagnostico indipendente e gratuito, non richiede alcuna licenza o configurazione del prodotto. Con un solo clic, gli utenti possono valutare la leggibilità automatica di qualsiasi sito, visualizzando un confronto affiancato tra ciò che gli agenti IA visualizzano e ciò che gli utenti vedono. Inoltre, stima la quantità di contenuti che potrebbe essere recuperata utilizzando Adobe Brand Visibility.
 
 <!--
 | Detect Missing Hreflang | Content (Onsite)| Flags pages missing hreflang attributes. Provides affected URLs and expected coverage by language/region.| Implement hreflang tags to indicate correct localized versions. |

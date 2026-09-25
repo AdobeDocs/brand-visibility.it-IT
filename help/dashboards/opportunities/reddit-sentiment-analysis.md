@@ -1,32 +1,35 @@
 ---
-title: Analisi del sentiment Reddit
+title: Analisi della visibilità e della reputazione di Reddit citata
 description: Scopri come Adobe Brand Visibility analizza i thread di Reddit per proporre consigli che migliorano la percezione e la visibilità del tuo brand nei risultati di ricerca IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1165
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1138'
+ht-degree: 84%
 ---
 
-
-# Analisi del sentiment Reddit
+# Analisi della visibilità e della reputazione di Reddit citata
 
 Reddit costituisce un’origine dati importante per i modelli linguistici di grandi dimensioni. Quando gli utenti chiedono agli assistenti IA informazioni sul tuo brand, le risposte sono influenzate dal sentiment dei contenuti di Reddit. Il modo in cui si parla del tuo brand nei subreddit influenza direttamente il modo in cui i sistemi di IA lo comprendono e lo presentano nelle risposte che generano.
 
-L’opportunità Analisi del sentiment Reddit viene visualizzata quando vengono rilevati dei thread di Reddit come citazioni per il set di prompt della dashboard Presenza del brand. I thread citati e i relativi commenti vengono analizzati per individuare sentiment, share of voice e argomenti ricorrenti. L’opportunità propone quindi consigli prioritari per migliorare la percezione e la citazione del brand da parte dei sistemi di IA.
+L&#39;opportunità Analisi della visibilità e della reputazione di Reddit citata viene visualizzata quando i thread di Reddit vengono rilevati come citazioni per i prompt nel set di prompt del dashboard Presenza dei brand. I thread citati e i relativi commenti vengono analizzati per individuare sentiment, share of voice e argomenti ricorrenti. L’opportunità propone quindi consigli prioritari per migliorare la percezione e la citazione del brand da parte dei sistemi di IA.
 
 Il tuo brand viene analizzato in base a quattro dimensioni:
 
@@ -35,14 +38,11 @@ Il tuo brand viene analizzato in base a quattro dimensioni:
 - **Menzioni del brand (thread)**: con quale frequenza il brand è menzionato nei thread analizzati.
 - **Sentiment complessivo (thread)**: sentiment aggregato verso il brand nei thread analizzati.
 
->[!NOTE]
->La funzione Aanalisi del sentiment Reddit è attualmente in versione Beta. Le sue funzioni e la sua disponibilità potrebbero cambiare man mano che procede lo sviluppo di questa funzionalità.
-
-![Dashboard dell’analisi del sentiment Reddit](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![Ha Citato La Dashboard Di Analisi Della Visibilità E Della Reputazione Di Reddit](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## Come funziona
 
-Adobe Brand Visibility monitora i thread di Reddit citati dai sistemi di IA per individuare i prompt presenti nel set di prompt della dashboard Presenza del brand. Quando vengono rilevati i thread citati, li analizza insieme ai relativi commenti per individuare menzioni del brand, sentiment, share of voice e citazioni IA. Confronta le prestazioni del tuo brand con quelle dei concorrenti del mercato, identifica gli argomenti ricorrenti che promuovono il sentiment e genera consigli per risolvere i divari di percezione.
+Adobe Brand Visibility monitora i thread di Reddit citati dai sistemi di IA per individuare i prompt presenti nel set di prompt della dashboard Presenza del brand. Quando vengono rilevati i thread citati, li analizza insieme ai relativi commenti per individuare menzioni del brand, sentiment, share of voice e citazioni IA. Confronta le prestazioni del brand con altre marche presenti sul mercato e identifica i fattori di sentiment.
 
 Se non vengono citati thread di Reddit per i prompt presenti nel set di prompt, questa opportunità non viene visualizzata nella dashboard.
 
@@ -71,7 +71,6 @@ La tabella **Origini** mostra i thread di Reddit su cui si basa il suggerimento,
 
 - **Thread**: titolo e collegamento al thread di Reddit.
 - **Subreddit**: il subreddit in cui è stato pubblicato il thread.
-- **Coinvolgimento**: livello di coinvolgimento (basso, medio, elevato).
 - **Menzioni del brand**: numero di menzioni del brand rispetto al totale delle menzioni nel thread.
 - **Share of voice**: quota di menzioni del brand rispetto a tutti i brand menzionati.
 - **Primi 5 brand**: i brand più menzionati nel thread.
@@ -84,14 +83,14 @@ La scheda **Prestazioni** fornisce un raggruppamento dettagliato delle prestazio
 
 ### Panorama del mercato
 
-Confronta le prestazioni del tuo brand con i brand associati e i concorrenti del mercato in base alle menzioni nei thread.
+Panoramica del mercato: confronto tra menzioni dei brand e altri marchi presenti sul mercato
 
 ![Panorama del mercato](/help/dashboards/opportunities/assets/reddit-sentiment-landscape.png)
 
 Mostra:
 
-- **Le menzioni del brand nei thread**: il tuo share of voice rispetto ai brand associati e ai concorrenti del mercato.
-- **Il tracciamento nel mercato**: un grafico filtrabile in cui è possibile selezionare fino a cinque brand concorrenti per confrontare lo share of voice nei vari thread.
+- **Menzioni dei brand nei thread**: il tuo share of voice rispetto ai marchi associati e ad altri marchi presenti sul mercato.
+- **Tracciamento del mercato**: un grafico filtrabile in cui è possibile selezionare fino a cinque altri marchi per confrontare share of voice tra thread diversi.
 
 ### Analisi del sentiment
 
@@ -105,7 +104,6 @@ Una tabella dettagliata dei thread di Reddit analizzati con le seguenti colonne:
 
 - **Thread**: titolo e collegamento al thread di Reddit.
 - **Subreddit**: il subreddit in cui è stato pubblicato il thread.
-- **Coinvolgimento**: livello di coinvolgimento (basso, medio, elevato).
 - **Menzioni del brand**: numero di menzioni del brand rispetto al totale delle menzioni nel thread.
 - **Share of voice**: quota di menzioni del brand rispetto a tutti i brand menzionati.
 - **Primi 5 brand**: i brand più menzionati nel thread.
@@ -127,9 +125,9 @@ Facendo clic su **Dettagli** in qualsiasi argomento si apre un pannello di appro
 
 ## Provalo nella demo
 
-Guarda in azione l’opportunità Analisi del sentiment di Reddit utilizzando l’ambiente demo di Frescopa.
+Consulta la citata opportunità di analisi della visibilità e della reputazione di Reddit in azione utilizzando l’ambiente demo di Frescopa.
 
-[Visualizza l’analisi del sentiment di Reddit nella demo di Frescopa](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[Visualizza l’analisi di visibilità e reputazione Reddit citata nella demo di Frescopa](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
 
 ## Domande frequenti
 
@@ -147,15 +145,15 @@ Il sentiment complessivo riflette il tono aggregato dei thread in cui viene menz
 
 **Che cosa è lo share of voice?**
 
-Lo share of voice è la percentuale di menzioni totali del tuo brand in un determinato thread o in tutti i thread analizzati, rispetto a tutti gli altri brand menzionati.
+Percentuale del tuo marchio sul totale delle menzioni dei brand all’interno di un thread rispetto ad altri marchi presenti sul mercato.
 
 **Cosa sono le citazioni IA?**
 
 Le citazioni IA mostrano quante risposte IA hanno citato un determinato thread. Un numero più elevato di citazioni IA indica che il thread è utilizzato attivamente dai sistemi di IA durante la generazione di risposte su argomenti correlati, rendendo il sentiment in tali thread particolarmente importante per la rappresentazione IA del tuo brand.
 
-**Come vengono identificati i concorrenti del mercato?**
+**Come vengono identificati gli altri marchi presenti sul mercato?**
 
-I concorrenti vengono identificati automaticamente in base al settore del tuo brand e ai brand più frequentemente menzionati nei thread analizzati. Puoi anche selezionare manualmente fino a cinque brand da confrontare nel grafico Tracciamento del mercato.
+Altri marchi presenti sul mercato vengono identificati automaticamente in base al settore del tuo marchio e ai marchi più frequentemente citati nei thread analizzati. Puoi anche selezionare manualmente fino a cinque brand da confrontare nel grafico Tracciamento del mercato.
 
 **Con quale frequenza viene aggiornata l’analisi?**
 
