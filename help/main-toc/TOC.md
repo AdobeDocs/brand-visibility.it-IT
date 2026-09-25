@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Migliora la visibilità del brand con Adobe Brand Visibility. Tieni traccia delle menzioni, scopri insight e domina la ricerca basata sull’IA. Assumi il controllo della visibilità e inizia subito a ottimizzarla.
 color: red
-source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
 workflow-type: tm+mt
-source-wordcount: '225'
-ht-degree: 100%
+source-wordcount: '232'
+ht-degree: 95%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -43,9 +43,9 @@ ht-degree: 100%
     + [Aggiungere un sommario](/help/dashboards/opportunities/add-table-of-contents.md)
     + [Semplificare contenuti complessi](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Analisi Wikipedia](/help/dashboards/opportunities/wikipedia-analysis.md)
-    + [Analisi del sentiment YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
-    + [Analisi del sentiment Reddit](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
-    + [Analisi del sentiment delle citazioni](/help/dashboards/opportunities/cited-sentiment-analysis.md)
+    + [Analisi della visibilità e della reputazione di YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
+    + [Analisi della visibilità e della reputazione di Reddit citata](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
+    + [Analisi della visibilità e della reputazione delle origini web citate](/help/dashboards/opportunities/cited-sentiment-analysis.md)
     + [Arricchire il catalogo prodotti](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [Arricchire le pagine dettagli prodotto](/help/dashboards/opportunities/enrich-product-detail-pages.md)
   + [Gestione dei brand](/help/dashboards/brands-management.md)

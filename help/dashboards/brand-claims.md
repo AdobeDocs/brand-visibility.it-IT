@@ -1,10 +1,10 @@
 ---
 title: Affermazioni sul brand
 description: Scopri in che modo “Affermazioni sul brand” in Adobe Brand Visibility rivela cosa dicono i sistemi di IA sul tuo brand, così da identificare le percezioni, dare priorità alle affermazioni e agire.
-source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
 workflow-type: tm+mt
-source-wordcount: '1234'
-ht-degree: 100%
+source-wordcount: '1236'
+ht-degree: 97%
 ---
 
 # Affermazioni sul brand {#brand-claims}
@@ -126,4 +126,4 @@ Da Affermazioni sul brand puoi esaminare queste opportunità per comprendere meg
 
 ![Elenco di Affermazioni sul brand filtrato con il predefinito Con opportunità, che mostra un’affermazione influenzata da video YouTube citati](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
 
-Ad esempio, un’affermazione influenzata da contenuti YouTube ad alta portata potrebbe portare a un’**Analisi del sentiment YouTube**, in cui puoi rivedere i suggerimenti con priorità, le prove di supporto e le azioni consigliate per gestire la percezione.
+Ad esempio, un&#39;affermazione influenzata da contenuti YouTube ad alta portata può portare a un&#39;analisi **citata della visibilità e della reputazione di YouTube**, in cui puoi rivedere i suggerimenti con priorità, le prove di supporto e le azioni consigliate per affrontare la percezione.
