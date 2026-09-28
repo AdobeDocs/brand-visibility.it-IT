@@ -26,15 +26,111 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+source-git-commit: e5eb682ddb7bb727bd04cbdc91888e541f63b220
 workflow-type: tm+mt
-source-wordcount: '2044'
-ht-degree: 100%
+source-wordcount: '2969'
+ht-degree: 69%
 ---
 
 # Note sulla versione
 
 Adobe Brand Visibility viene aggiornato regolarmente con nuove funzioni, miglioramenti e correzioni di bug. Rivedi le note sulla versione di seguito per scoprire cosa è stato modificato in ciascuna versione.
+
+## 2026-09-26
+
+**Novità:**
+
+* **Dichiarazioni marchio**
+
+  * Feedback a livello di report: in un report di attestazioni di marchio, in un cluster di attestazioni o in linea dall&#39;elenco Richieste principali/Tutte le attestazioni, è ora possibile assegnare un punteggio a un documento con un commento, in modo che le attestazioni emerse diventino più precise nel tempo.
+
+* **Visibilità IA**
+
+  * Selezione persistente del modello: il modello di IA scelto ora è incluso nelle schede Visibilità IA, Ricerca richiesta e Ricerca della concorrenza, pertanto non viene ricalcolato ogni volta che si passa da una visualizzazione all’altra.
+
+  * Indicatore dei dati del dominio principale: in Visibilità IA e Pubblico mensile, quando hai selezionato un sottodominio o una sottocartella viene visualizzato un badge &quot;Dati del dominio principale&quot;, in modo da non confondere i numeri a livello principale per i dati inclusi nella selezione.
+
+* **Inspector URL**
+
+  * Filtro piattaforma multi-modello: il filtro piattaforma ora supporta la selezione multipla con una vista &quot;Tutti i modelli&quot; per confrontare il comportamento delle citazioni tra i modelli.
+
+  * Logo della piattaforma nei dettagli della citazione: le visualizzazioni dei dettagli della citazione mostrano il logo di ogni piattaforma di intelligenza artificiale invece di un elenco di codici, in modo da identificare immediatamente l’origine di una citazione.
+
+  * Opportunità fuori sede da URL citati: gli URL di terze parti citati dalle piattaforme AI, visualizzati nell’elenco delle citazioni di URL Inspector, ora presentano un badge di ottimizzazione che si collega all’opportunità fuori sede corrispondente, in modo da poter agire direttamente sul gap anziché tracciarlo separatamente.
+
+* **Traffico agente**
+
+  * Piattaforme Meta AI e GitHub Copilot: entrambe sono ora selezionabili nel filtro della piattaforma Traffico agente, quindi il loro traffico viene attribuito correttamente invece di piegarsi in un bucket &quot;altro&quot;.
+
+* **Strategia richiesta**
+
+  * Motivo di esclusione facoltativo: quando si ignora un prompt suggerito in Suggerimenti prompt, ora è possibile notarne il motivo, pertanto i suggerimenti futuri vengono calibrati meglio anziché ripetere quelli rifiutati.
+
+  * Aggiornamento della console di ricerca on-demand: da Prompt Suggestions, richiama un nuovo set di dati GSC su richiesta invece di attendere secondo la pianificazione, con un timer di raffreddamento accurato invece di un hardcoded &quot;10 minuti&quot;.
+
+* **Libreria di richieste**
+
+  * Nidificazione dei tag illimitata: nel filtro e nel selettore di tag della libreria dei prompt (inclusa l’importazione/esportazione di tag CSV), i tag personalizzati ora supportano la nidificazione arbitrariamente profonda, in modo che la tassonomia non sia limitata dalla struttura dello strumento.
+
+* **Opportunità e opportunità Workspace**
+
+  * Aggiungi prompt di esperimento alla libreria: dal rapporto sulle prestazioni di un esperimento, promuovi i prompt con un incremento comprovato del tasso di citazione direttamente nella Libreria prompt, in modo che i prompt vincenti vengano riutilizzati invece di rimanere sepolti in un rapporto una tantum.
+
+  * Annullare un’ottimizzazione in corso: da un esperimento geografico in esecuzione, annullalo a metà volo con una finestra di dialogo di conferma che mostra cosa viene riportato indietro; pertanto, un esperimento errato non deve essere eseguito fino al completamento prima di poterlo interrompere.
+
+  * Esportazione CSV delle opportunità di contenuto - Le sezioni Domande frequenti, Leggibilità, Riepilogo e Opportunità sommario ora esportano CSV a livello di suggerimento, in modo da poter analizzare o condividere i consigli al di fuori dell’app.
+
+**Correzioni di bug:**
+
+* È stato risolto un caso in cui il passaggio a un’organizzazione poteva mostrare brevemente i dati dell’organizzazione errata.
+
+* È stato risolto il problema del popover del filtro Applica rendering del pulsante fuori schermo in finestre brevi/mobili.
+
+* Più correzioni di localizzazione.
+
+* Sono state corrette le schede delle opportunità gestite in prova che mostravano una visualizzazione completamente sfocata invece che visibile ma bloccata, in modo che i clienti di prova possano vedere cosa avrebbero sbloccato prima dell’aggiornamento.
+
+* La creazione, la ridenominazione e l’eliminazione dei tag ora vengono ripetuti automaticamente in caso di errore temporaneo del server, invece di riprovare manualmente.
+
+* Sono stati corretti i consigli di richiesta di gap di copertura caricati dall’origine dati errata e visualizzati vuoti.
+
+* È stato corretto l’ambito errato dei brand tracciati nelle sottocartelle per i dati del dominio principale, che determinava una sopravvalutazione o un’attribuzione errata della visibilità per i brand specifici delle linee di prodotto.
+
+## 2026-09-19
+
+**Novità:**
+
+* **Tag personalizzati in accesso anticipato per i clienti paganti** - I tag personalizzati con operazioni in blocco consentono ai clienti paganti di organizzare librerie di prompt di grandi dimensioni in base alla propria tassonomia anziché alle categorie predefinite dello strumento.
+* **Filtro piattaforma a selezione multipla in Agentic e Traffico da referral** - Filtra più piattaforme contemporaneamente in entrambi i dashboard.
+
+**Correzioni di bug:**
+
+* Sono stati risolti i problemi relativi alla localizzazione delle richieste di rimborso per i marchi.
+
+## 2026-09-12
+
+**Novità:**
+
+* **Richieste di rimborso del marchio su richiesta per clienti di prova** - I clienti di prova possono attivare l&#39;esecuzione di richieste di rimborso del marchio autonomamente.
+* **Colonna Source nelle esportazioni CSV della libreria dei prompt** - Le esportazioni dei prompt ora includono direttamente il valore di origine sottostante, pertanto i clienti che eseguono analisi a valle non devono fare riferimento incrociato all&#39;app per sapere da dove proviene un prompt.
+* **Classificazione bot agenti espansa** - Diversi bot appena identificati sono ora classificati, con &quot;Ricerca&quot; unito in &quot;Chatbot&quot;, in modo che gli attributi del reporting del traffico agente visitino correttamente le visite invece di raggrupparle in un bucket onnicomprensivo.
+
+**Correzioni di bug:**
+
+* Risolto il confronto di mercato nella colonna &quot;Menzionato&quot; che mostra sempre un conteggio statico invece dei marchi con menzioni effettive — i clienti vedevano dati ingannevoli della concorrenza.
+* È stato corretto il grafico Panoramica del sentiment in base al conteggio dei prompt anziché al conteggio delle menzioni.
+* È stato corretto l&#39;abbandono delle schede dei prompt GSC dopo la migrazione della tassonomia: alcuni clienti non visualizzavano i prompt senza alcuna indicazione del motivo.
+* È stato corretto il filtro paese della pagina di errore che mostrava codici non elaborati invece dei nomi completi dei paesi.
+* Sono stati corretti i siti dei percorsi secondari che richiedevano nuovamente la configurazione di CDN/Analytics invece di ereditarla dalla radice del dominio e un bug correlato bloccato-spinner.
+* È stato corretto il KPI Presenza dei brand citazioni che mostrava 0 nonostante le citazioni di base valide: i clienti presumevano che il loro contenuto non venisse citato per nulla.
+
+* È stata corretta la descrizione Top URL Performers che mostrava sempre un conteggio hardcoded di 10 invece del numero reale.
+
+## 2026-09-02
+
+**Novità:**
+
+* **Dichiarazioni marchio**: vai oltre a capire se il tuo marchio appare nelle risposte generate dall&#39;intelligenza artificiale per scoprire cosa i sistemi di intelligenza artificiale stanno effettivamente dicendo al riguardo. Brand Claims fa emergere le percezioni che prendono forma intorno al tuo marchio, evidenzia quelle che contano di più e rivela le fonti che li influenzano. Da lì, puoi capire cosa sta guidando la narrazione e trasformare tali informazioni in strategie e opportunità per rafforzare come il tuo marchio è rappresentato nelle esperienze di intelligenza artificiale.
 
 ## 20/08/2026
 
