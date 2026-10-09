@@ -29,7 +29,7 @@ topic_v2:
 source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
 workflow-type: tm+mt
 source-wordcount: '3195'
-ht-degree: 65%
+ht-degree: 93%
 ---
 
 # Note sulla versione
@@ -44,7 +44,7 @@ Adobe Brand Visibility viene aggiornato regolarmente con nuove funzioni, miglior
   * **Istantanee mensili esplicite** - Un selettore di mesi sostituisce intervalli di date continui, con confronti di KPI mensili su mesi e un indicatore &quot;Data through&quot; per il mese corrente, in modo che la selezione corrisponda al calcolo dei dati sottostanti.
 * **Traffico e Traffico da referral agenti**
   * **Intervalli di date personalizzati persistenti** - Le selezioni delle settimane personalizzate, comprese le settimane parziali, rimangono intatte per tutti gli aggiornamenti e gli URL condivisi, pertanto un collegamento condiviso si apre alle date esatte scelte.
-* **Opportunità e opportunità Workspace**
+* **Opportunità e area di lavoro opportunità**
   * **Controlli di ottimizzazione più chiari** - Nell&#39;elenco URL di un esperimento, le pagine ottimizzate ora mostrano un segno di spunta verde e le pagine non confermate come ottimizzate mostrano un avviso arancione con il codice di stato HTTP, in modo da poter vedere quali pagine richiedono ancora attenzione.
 
 ### Correzioni di bug
@@ -56,101 +56,101 @@ Adobe Brand Visibility viene aggiornato regolarmente con nuove funzioni, miglior
 * Sono state corrette le ottimizzazioni distribuite che venivano etichettate come &quot;Non ottimizzate&quot; quando il contenuto sorgente veniva modificato o le intestazioni Ultima modifica mancavano; ora rimangono &quot;ottimizzate&quot; con un avviso esplicativo.
 * Più correzioni di localizzazione
 
-## 2026-09-26
+## 26.09.2026
 
 **Novità:**
 
-* **Dichiarazioni marchio**
+* **Affermazioni sul brand**
 
-  * Feedback a livello di report: in un report di attestazioni di marchio, in un cluster di attestazioni o in linea dall&#39;elenco Richieste principali/Tutte le attestazioni, è ora possibile assegnare un punteggio a un documento con un commento, in modo che le attestazioni emerse diventino più precise nel tempo.
+  * Feedback a livello di rapporto: in un rapporto sulle Affermazioni sul brand, in un cluster di affermazioni o direttamente dagli elenchi Affermazioni principali/Tutte le affermazioni, puoi ora valutare un’affermazione con “Mi piace” o “Non mi piace” e un aggiungere un commento, in modo che le affermazioni visualizzate siano sempre più accurate nel tempo.
 
 * **Visibilità IA**
 
-  * Selezione persistente del modello: il modello di IA scelto ora è incluso nelle schede Visibilità IA, Ricerca richiesta e Ricerca della concorrenza, pertanto non viene ricalcolato ogni volta che si passa da una visualizzazione all’altra.
+  * Selezione persistente del modello: il modello di IA che scegli ora viene incluso nelle schede Visibilità IA, Ricerca prompt e Ricerca concorrenza, così non dovrai selezionarlo di nuovo ogni volta che cambi la vista.
 
-  * Indicatore dei dati del dominio principale: in Visibilità IA e Pubblico mensile, quando hai selezionato un sottodominio o una sottocartella viene visualizzato un badge &quot;Dati del dominio principale&quot;, in modo da non confondere i numeri a livello principale per i dati inclusi nella selezione.
+  * Indicatore dei dati del dominio principale: in Visibilità IA e Pubblico mensile, quando selezioni un sottodominio o una sottocartella viene visualizzato un badge “Dati del dominio principale”, in modo da evitare di scambiare i valori a livello radice con i dati specifici della tua selezione.
 
 * **Inspector URL**
 
-  * Filtro piattaforma multi-modello: il filtro piattaforma ora supporta la selezione multipla con una vista &quot;Tutti i modelli&quot; per confrontare il comportamento delle citazioni tra i modelli.
+  * Filtro piattaforma per più modelli: il filtro piattaforma ora supporta la selezione multipla con una vista “Tutti i modelli” per confrontare il comportamento delle citazioni in tutti i modelli.
 
-  * Logo della piattaforma nei dettagli della citazione: le visualizzazioni dei dettagli della citazione mostrano il logo di ogni piattaforma di intelligenza artificiale invece di un elenco di codici, in modo da identificare immediatamente l’origine di una citazione.
+  * Logo della piattaforma nei dettagli della citazione: le viste Dettagli citazione mostrano il logo di ciascuna piattaforma IA anziché un elenco di codici, in modo da identificare immediatamente l’origine di una citazione.
 
-  * Opportunità fuori sede da URL citati: gli URL di terze parti citati dalle piattaforme AI, visualizzati nell’elenco delle citazioni di URL Inspector, ora presentano un badge di ottimizzazione che si collega all’opportunità fuori sede corrispondente, in modo da poter agire direttamente sul gap anziché tracciarlo separatamente.
+  * Opportunità esterne al sito da URL citati: gli URL di terze parti citati dalle piattaforme IA, visualizzati nell’elenco delle citazioni di Inspector URL, ora mostrano un badge di ottimizzazione che si collega all’opportunità esterna al sito corrispondente, in modo da poter agire direttamente sulla lacuna anziché tracciarla separatamente.
 
-* **Traffico agente**
+* **Traffico da IA agentica**
 
-  * Piattaforme Meta AI e GitHub Copilot: entrambe sono ora selezionabili nel filtro della piattaforma Traffico agente, quindi il loro traffico viene attribuito correttamente invece di piegarsi in un bucket &quot;altro&quot;.
+  * Piattaforme Meta AI e GitHub Copilot: ora è possibile selezionarle entrambe nel filtro della piattaforma Traffico da IA agentica, garantendo un’attribuzione corretta del traffico anziché includerlo in un bucket “altro”.
 
-* **Strategia richiesta**
+* **Strategia dei prompt**
 
-  * Motivo di esclusione facoltativo: quando si ignora un prompt suggerito in Suggerimenti prompt, ora è possibile notarne il motivo, pertanto i suggerimenti futuri vengono calibrati meglio anziché ripetere quelli rifiutati.
+  * Motivo di esclusione facoltativo: quando ignori un prompt suggerito in Suggerimenti di prompt, ora puoi annotare il motivo, in modo che i suggerimenti futuri vengano calibrati meglio invece di riproporre gli stessi prompt rifiutati.
 
-  * Aggiornamento della console di ricerca on-demand: da Prompt Suggestions, richiama un nuovo set di dati GSC su richiesta invece di attendere secondo la pianificazione, con un timer di raffreddamento accurato invece di un hardcoded &quot;10 minuti&quot;.
+  * Aggiornamento della console di ricerca on-demand: da Suggerimenti di prompt, puoi richiamare un nuovo set di dati GSC on-demand anziché attendere la pianificazione, con un timer con conto alla rovescia preciso invece di “10 minuti” hardcoded.
 
-* **Libreria di richieste**
+* **Libreria di prompt**
 
-  * Nidificazione dei tag illimitata: nel filtro e nel selettore di tag della libreria dei prompt (inclusa l’importazione/esportazione di tag CSV), i tag personalizzati ora supportano la nidificazione arbitrariamente profonda, in modo che la tassonomia non sia limitata dalla struttura dello strumento.
+  * Nidificazione dei tag illimitata: nel filtro e nel selettore di tag della Libreria di prompt (inclusa l’importazione/esportazione di tag CSV), i tag personalizzati ora supportano la nidificazione arbitrariamente profonda, in modo che la tassonomia non sia limitata dalla struttura dello strumento.
 
-* **Opportunità e opportunità Workspace**
+* **Opportunità e area di lavoro opportunità**
 
-  * Aggiungi prompt di esperimento alla libreria: dal rapporto sulle prestazioni di un esperimento, promuovi i prompt con un incremento comprovato del tasso di citazione direttamente nella Libreria prompt, in modo che i prompt vincenti vengano riutilizzati invece di rimanere sepolti in un rapporto una tantum.
+  * Aggiungi prompt esperimento alla libreria: dal rapporto sulle prestazioni di un esperimento, puoi promuovere i prompt che hanno dimostrato un aumento del tasso di citazione direttamente nella Libreria di prompt, in modo da poterli riutilizzare invece di rimanere sepolti in un rapporto una tantum.
 
-  * Annullare un’ottimizzazione in corso: da un esperimento geografico in esecuzione, annullalo a metà volo con una finestra di dialogo di conferma che mostra cosa viene riportato indietro; pertanto, un esperimento errato non deve essere eseguito fino al completamento prima di poterlo interrompere.
+  * Annulla un’ottimizzazione in corso: puoi annullare un esperimento geografico già in corso quando si trova a metà esecuzione e visualizzare una finestra di dialogo di conferma che mostra di cosa verrà eseguito il rollback, in modo da non dover completare l’esecuzione di un esperimento negativo prima di poterlo interrompere.
 
-  * Esportazione CSV delle opportunità di contenuto - Le sezioni Domande frequenti, Leggibilità, Riepilogo e Opportunità sommario ora esportano CSV a livello di suggerimento, in modo da poter analizzare o condividere i consigli al di fuori dell’app.
-
-**Correzioni di bug:**
-
-* È stato risolto un caso in cui il passaggio a un’organizzazione poteva mostrare brevemente i dati dell’organizzazione errata.
-
-* È stato risolto il problema del popover del filtro Applica rendering del pulsante fuori schermo in finestre brevi/mobili.
-
-* Più correzioni di localizzazione.
-
-* Sono state corrette le schede delle opportunità gestite in prova che mostravano una visualizzazione completamente sfocata invece che visibile ma bloccata, in modo che i clienti di prova possano vedere cosa avrebbero sbloccato prima dell’aggiornamento.
-
-* La creazione, la ridenominazione e l’eliminazione dei tag ora vengono ripetuti automaticamente in caso di errore temporaneo del server, invece di riprovare manualmente.
-
-* Sono stati corretti i consigli di richiesta di gap di copertura caricati dall’origine dati errata e visualizzati vuoti.
-
-* È stato corretto l’ambito errato dei brand tracciati nelle sottocartelle per i dati del dominio principale, che determinava una sopravvalutazione o un’attribuzione errata della visibilità per i brand specifici delle linee di prodotto.
-
-## 2026-09-19
-
-**Novità:**
-
-* **Tag personalizzati in accesso anticipato per i clienti paganti** - I tag personalizzati con operazioni in blocco consentono ai clienti paganti di organizzare librerie di prompt di grandi dimensioni in base alla propria tassonomia anziché alle categorie predefinite dello strumento.
-* **Filtro piattaforma a selezione multipla in Agentic e Traffico da referral** - Filtra più piattaforme contemporaneamente in entrambi i dashboard.
+  * Esportazione CSV delle opportunità relative ai contenuti: le sezioni di opportunità Domande frequenti, Leggibilità, Riepilogazione e Sommario ora consentono l’esportazione di CSV a livello di suggerimento, in modo da poter analizzare o condividere i consigli al di fuori dell’app.
 
 **Correzioni di bug:**
 
-* Sono stati risolti i problemi relativi alla localizzazione delle richieste di rimborso per i marchi.
+* È stato risolto un caso in cui il cambio di organizzazione poteva mostrare brevemente i dati dell’organizzazione errata.
 
-## 2026-09-12
+* È stato risolto il problema del rendering fuori dallo schermo del pulsante Applica del popover del filtro in finestre con altezza ridotta o su dispositivi mobili.
+
+* Diverse correzioni relative alla localizzazione.
+
+* È stato risolto il problema delle schede opportunità nella versione di prova che apparivano completamente sfocate invece che visibili ma bloccate, in questo modo i clienti della versione di prova possono visualizzare i vantaggi che otterrebbero con l’aggiornamento.
+
+* La creazione, la ridenominazione e l’eliminazione dei tag ora vengono ritentate automaticamente in caso di errore temporaneo del server, anziché restituire un errore che richiedeva un nuovo tentativo manuale.
+
+* È stato risolto il caricamento dei consigli di prompt relativi alle lacune di copertura dall’origine dati errata e visualizzati vuoti.
+
+* È stato risolto il problema per cui i brand tracciati nelle sottocartelle venivano erroneamente associati ai dati del dominio principale, portando a una sovrastima o a un’attribuzione errata della visibilità per i brand di singole linee di prodotto.
+
+## 19.09.2026
 
 **Novità:**
 
-* **Richieste di rimborso del marchio su richiesta per clienti di prova** - I clienti di prova possono attivare l&#39;esecuzione di richieste di rimborso del marchio autonomamente.
-* **Colonna Source nelle esportazioni CSV della libreria dei prompt** - Le esportazioni dei prompt ora includono direttamente il valore di origine sottostante, pertanto i clienti che eseguono analisi a valle non devono fare riferimento incrociato all&#39;app per sapere da dove proviene un prompt.
-* **Classificazione bot agenti espansa** - Diversi bot appena identificati sono ora classificati, con &quot;Ricerca&quot; unito in &quot;Chatbot&quot;, in modo che gli attributi del reporting del traffico agente visitino correttamente le visite invece di raggrupparle in un bucket onnicomprensivo.
+* **Tag personalizzati in accesso anticipato per i clienti a pagamento**: i tag personalizzati con operazioni in blocco consentono ai clienti a pagamento di organizzare librerie di prompt di grandi dimensioni in base alla propria tassonomia anziché alle categorie predefinite dello strumento.
+* **Filtro piattaforma a selezione multipla nel traffico da IA agentica e da referral**: applica i filtri per più piattaforme contemporaneamente in entrambi le dashboard.
 
 **Correzioni di bug:**
 
-* Risolto il confronto di mercato nella colonna &quot;Menzionato&quot; che mostra sempre un conteggio statico invece dei marchi con menzioni effettive — i clienti vedevano dati ingannevoli della concorrenza.
-* È stato corretto il grafico Panoramica del sentiment in base al conteggio dei prompt anziché al conteggio delle menzioni.
-* È stato corretto l&#39;abbandono delle schede dei prompt GSC dopo la migrazione della tassonomia: alcuni clienti non visualizzavano i prompt senza alcuna indicazione del motivo.
-* È stato corretto il filtro paese della pagina di errore che mostrava codici non elaborati invece dei nomi completi dei paesi.
-* Sono stati corretti i siti dei percorsi secondari che richiedevano nuovamente la configurazione di CDN/Analytics invece di ereditarla dalla radice del dominio e un bug correlato bloccato-spinner.
-* È stato corretto il KPI Presenza dei brand citazioni che mostrava 0 nonostante le citazioni di base valide: i clienti presumevano che il loro contenuto non venisse citato per nulla.
+* Sono stati risolti i problemi relativi alla localizzazione delle affermazioni sui brand.
 
-* È stata corretta la descrizione Top URL Performers che mostrava sempre un conteggio hardcoded di 10 invece del numero reale.
-
-## 2026-09-02
+## 12.09.2026
 
 **Novità:**
 
-* **Dichiarazioni marchio**: vai oltre a capire se il tuo marchio appare nelle risposte generate dall&#39;intelligenza artificiale per scoprire cosa i sistemi di intelligenza artificiale stanno effettivamente dicendo al riguardo. Brand Claims fa emergere le percezioni che prendono forma intorno al tuo marchio, evidenzia quelle che contano di più e rivela le fonti che li influenzano. Da lì, puoi capire cosa sta guidando la narrazione e trasformare tali informazioni in strategie e opportunità per rafforzare come il tuo marchio è rappresentato nelle esperienze di intelligenza artificiale.
+* **Affermazioni sul brand on-demand per clienti delle versioni di prova**: i clienti delle versioni di prova possono attivare autonomamente l’esecuzione delle affermazioni sul brand.
+* **Colonna Origine nelle esportazioni CSV della Libreria di prompt**: le esportazioni dei prompt ora includono direttamente il valore di origine sottostante, così i clienti che eseguono analisi a valle non devono consultare l’app per sapere da dove proviene un prompt.
+* **Classificazione bot agentici estesa**: diversi bot recentemente identificati sono ora classificati e la “Ricerca” è stata unita a “Chatbot”, in modo che il reporting del traffico da IA agentica attribuisca correttamente le visite anziché raggrupparle in un bucket onnicomprensivo.
+
+**Correzioni di bug:**
+
+* È stato risolto il problema per cui la colonna “Menzionato” in Confronto di mercato mostrava sempre un conteggio statico anziché i brand con menzioni effettive: i clienti vedevano dati fuorvianti sulla concorrenza.
+* È stato risolto il problema per cui il grafico Panoramica del sentiment veniva visualizzato per conteggio dei prompt anziché conteggio delle menzioni.
+* È stato risolto il problema per cui le schede dei prompt GSC venivano eliminate silenziosamente dopo la migrazione della tassonomia: i prompt di alcuni clienti erano mancanti senza alcuna indicazione sul motivo.
+* È stato risolto il problema per cui il filtro paese della pagina di errore mostrava codici non elaborati anziché i nomi completi dei paesi.
+* È stato risolto il problema per cui i siti con percorsi secondari richiedevano nuovamente la configurazione di CDN/Analytics anziché ereditarla dal dominio principale e un bug correlato che causava la visualizzazione dell’icona di caricamento bloccata.
+* È stato risolto il problema per cui il KPI Citazioni in Presenza del brand mostrava 0 nonostante le citazioni valide sottostanti: i clienti potevano presumere che i propri contenuti non venissero citati.
+
+* È stato risolto il problema per cui la descrizione URL dalle prestazioni migliori mostrava sempre un conteggio hardcoded di 10 anziché il numero reale.
+
+## 02.09.2026
+
+**Novità:**
+
+* **Affermazioni sul brand**: non limitarti a comprendere se il tuo brand appare nelle risposte generate dall’IA, scopri cosa dicono effettivamente i sistemi IA sul tuo brand. Affermazioni sul brand fa emergere le percezioni che prendono forma intorno al tuo brand, evidenzia quelle più rilevanti e rivela le origini che le influenzano. Da lì, puoi comprendere cosa sta guidando la narrazione e trasformare tali insight in strategie e opportunità per rafforzare il modo in cui il tuo brand è rappresentato nelle esperienze IA.
 
 ## 20/08/2026
 
