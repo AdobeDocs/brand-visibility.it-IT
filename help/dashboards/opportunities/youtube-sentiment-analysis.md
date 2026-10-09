@@ -1,5 +1,5 @@
 ---
-title: Analisi della visibilità e della reputazione di YouTube
+title: Analisi della visibilità e della reputazione su YouTube citate
 description: Scopri come Adobe Brand Visibility analizza i video e i commenti di YouTube per proporre consigli su come migliorare la percezione e la visibilità del tuo brand nei risultati delle ricerche IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
@@ -22,16 +22,16 @@ topic_v2:
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1251'
-ht-degree: 85%
+ht-degree: 100%
 ---
 
-# Analisi della visibilità e della reputazione di YouTube
+# Analisi della visibilità e della reputazione su YouTube citate
 
 YouTube è una delle piattaforme più influenti nel plasmare la percezione dei consumatori e la reputazione dei brand. Sempre più spesso, quando i sistemi di intelligenza artificiale rispondono a domande sul tuo brand, citano come fonti i video di YouTube. Il modo in cui si parla del tuo brand in questi contenuti ha quindi un impatto diretto sulle risposte generate dall’IA.
 
-L’opportunità di analisi citata della visibilità e della reputazione di YouTube viene visualizzata quando i video YouTube vengono rilevati come citazioni per i prompt nel set di prompt della dashboard Presenza dei brand. I video citati e i relativi commenti vengono analizzati in termini di sentiment, share of voice e argomenti ricorrenti. Successivamente, vengono visualizzati suggerimenti prioritari per migliorare la percezione e la rappresentazione del tuo brand nelle risposte generate dall’IA.
+L’opportunità Analisi della visibilità e della reputazione su YouTube citate viene visualizzata quando i video di YouTube vengono rilevati come citazioni per i prompt nel set di prompt della dashboard Presenza del brand. I video citati e i relativi commenti vengono analizzati in termini di sentiment, share of voice e argomenti ricorrenti. Successivamente, vengono visualizzati suggerimenti prioritari per migliorare la percezione e la rappresentazione del tuo brand nelle risposte generate dall’IA.
 
 Il tuo brand viene analizzato in base a sei dimensioni:
 
@@ -42,11 +42,11 @@ Il tuo brand viene analizzato in base a sei dimensioni:
 - **Sentiment generale (video)**: sentiment aggregato nei confronti del tuo brand su tutti i contenuti video.
 - **Sentiment generale (commenti)**: sentiment aggregato nei confronti del tuo brand in base ai commenti.
 
-![Ha Citato YouTube Visibility &amp; Reputation Analysis Dashboard](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
+![Dashboard Analisi della visibilità e della reputazione su YouTube citate](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
 
 ## Come funziona
 
-Adobe Brand Visibility monitora i video di YouTube citati dai sistemi di IA in base ai prompt presenti nel set di prompt della dashboard Presenza del brand. Quando vengono rilevati video citati, il sistema analizza tali video e i relativi commenti per individuare menzioni del brand, sentiment, share of voice e citazioni generate dall’IA. Confronta le prestazioni del tuo marchio con quelle di altri marchi presenti sul mercato e di marchi associati, identifica argomenti ricorrenti che determinano il sentiment e genera consigli per colmare le lacune nella percezione.
+Adobe Brand Visibility monitora i video di YouTube citati dai sistemi di IA in base ai prompt presenti nel set di prompt della dashboard Presenza del brand. Quando vengono rilevati video citati, il sistema analizza tali video e i relativi commenti per individuare menzioni del brand, sentiment, share of voice e citazioni generate dall’IA. Questo strumento confronta le prestazioni del tuo brand con quelle di altri brand sul mercato e dei brand correlati, identifica gli argomenti ricorrenti che influenzano il sentiment e genera consigli per colmare le lacune nella percezione.
 
 Se nel set di prompt non sono presenti video di YouTube, questa opportunità non verrà visualizzata nella dashboard.
 
@@ -87,15 +87,15 @@ La scheda **Prestazioni** fornisce un raggruppamento dettagliato delle prestazio
 
 ### Panorama del mercato
 
-Panoramica del mercato: confronto con altri marchi presenti sul mercato sulla base di menzioni
+Panoramica del mercato: confronto con altri marchi presenti sul mercato in base alle menzioni
 
 ![Panorama del mercato](/help/dashboards/opportunities/assets/youtube-sentiment-market-landscape.png)
 
 Mostra:
 
-- **Menzioni dei brand in video**: il tuo share of voice rispetto ai marchi associati e ad altri marchi presenti sul mercato.
+- **Menzioni del brand nei video**: il tuo share of voice rispetto ai brand associati e altri brand sul mercato.
 - **Menzioni del brand nei commenti**: lo stesso confronto tra i contenuti dei commenti.
-- **Tracciamento del mercato**: un grafico filtrabile in cui è possibile selezionare fino a cinque altri marchi per confrontare share of voice tra video e commenti.
+- **Tracciamento del mercato**: un grafico filtrabile in cui è possibile selezionare fino a cinque brand per confrontare lo share of voice tra video e commenti.
 
 ### Analisi del sentiment
 
@@ -135,9 +135,9 @@ La tabella **Argomenti** viene visualizzata nella stessa vista Prestazioni della
 
 ## Provalo nella demo
 
-Scopri l’opportunità di analisi citata di visibilità e reputazione YouTube in azione utilizzando l’ambiente demo Frescopa.
+Guarda in azione l’opportunità Analisi della visibilità e della reputazione su YouTube citate utilizzando l’ambiente demo di Frescopa.
 
-[Visualizza l’analisi sulla visibilità e la reputazione di YouTube citata nella demo di Frescopa](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
+[Visualizza l’Analisi della visibilità e della reputazione su YouTube citate nella demo di Frescopa](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
 
 ## Domande frequenti
 
@@ -161,9 +161,9 @@ La share of voice è la percentuale di menzioni totali del tuo brand all’inter
 
 Le citazioni basate sull’intelligenza artificiale mostrano quante risposte dell’IA citano un determinato video. Un numero maggiore di citazioni IA indica che il video è utilizzato attivamente dai sistemi di intelligenza artificiale durante la generazione di risposte su argomenti correlati, rendendo il sentiment in tali video particolarmente importante per la rappresentazione IA del tuo brand.
 
-**Come vengono identificati gli altri marchi presenti sul mercato?**
+**Come vengono identificati gli altri brand sul mercato?**
 
-Altri marchi presenti sul mercato vengono identificati automaticamente in base al settore del tuo marchio e a quelli più frequentemente citati nel contenuto analizzato. Puoi anche selezionare manualmente fino a cinque brand da confrontare nel grafico Tracciamento del mercato.
+Gli altri brand vengono identificati automaticamente in base al settore del tuo brand e ai brand più frequentemente menzionati nei contenuti analizzati. Puoi anche selezionare manualmente fino a cinque brand da confrontare nel grafico Tracciamento del mercato.
 
 **Con quale frequenza viene aggiornata l’analisi?**
 
