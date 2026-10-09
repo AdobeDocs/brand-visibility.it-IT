@@ -1,5 +1,5 @@
 ---
-title: Analisi della visibilità e della reputazione di Reddit citata
+title: Analisi della visibilità e della reputazione su Reddit citate
 description: Scopri come Adobe Brand Visibility analizza i thread di Reddit per proporre consigli che migliorano la percezione e la visibilità del tuo brand nei risultati di ricerca IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
@@ -20,16 +20,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1138'
-ht-degree: 84%
+ht-degree: 100%
 ---
 
-# Analisi della visibilità e della reputazione di Reddit citata
+# Analisi della visibilità e della reputazione su Reddit citate
 
 Reddit costituisce un’origine dati importante per i modelli linguistici di grandi dimensioni. Quando gli utenti chiedono agli assistenti IA informazioni sul tuo brand, le risposte sono influenzate dal sentiment dei contenuti di Reddit. Il modo in cui si parla del tuo brand nei subreddit influenza direttamente il modo in cui i sistemi di IA lo comprendono e lo presentano nelle risposte che generano.
 
-L&#39;opportunità Analisi della visibilità e della reputazione di Reddit citata viene visualizzata quando i thread di Reddit vengono rilevati come citazioni per i prompt nel set di prompt del dashboard Presenza dei brand. I thread citati e i relativi commenti vengono analizzati per individuare sentiment, share of voice e argomenti ricorrenti. L’opportunità propone quindi consigli prioritari per migliorare la percezione e la citazione del brand da parte dei sistemi di IA.
+L’opportunità Analisi della visibilità e della reputazione su Reddit citate viene visualizzata quando vengono rilevati dei thread di Reddit come citazioni per il set di prompt della dashboard Presenza del brand. I thread citati e i relativi commenti vengono analizzati per individuare sentiment, share of voice e argomenti ricorrenti. L’opportunità propone quindi consigli prioritari per migliorare la percezione e la citazione del brand da parte dei sistemi di IA.
 
 Il tuo brand viene analizzato in base a quattro dimensioni:
 
@@ -38,11 +38,11 @@ Il tuo brand viene analizzato in base a quattro dimensioni:
 - **Menzioni del brand (thread)**: con quale frequenza il brand è menzionato nei thread analizzati.
 - **Sentiment complessivo (thread)**: sentiment aggregato verso il brand nei thread analizzati.
 
-![Ha Citato La Dashboard Di Analisi Della Visibilità E Della Reputazione Di Reddit](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![Dashboard Analisi della visibilità e della reputazione su Reddit citate](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## Come funziona
 
-Adobe Brand Visibility monitora i thread di Reddit citati dai sistemi di IA per individuare i prompt presenti nel set di prompt della dashboard Presenza del brand. Quando vengono rilevati i thread citati, li analizza insieme ai relativi commenti per individuare menzioni del brand, sentiment, share of voice e citazioni IA. Confronta le prestazioni del brand con altre marche presenti sul mercato e identifica i fattori di sentiment.
+Adobe Brand Visibility monitora i thread di Reddit citati dai sistemi di IA per individuare i prompt presenti nel set di prompt della dashboard Presenza del brand. Quando vengono rilevati i thread citati, li analizza insieme ai relativi commenti per individuare menzioni del brand, sentiment, share of voice e citazioni IA. Confronta le prestazioni del brand con altri brand presenti sul mercato e identifica i fattori che influenzano il sentiment.
 
 Se non vengono citati thread di Reddit per i prompt presenti nel set di prompt, questa opportunità non viene visualizzata nella dashboard.
 
@@ -83,14 +83,14 @@ La scheda **Prestazioni** fornisce un raggruppamento dettagliato delle prestazio
 
 ### Panorama del mercato
 
-Panoramica del mercato: confronto tra menzioni dei brand e altri marchi presenti sul mercato
+Panoramica del mercato: confronta le menzioni del brand rispetto ad altri brand presenti sul mercato
 
 ![Panorama del mercato](/help/dashboards/opportunities/assets/reddit-sentiment-landscape.png)
 
 Mostra:
 
-- **Menzioni dei brand nei thread**: il tuo share of voice rispetto ai marchi associati e ad altri marchi presenti sul mercato.
-- **Tracciamento del mercato**: un grafico filtrabile in cui è possibile selezionare fino a cinque altri marchi per confrontare share of voice tra thread diversi.
+- **Menzioni del brand nei thread**: il tuo share of voice rispetto ai brand associati e altri brand sul mercato.
+- **Tracciamento del mercato**: un grafico filtrabile in cui è possibile selezionare fino a cinque brand per confrontare lo share of voice nei vari thread.
 
 ### Analisi del sentiment
 
@@ -125,9 +125,9 @@ Facendo clic su **Dettagli** in qualsiasi argomento si apre un pannello di appro
 
 ## Provalo nella demo
 
-Consulta la citata opportunità di analisi della visibilità e della reputazione di Reddit in azione utilizzando l’ambiente demo di Frescopa.
+Guarda in azione l’opportunità Analisi della visibilità e della reputazione su Reddit citate utilizzando l’ambiente demo di Frescopa.
 
-[Visualizza l’analisi di visibilità e reputazione Reddit citata nella demo di Frescopa](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[Visualizza l’Analisi della visibilità e della reputazione su Reddit citate nella demo di Frescopa](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
 
 ## Domande frequenti
 
@@ -145,15 +145,15 @@ Il sentiment complessivo riflette il tono aggregato dei thread in cui viene menz
 
 **Che cosa è lo share of voice?**
 
-Percentuale del tuo marchio sul totale delle menzioni dei brand all’interno di un thread rispetto ad altri marchi presenti sul mercato.
+La percentuale delle menzioni totali del tuo brand all’interno di un thread rispetto agli altri brand presenti sul mercato.
 
 **Cosa sono le citazioni IA?**
 
 Le citazioni IA mostrano quante risposte IA hanno citato un determinato thread. Un numero più elevato di citazioni IA indica che il thread è utilizzato attivamente dai sistemi di IA durante la generazione di risposte su argomenti correlati, rendendo il sentiment in tali thread particolarmente importante per la rappresentazione IA del tuo brand.
 
-**Come vengono identificati gli altri marchi presenti sul mercato?**
+**Come vengono identificati gli altri brand sul mercato?**
 
-Altri marchi presenti sul mercato vengono identificati automaticamente in base al settore del tuo marchio e ai marchi più frequentemente citati nei thread analizzati. Puoi anche selezionare manualmente fino a cinque brand da confrontare nel grafico Tracciamento del mercato.
+Gli altri brand vengono identificati automaticamente in base al settore del tuo brand e ai brand più frequentemente menzionati nei thread analizzati. Puoi anche selezionare manualmente fino a cinque brand da confrontare nel grafico Tracciamento del mercato.
 
 **Con quale frequenza viene aggiornata l’analisi?**
 

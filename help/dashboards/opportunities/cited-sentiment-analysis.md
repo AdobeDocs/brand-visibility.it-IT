@@ -22,16 +22,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1041'
-ht-degree: 83%
+ht-degree: 100%
 ---
 
 # Analisi della visibilità e della reputazione delle origini web citate
 
 Quando i sistemi di IA rispondono a domande sul tuo brand, si basano su un set di URL più citati: pagine web di terze parti a cui si fa spesso riferimento nelle risposte generate dall’IA. Il modo in cui il tuo brand è rappresentato su tali pagine determina direttamente il modo in cui i sistemi di IA lo presentano agli utenti.
 
-L’opportunità di analisi della visibilità e della reputazione delle origini web citate analizza gli URL più citati rilevati per i prompt nel set di prompt del dashboard di Presenza dei brand. Valuta menzioni del brand, sentiment, share of voice e argomenti ricorrenti in tali pagine. Propone quindi consigli prioritari per migliorare la percezione del brand nell’IA per la gestione dei contenuti su cui i sistemi si basano maggiormente.
+L’opportunità Analisi della visibilità e della reputazione delle origini web citate analizza gli URL più citati rilevati per i prompt presenti nel set di prompt della dashboard Presenza del brand. Valuta menzioni del brand, sentiment, share of voice e argomenti ricorrenti in tali pagine. Propone quindi consigli prioritari per migliorare la percezione del brand nell’IA per la gestione dei contenuti su cui i sistemi si basano maggiormente.
 
 Mette in evidenza quattro metriche chiave:
 
@@ -40,11 +40,11 @@ Mette in evidenza quattro metriche chiave:
 - **Menzioni del brand (pagine)**: con quale frequenza il brand è menzionato nelle pagine analizzate.
 - **Sentiment complessivo (pagine)**: sentiment aggregato verso il brand nelle pagine analizzate.
 
-![Dashboard di analisi visibilità e reputazione delle origini Web citate](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
+![Dashboard Analisi della visibilità e della reputazione delle origini web citate](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
 
 ## Come funziona
 
-Adobe Brand Visibility identifica gli URL più citati che compaiono nelle risposte generate dall’IA per i prompt presenti nel set di prompt della dashboard della presenza del brand. Analizza le pagine per individuare menzioni del brand, sentiment, share of voice e citazioni AI. Confronta le prestazioni del brand rispetto ad altri brand sul mercato, identifica argomenti ricorrenti e genera consigli per risolvere i gap di percezione sulle pagine che contano di più per i sistemi di intelligenza artificiale.
+Adobe Brand Visibility identifica gli URL più citati che compaiono nelle risposte generate dall’IA per i prompt presenti nel set di prompt della dashboard della presenza del brand. Analizza le pagine per individuare menzioni del brand, sentiment, share of voice e citazioni AI. Confronta le prestazioni del tuo brand con quelle di altri brand sul mercato, identifica gli argomenti ricorrenti e genera consigli per risolvere i divari di percezione sulle pagine che hanno più importanza per i sistemi di IA.
 
 Se non vengono rilevati URL citati per i prompt presenti nel set di prompt, questa opportunità non viene visualizzata nella dashboard.
 
@@ -74,14 +74,14 @@ La scheda **Prestazioni** fornisce un raggruppamento dettagliato delle prestazio
 
 ### Panorama del mercato
 
-Benchmarking rispetto ad altri marchi sul mercato basato sulla frequenza di co-menzione.
+Benchmarking rispetto ad altri brand sul mercato basato sulla frequenza di co-menzione.
 
 ![Panorama del mercato](/help/dashboards/opportunities/assets/cited-sentiment-landscape.png)
 
 Mostra:
 
-- **Menzioni dei brand nelle pagine**: il tuo share of voice rispetto ai marchi associati e ad altri marchi presenti sul mercato.
-- **Tracciamento del mercato**: un grafico filtrabile in cui è possibile selezionare fino a cinque altri marchi per confrontare share of voice tra le pagine analizzate.
+- **Menzioni del brand nelle pagine**: il tuo share of voice rispetto ai brand associati e altri brand sul mercato.
+- **Il tracciamento nel mercato**: un grafico filtrabile in cui è possibile selezionare fino a cinque brand per confrontare lo share of voice nelle pagine analizzate.
 
 ### Analisi del sentiment
 
@@ -112,7 +112,7 @@ Facendo clic su **Dettagli** in qualsiasi argomento si apre un riepilogo dell’
 
 ## Provalo nella demo
 
-Vedere l&#39;opportunità di analisi della visibilità e della reputazione delle origini Web citate in azione utilizzando l&#39;ambiente demo Frescopa - [Visualizza analisi della visibilità e della reputazione delle origini Web citate nella demo Frescopa](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
+Guarda in azione l’opportunità Analisi della visibilità e della reputazione delle origini web citate utilizzando l’ambiente demo di Frescopa: [Visualizza l’Analisi della visibilità e della reputazione delle origini web citate nella demo di Frescopa](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
 
 ## Domande frequenti
 
@@ -136,9 +136,9 @@ Lo share of voice è la percentuale di menzioni totali del tuo brand in una dete
 
 Le citazioni IA mostrano quante risposte IA hanno citato una determinata pagina. Un numero più elevato di citazioni IA indica che la pagina è utilizzata attivamente dai sistemi di IA durante la generazione di risposte su argomenti correlati, rendendo il sentiment in tali pagine particolarmente importante per la rappresentazione IA del tuo brand.
 
-**Come vengono identificati gli altri marchi presenti sul mercato?**
+**Come vengono identificati gli altri brand sul mercato?**
 
-Altri marchi presenti sul mercato vengono identificati automaticamente in base al settore del tuo marchio e ai marchi più frequentemente citati nelle pagine analizzate. Puoi anche selezionare manualmente fino a cinque brand da confrontare nel grafico Tracciamento del mercato.
+Gli altri brand vengono identificati automaticamente in base al settore del tuo brand e ai brand più frequentemente menzionati nelle pagine analizzate. Puoi anche selezionare manualmente fino a cinque brand da confrontare nel grafico Tracciamento del mercato.
 
 **Con quale frequenza viene aggiornata l’analisi?**
 
