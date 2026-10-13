@@ -27,34 +27,34 @@ topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
 source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '3195'
-ht-degree: 93%
+ht-degree: 100%
 ---
 
 # Note sulla versione
 
 Adobe Brand Visibility viene aggiornato regolarmente con nuove funzioni, miglioramenti e correzioni di bug. Rivedi le note sulla versione di seguito per scoprire cosa è stato modificato in ciascuna versione.
 
-## 2026-10-03
+## 03.10.2026
 
 **Novità:**
 
 * **Visibilità IA**
-  * **Istantanee mensili esplicite** - Un selettore di mesi sostituisce intervalli di date continui, con confronti di KPI mensili su mesi e un indicatore &quot;Data through&quot; per il mese corrente, in modo che la selezione corrisponda al calcolo dei dati sottostanti.
-* **Traffico e Traffico da referral agenti**
-  * **Intervalli di date personalizzati persistenti** - Le selezioni delle settimane personalizzate, comprese le settimane parziali, rimangono intatte per tutti gli aggiornamenti e gli URL condivisi, pertanto un collegamento condiviso si apre alle date esatte scelte.
+  * **Istantanee mensili esplicite:** un selettore del mese sostituisce intervalli di date continui, con confronti di KPI su base mensile e un indicatore “Dati aggiornati al” per il mese corrente, in modo che la selezione corrisponda alle modalità di calcolo dei dati sottostanti.
+* **Traffico da IA agentica e traffico da referral**
+  * **Intervalli di date personalizzati persistenti:** le selezioni delle settimane personalizzate, incluse le settimane parziali, rimangono ora invariati negli aggiornamenti e negli URL condivisi, pertanto un collegamento condiviso si apre esattamente alle date scelte.
 * **Opportunità e area di lavoro opportunità**
-  * **Controlli di ottimizzazione più chiari** - Nell&#39;elenco URL di un esperimento, le pagine ottimizzate ora mostrano un segno di spunta verde e le pagine non confermate come ottimizzate mostrano un avviso arancione con il codice di stato HTTP, in modo da poter vedere quali pagine richiedono ancora attenzione.
+  * **Controlli di ottimizzazione più chiari:** nell’elenco URL di un esperimento, le pagine ottimizzate ora mostrano un segno di spunta verde, mentre le pagine non confermate come ottimizzate mostrano un’avviso arancione con il codice di stato HTTP, in modo da poter vedere quali pagine richiedono ancora attenzione.
 
 ### Correzioni di bug
 
-* Sono stati corretti i concorrenti rimossi che persistono nella visibilità AI; ora scompaiono immediatamente da Confronto di mercato e Confronto storico, con una sovrapposizione di caricamento durante l’aggiornamento delle metriche.
-* Sono stati corretti i dashboard Traffico agente e Traffico da referral che riportavano a settimane non aggiornate e selezionavano in modo imprevisto Settimane personalizzate invece di utilizzare i dati disponibili correnti.
-* È stato corretto l’arresto anomalo della strategia dei prompt in caso di assenza di un dominio concorrente.
-* È stata corretta l’opportunità che le anteprime differenze di contenuto Workspace non riuscivano in collegamenti di download obsoleti; ora vengono segnalati i file di origine mancanti.
-* Sono state corrette le ottimizzazioni distribuite che venivano etichettate come &quot;Non ottimizzate&quot; quando il contenuto sorgente veniva modificato o le intestazioni Ultima modifica mancavano; ora rimangono &quot;ottimizzate&quot; con un avviso esplicativo.
-* Più correzioni di localizzazione
+* È stato risolto il problema per cui la concorrenza rimossa restava nella visibilità IA; ora scompare immediatamente da Confronto di mercato e Confronto storico, con una sovrapposizione di caricamento durante l’aggiornamento delle metriche.
+* È stato risolto il problema per cui le dashboard Traffico da IA agentica e Traffico da referral eseguivano il fallback a settimane non aggiornate e selezionavano in modo imprevisto Settimane personalizzate invece di utilizzare i dati disponibili correnti.
+* È stato risolto il problema di arresto anomalo di Strategia dei prompt quando mancava il dominio della concorrenza.
+* È stato risolto il problema per cui le anteprime delle differenze di contenuti nell’Area di lavoro opportunità non venivano caricate a causa di collegamenti di download non aggiornati; ora vengono segnalati i file di origine mancanti.
+* È stato risolto il problema per cui le ottimizzazioni implementate venivano etichettate come “Non ottimizzate” quando il contenuto di origine veniva modificato o mancavano le intestazioni Ultima modifica; ora restano etichettate come “Ottimizzate” con un avviso esplicativo.
+* Diverse correzioni relative alla localizzazione
 
 ## 26.09.2026
 
