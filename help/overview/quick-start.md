@@ -6,33 +6,40 @@ autotag-review: '2026-07-15T18:07:16.514Z'
 TQID: 'https://experienceleague.adobe.com/Hp5j1st4fkfiBVKTTL-eHQX6Ovmw61-2hX2g1T8Ui8Y'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1234
+workflow-type: tm+mt
+source-wordcount: '1234'
 ht-degree: 100%
-
 ---
-
 
 # Avvio rapido
 
-Per iniziare a utilizzare Adobe Brand Visibility, completa il processo di onboarding.Quindi personalizza categorie, argomenti e prompt, configura l’inoltro del registro CDN e apri le [dashboard](/help/dashboards/dashboards-overview.md) per ottenere insight più completi.
+Per iniziare a utilizzare Adobe Brand Visibility, completa il processo di onboarding. Quindi personalizza categorie, argomenti e prompt, configura l’inoltro del registro CDN e apri le [dashboard](/help/dashboards/dashboards-overview.md) per ottenere insight più completi.
 
 >[!NOTE]
 >
->LLM Optimizer si è evoluto in Adobe Brand Visibility, combinando le funzionalità di ottimizzazione di Adobe con l’intelligence di mercato di Semrush in un unico flusso di lavoro.Ora la clientela può passare senza problemi dall’individuazione delle lacune nella visibilità dell’IA all’assegnazione delle priorità delle opportunità e all’implementazione di ottimizzazioni volte a migliorare la visibilità del brand.
+>LLM Optimizer si è evoluto in Adobe Brand Visibility, combinando le funzionalità di ottimizzazione di Adobe con l’intelligence di mercato di Semrush in un unico flusso di lavoro. Ora la clientela può passare senza problemi dall’individuazione delle lacune nella visibilità dell’IA all’assegnazione delle priorità delle opportunità e all’implementazione di ottimizzazioni volte a migliorare la visibilità del brand.
 
 
 ## Esperienza incentrata sul brand {#brand-centric-experience}
@@ -45,7 +52,7 @@ Il processo di onboarding inizia con l’onboarding del dominio e del nome del t
 
 ### Consentire a Adobe Brand Visibility di accedere alle pagine pubbliche
 
-Per fornire contenuti accurati e consigli tecnici, Adobe Brand Visibility richiede l’accesso alle tue pagine pubbliche.Puoi consentirne l’accesso tramite un crawler interno sicuro, l’agente utente Spacecat/1.0.
+Per fornire contenuti accurati e consigli tecnici, Adobe Brand Visibility richiede l’accesso alle tue pagine pubbliche. Puoi consentirne l’accesso tramite un crawler interno sicuro, l’agente utente Spacecat/1.0.
 
 Requisiti di configurazione:
 
@@ -66,7 +73,7 @@ Il flusso di attivazione varia a seconda del prodotto Adobe.
 
 Per attivare la versione di prova, in qualità di cliente di AEM Cloud, puoi effettuare le seguenti operazioni:
 
-* Passa a [Experience Hub](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/experience-hub/experience-hub) e utilizza la scheda Annuncio prodotto per attivare Adobe Brand Visibility.Dopo aver selezionato **Prova Adobe Brand Visibility**, avverrà il reindirizzamento a [https://abv.adobe.com](https://abv.adobe.com).Accedi tramite IMS, quindi immetti un dominio e il nome di un brand per avviare il processo di onboarding.
+* Passa a [Experience Hub](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/experience-hub/experience-hub) e utilizza la scheda Annuncio prodotto per attivare Adobe Brand Visibility. Dopo aver selezionato **Prova Adobe Brand Visibility**, avverrà il reindirizzamento a [https://abv.adobe.com](https://abv.adobe.com). Accedi tramite IMS, quindi immetti un dominio e il nome di un brand per avviare il processo di onboarding.
 * In alternativa, passa direttamente a [https://abv.adobe.com](https://abv.adobe.com) ed effettua l’accesso.
 
 ![Versione di prova di Adobe Brand Visibility](/help/overview/assets/llm-trial.png)

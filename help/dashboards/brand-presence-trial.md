@@ -6,23 +6,28 @@ autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+    internal-label: Brand intelligence
 subfeature_v2:
   - id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
+    internal-label: Brand presence
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1364
+workflow-type: tm+mt
+source-wordcount: '1364'
 ht-degree: 100%
-
 ---
-
 
 # La funzione Presenza del brand {#brand-presence}
 
@@ -80,7 +85,7 @@ Gli indicatori di tendenza per ciascuna metrica chiave mostrano come questi valo
 
 ## Tracciamento del mercato {#market-tracking}
 
-Nella sezione Tracciamento del mercato puoi selezionare fino a cinque altri brand e confrontarne le menzioni e le citazioni rispetto al tuo brand.In questo modo, puoi visualizzare ed eseguire il benchmarking delle tue prestazioni rispetto ad altri brand.
+Nella sezione Tracciamento del mercato puoi selezionare fino a cinque altri brand e confrontarne le menzioni e le citazioni rispetto al tuo brand. In questo modo, puoi visualizzare ed eseguire il benchmarking delle tue prestazioni rispetto ad altri brand.
 
 ![Tracciamento del mercato](/help/dashboards/assets/other-comparison.png)
 
@@ -88,7 +93,7 @@ Quando fai clic su **Applica filtri**, gli altri brand sono selezionati dall’e
 
 ## Analisi del sentiment {#sentiment-analysis}
 
-Nella sezione Analisi del sentiment puoi tenere traccia di come il tuo brand viene percepito nelle risposte IA campionate.La metrica relativa al sentiment può essere positiva, neutra o negativa.Ad esempio, può essere positiva se le risposte evidenziano la qualità del prodotto o negativa se menzionano un servizio scadente. Il grafico tendenze mostra i cambiamenti nella percezione del brand su base settimanale. Questa sezione viene compilata solo dopo che il tuo brand è stato menzionato.
+Nella sezione Analisi del sentiment puoi tenere traccia di come il tuo brand viene percepito nelle risposte IA campionate. La metrica relativa al sentiment può essere positiva, neutra o negativa. Ad esempio, può essere positiva se le risposte evidenziano la qualità del prodotto o negativa se menzionano un servizio scadente. Il grafico tendenze mostra i cambiamenti nella percezione del brand su base settimanale. Questa sezione viene compilata solo dopo che il tuo brand è stato menzionato.
 
 ![Analisi del sentiment](/help/dashboards/assets/sentiment-trend.png)
 

@@ -3,12 +3,10 @@ title: Integrazione con Customer Journey Analytics
 description: Scopri come connettere Customer Journey Analytics (CJA) con Adobe Brand Visibility per misurare l’individuazione basata sull’IA, il coinvolgimento sul sito e i risultati di business nella dashboard Traffico da referral.
 feature: Referral Traffic
 source-git-commit: 5fbf99d1003739eb239cd7ad725c858ba5d7c853
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1534'
 ht-degree: 100%
-
 ---
-
 
 # Integrazione con Customer Journey Analytics
 
@@ -52,7 +50,7 @@ Il flusso di connessione inizia dalla dashboard [Traffico da referral](/help/das
 
    ![Selettore fornitore della soluzione di analisi in Gestione dei brand, con Adobe Analytics, Google Analytics 4 e Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. Se richiesto, seleziona **Accedi** ed esegui l’autenticazione con l’Adobe ID con accesso CJA all’organizzazione IMS del sito, quindi seleziona **Connetti**. Adobe Brand Visibility individua le visualizzazioni dati di CJA disponibili tramite il tuo accesso Adobe esistente e le raggruppa per connessione CJA quando tali informazioni sono disponibili.
+1. Se richiesto, seleziona **Accedi** ed esegui l’autenticazione con l’Adobe ID con accesso CJA all’organizzazione IMS del sito, quindi seleziona **Connetti**. Adobe Brand Visibility individua le visualizzazioni dati di CJA disponibili tramite il tuo accesso Adobe esistente e le raggruppa per connessione CJA quando tali informazioni sono disponibili.
 
    ![Passaggio per la connessione di Customer Journey Analytics con il pulsante Connetti ](/help/dashboards/assets/brands-management-cja-connect.png)
 
@@ -98,7 +96,7 @@ Le visualizzazioni dati di CJA possono esporre lo stesso concetto di business co
 
 | Campo Impatto sul business | Componente CJA selezionato durante la configurazione |
 | --- | --- |
-| URL della pagina | Dimensione contenente l’URL o l’identificatore della pagina |
+| URL pagina | Dimensione contenente l’URL o l’identificatore della pagina |
 | Dominio di riferimento | Dimensione contenente l’host o il dominio di riferimento |
 | Paese | Dimensione contenente il paese del visitatore |
 | Tipo di dispositivo | Dimensione contenente la categoria o il tipo di dispositivo |
@@ -145,7 +143,7 @@ Ogni estrazione pianificata recupera i dati aggregati del report di CJA per la m
 * Ricavi
 * Unità
 
-La disponibilità del campo dipende dalla visualizzazione dati di CJA selezionata.Un campo facoltativo non mappato non viene mai richiesto a CJA.
+La disponibilità del campo dipende dalla visualizzazione dati di CJA selezionata. Un campo facoltativo non mappato non viene mai richiesto a CJA.
 
 ### Utilizzo di questi dati da parte di Adobe Brand Visibility
 
@@ -161,7 +159,7 @@ Questo set di dati fornisce insight sull’impatto sul business per:
 
 D: È necessario un account tecnico, un ID client o un segreto client?
 
-No. Utilizza l’accesso Adobe esistente.Adobe Brand Visibility gestisce le credenziali utilizzate per le letture API pianificate di CJA.
+No. Utilizza l’accesso Adobe esistente. Adobe Brand Visibility gestisce le credenziali utilizzate per le letture API pianificate di CJA.
 
 D: La connessione apre una finestra OAuth separata?
 
@@ -169,11 +167,11 @@ No. L’onboarding di CJA utilizza la sessione Adobe già attiva in Adobe Brand 
 
 D: Perché Customer Journey Analytics non è presente nel selettore dei provider?
 
-L’integrazione deve essere abilitata per la tua organizzazione.Se dovrebbe essere disponibile ma non viene visualizzato, contatta il rappresentante Adobe o il team di supporto.
+L’integrazione deve essere abilitata per la tua organizzazione. Se dovrebbe essere disponibile ma non viene visualizzato, contatta il rappresentante Adobe o il team di supporto.
 
 D: Perché manca la visualizzazione dati?
 
-Verifica che l’Adobe ID con accesso abbia accesso attivo a CJA, che la visualizzazione dati appartenga alla stessa organizzazione IMS del sito Adobe Brand Visibility selezionato e che tu possa accedere a tale visualizzazione dati direttamente in CJA.Dopo le modifiche all’accesso, esci e accedi di nuovo se necessario, quindi seleziona nuovamente **Connetti**.
+Verifica che l’Adobe ID con accesso abbia accesso attivo a CJA, che la visualizzazione dati appartenga alla stessa organizzazione IMS del sito Adobe Brand Visibility selezionato e che tu possa accedere a tale visualizzazione dati direttamente in CJA. Dopo le modifiche all’accesso, esci e accedi di nuovo se necessario, quindi seleziona nuovamente **Connetti**.
 
 D: Perché Salva e abilita è disabilitato?
 
@@ -181,11 +179,11 @@ Ogni dimensione e metrica richiesta deve avere una mappatura, inoltre dovrai dis
 
 D: Posso modificare la mappatura dei campi suggerita?
 
-Sì. Per comodità, i suggerimenti sono precompilati: prima di salvare, puoi selezionare un componente CJA compatibile diverso per un campo.I campi obbligatori non possono essere omessi; i campi facoltativi possono essere abilitati o disabilitati.
+Sì. Per comodità, i suggerimenti sono precompilati: prima di salvare, puoi selezionare un componente CJA compatibile diverso per un campo. I campi obbligatori non possono essere omessi; i campi facoltativi possono essere abilitati o disabilitati.
 
 D. Quali dati vengono raccolti o memorizzati?
 
-Consulta [Dati acquisiti](#data-ingested) in precedenza.Adobe Brand Visibility recupera i risultati dei rapporti aggregati di CJA per le dimensioni e le metriche selezionate durante la configurazione, ma non richiede righe non elaborate a livello di evento tramite questa integrazione.
+Consulta [Dati acquisiti](#data-ingested) in precedenza. Adobe Brand Visibility recupera i risultati dei rapporti aggregati di CJA per le dimensioni e le metriche selezionate durante la configurazione, ma non richiede righe non elaborate a livello di evento tramite questa integrazione.
 
 D: Gli identificatori utente vengono acquisiti?
 
@@ -193,7 +191,7 @@ No. Adobe Brand Visibility non richiede l’ECID, l’indirizzo IP, l’ID cooki
 
 D: Vengono memorizzati URL completi, stringhe di query o contenuti della pagina?
 
-Il valore restituito per la dimensione URL pagina selezionata dipende dalla configurazione della visualizzazione dati di CJA e può contenere un URL completo, un percorso, un nome pagina o un altro identificatore pagina.Il contenuto stesso della pagina non viene mai acquisito.
+Il valore restituito per la dimensione URL pagina selezionata dipende dalla configurazione della visualizzazione dati di CJA e può contenere un URL completo, un percorso, un nome pagina o un altro identificatore pagina. Il contenuto stesso della pagina non viene mai acquisito.
 
 D: Con quale frequenza vengono aggiornati i dati?
 
@@ -201,7 +199,7 @@ I dati vengono aggiornati **ogni giorno** (l’intero giorno precedente al compl
 
 D: I dati storici vengono retrocompilati?
 
-Sì. Con la prima configurazione viene eseguita una retrocompilazione delle ultime quattro settimane di calendario intere e di quella corrente, fino al giorno precedente.Consulta anche [Dopo la connessione](#after-connect).
+Sì. Con la prima configurazione viene eseguita una retrocompilazione delle ultime quattro settimane di calendario intere e di quella corrente, fino al giorno precedente. Consulta anche [Dopo la connessione](#after-connect).
 
 D: Posso modificare la visualizzazione dati in un secondo momento?
 

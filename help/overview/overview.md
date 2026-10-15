@@ -6,21 +6,26 @@ autotag-review: '2026-07-15T18:10:25.350Z'
 TQID: 'https://experienceleague.adobe.com/C-54mDBaDgmIWPOrLhkeUHlK1cXMbX0kRNrJZTC--4c'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: c898dfb2-0885-42fb-b2af-b2d756752646
+    internal-label: Best practices
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+    internal-label: Content strategy
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 671
+workflow-type: tm+mt
+source-wordcount: '681'
 ht-degree: 100%
-
 ---
-
 
 # Panoramica di Adobe Brand Visibility
 
@@ -39,7 +44,7 @@ Questa pagina illustra tutto ciò che devi sapere su Adobe Brand Visibility prim
 
 >[!NOTE]
 >
-> LLM Optimizer si è evoluto in Adobe Brand Visibility, combinando le funzionalità di ottimizzazione di Adobe con l’intelligence di mercato di Semrush in un unico flusso di lavoro.Ora la clientela può passare senza problemi dall’individuazione delle lacune nella visibilità dell’IA all’assegnazione delle priorità delle opportunità e all’implementazione di ottimizzazioni volte a migliorare la visibilità del brand.
+> LLM Optimizer si è evoluto in Adobe Brand Visibility, combinando le funzionalità di ottimizzazione di Adobe con l’intelligence di mercato di Semrush in un unico flusso di lavoro. Ora la clientela può passare senza problemi dall’individuazione delle lacune nella visibilità dell’IA all’assegnazione delle priorità delle opportunità e all’implementazione di ottimizzazioni volte a migliorare la visibilità del brand.
 
 ## Che cosa è Adobe Brand Visibility?
 
@@ -66,7 +71,7 @@ L’ottimizzazione degli LLM sta diventando sempre più importante:
 
 ## Chi deve utilizzare Adobe Brand Visibility?
 
-L’ottimizzazione GEO dei contenuti è per sua natura interfunzionale.Adobe Brand Visibility è progettato in quest’ottica per i diversi utenti tipo elencati di seguito:
+L’ottimizzazione GEO dei contenuti è per sua natura interfunzionale. Adobe Brand Visibility è progettato in quest’ottica per i diversi utenti tipo elencati di seguito:
 
 * **Responsabili marketing**: misurano la visibilità del brand e l’efficacia della campagna nella ricerca IA.
 * **Analisti SEO**: tengono traccia di menzioni, citazioni e altri insight relativi al brand per orientare la strategia dei contenuti.

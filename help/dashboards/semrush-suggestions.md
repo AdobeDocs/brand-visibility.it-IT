@@ -2,12 +2,10 @@
 title: Suggerimenti per Semrush
 description: Scopri come i suggerimenti Semrush nella Strategia dei prompt trasformano i dati di visibilità IA di Semrush in un set curato di argomenti che meritano di essere tracciati.
 source-git-commit: 7dc90f58c399218153bd1014b9d058998b0bd6a6
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '767'
 ht-degree: 100%
-
 ---
-
 
 # Suggerimenti per Semrush
 

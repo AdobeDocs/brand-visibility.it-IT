@@ -6,23 +6,28 @@ autotag-review: '2026-07-15T16:47:03.003Z'
 TQID: 'https://experienceleague.adobe.com/InOzeT7WlDaACpB-WT0F-JqI1nopOJewihCP9eUQnNY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 797
+workflow-type: tm+mt
+source-wordcount: '797'
 ht-degree: 100%
-
 ---
-
 
 # Aggiungere riepiloghi ottimizzati per LLM
 
@@ -42,7 +47,7 @@ Le correzioni vengono applicate utilizzando l’[ottimizzazione nella rete edge]
 
 ## Come funziona
 
-Adobe Brand Visibility identifica le pagine con traffico elevato in cui i **riepiloghi** e i **punti chiave** a livello di pagina o di sezione aiuterebbero la comprensione da parte dell’IA.Gli URL interessati vengono visualizzati nella tabella **URL con suggerimenti** della scheda **Suggerimenti correnti**, in cui puoi espandere una riga per esaminare ogni consiglio.
+Adobe Brand Visibility identifica le pagine con traffico elevato in cui i **riepiloghi** e i **punti chiave** a livello di pagina o di sezione aiuterebbero la comprensione da parte dell’IA. Gli URL interessati vengono visualizzati nella tabella **URL con suggerimenti** della scheda **Suggerimenti correnti**, in cui puoi espandere una riga per esaminare ogni consiglio.
 
 ![URL con suggerimenti correnti in Suggerimenti correnti, riga espansa con suggerimenti di riepilogo a livello di pagine e sezioni](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-expand.png)
 
@@ -50,7 +55,7 @@ Nella tabella **URL con suggerimenti** sono elencate le pagine in cui i riepilog
 
 - **Espandere la riga** per visualizzare l’analisi e il testo di riepilogo proposto (e i punti chiave se inclusi).
 - **Visualizzare l’anteprima** del confronto prima e dopo per il traffico da IA agentica.
-- **Contrassegnare come risolto** se l’opportunità è stata gestita al di fuori di Adobe Brand Visibility.
+- **Contrassegnare come risolto** se hai gestito l’opportunità all’esterno di Adobe Brand Visibility.
 - **Ignorare** i suggerimenti non pertinenti.
 
 Ogni voce espansa mostra istruzioni di riepilogo a livello di pagina e di sezione, il testo **generato dall’IA**, controlli di modifica e contesto associato alla pagina live.

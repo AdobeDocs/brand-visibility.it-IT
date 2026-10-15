@@ -2,7 +2,7 @@
 title: Affermazioni sul brand
 description: Scopri in che modo “Affermazioni sul brand” in Adobe Brand Visibility rivela cosa dicono i sistemi di IA sul tuo brand, così da identificare le percezioni, dare priorità alle affermazioni e agire.
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1236'
 ht-degree: 100%
 ---

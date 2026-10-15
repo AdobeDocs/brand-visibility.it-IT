@@ -2,12 +2,10 @@
 title: Tentativo di citazione
 description: Scopri come i suggerimenti “Tentativo di citazione” ti aiutano a colmare eventuali lacune nella Libreria di prompt, consigliando dei prompt per le pagine che vengono già citate dai sistemi IA.
 source-git-commit: ec95f76ba93fe891f748a03772e2bda206c3fd6a
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 100%
-
 ---
-
 
 # Tentativo di citazione
 
