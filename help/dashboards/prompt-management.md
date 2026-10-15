@@ -2,12 +2,10 @@
 title: Gestione dei prompt
 description: In Adobe Brand Visibility (precedentemente LLM Optimizer), scopri come utilizzare Gestione dei prompt per definire, organizzare e gestire i prompt utilizzati per misurare la visibilità del tuo brand sulle piattaforme IA.
 source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 100%
-
 ---
-
 
 # Gestione dei prompt {#prompt-management}
 
@@ -15,7 +13,7 @@ La funzione Gestione dei prompt ti consente di definire, organizzare e gestire i
 
 Consente inoltre di creare una strategia completa per i prompt, individuare nuove opportunità di visibilità e gestire la libreria dei prompt utilizzata per monitorare la Presenza del brand.
 
-È il punto in cui passi dalla scoperta delle opportunità al loro monitoraggio attivo: esamini i prompt e gli argomenti suggeriti, quindi aggiungi quelli più rilevanti alla libreria dei prompt, che LLM Optimizer esegue su base periodica per misurare la visibilità del brand nel tempo.A differenza di Visibilità IA, che offre insight immediati dal database condiviso dei prompt IA di Semrush Enterprise AIO, Gestione dei prompt riguarda il set curato di prompt monitorati attivamente dalla tua organizzazione.
+È il punto in cui passi dalla scoperta delle opportunità al loro monitoraggio attivo: esamini i prompt e gli argomenti suggeriti, quindi aggiungi quelli più rilevanti alla libreria dei prompt, che LLM Optimizer esegue su base periodica per misurare la visibilità del brand nel tempo. A differenza di Visibilità IA, che offre insight immediati dal database condiviso dei prompt IA di Semrush Enterprise AIO, Gestione dei prompt riguarda il set curato di prompt monitorati attivamente dalla tua organizzazione.
 
 Utilizza Gestione dei prompt per: {#use-prompt-management-to}
 
@@ -36,7 +34,7 @@ Gestione dei prompt include due funzionalità:
 
 La funzione Strategia dei prompt consente di identificare le conversazioni più importanti per l’azienda e scoprire nuove opportunità per ampliare la copertura della visibilità.
 
-Basandosi sui consigli di Semrush, Google Search Console, Synthetic Personas e Citation Attempt, Strategia dei prompt mette in evidenza gli argomenti in cui il tuo brand ha l’opportunità di migliorare la propria visibilità, nonché quelli in cui questo ottiene già buoni risultati.È il punto in cui rivedi i prompt e gli argomenti suggeriti prima di aggiungerli ai prompt di cui tieni attivamente traccia nella rispettiva libreria.
+Basandosi sui consigli di Semrush, Google Search Console, Synthetic Personas e Citation Attempt, Strategia dei prompt mette in evidenza gli argomenti in cui il tuo brand ha l’opportunità di migliorare la propria visibilità, nonché quelli in cui questo ottiene già buoni risultati. È il punto in cui rivedi i prompt e gli argomenti suggeriti prima di aggiungerli ai prompt di cui tieni attivamente traccia nella rispettiva libreria.
 
 Utilizza Strategia dei prompt per:
 
@@ -50,9 +48,9 @@ Utilizza Strategia dei prompt per:
 
 ### Come funziona {#prompt-strategy-how-it-works}
 
-Strategia dei prompt presenta una coda di prompt e argomenti suggeriti selezionati da diverse fonti di dati attendibili.Puoi filtrare la coda in base alla fonte per concentrarti su un tipo di suggerimento alla volta, rivedere i prompt di ciascun consiglio e poi **tenere traccia** di quelli desiderati, aggiungendoli alla Libreria dei prompt per un monitoraggio continuo.
+Strategia dei prompt presenta una coda di prompt e argomenti suggeriti selezionati da diverse fonti di dati attendibili. Puoi filtrare la coda in base alla fonte per concentrarti su un tipo di suggerimento alla volta, rivedere i prompt di ciascun consiglio e poi **tenere traccia** di quelli desiderati, aggiungendoli alla Libreria dei prompt per un monitoraggio continuo.
 
-I suggerimenti vengono raggruppati in base alla fonte da cui provengono.I suggerimenti di Semrush sono inoltre organizzati in categorie strategiche (ad esempio, argomenti già vincenti rispetto a opportunità di crescita).
+I suggerimenti vengono raggruppati in base alla fonte da cui provengono. I suggerimenti di Semrush sono inoltre organizzati in categorie strategiche (ad esempio, argomenti già vincenti rispetto a opportunità di crescita).
 
 ### Fonti di suggerimenti {#suggestion-sources}
 
@@ -67,7 +65,7 @@ Strategia dei prompt si basa su quattro fonti di suggerimenti (fai clic su ciasc
 
 ### Aggiungere suggerimenti alla libreria {#adding-suggestions}
 
-Per agire su un suggerimento, rivedine i prompt o gli argomenti e scegli **Traccia**.Puoi selezionare prompt specifici da aggiungere o tenere traccia dell’intero consiglio in una sola volta.Una finestra di dialogo di conferma aggiunge i prompt selezionati alla Libreria di prompt.
+Per agire su un suggerimento, rivedine i prompt o gli argomenti e scegli **Traccia**. Puoi selezionare prompt specifici da aggiungere o tenere traccia dell’intero consiglio in una sola volta. Una finestra di dialogo di conferma aggiunge i prompt selezionati alla Libreria di prompt.
 
 I prompt appena aggiunti devono essere elaborati prima che inizino a contribuire alla Presenza del brand. Per informazioni dettagliate, consulta [Libreria di prompt](#prompt-library).
 

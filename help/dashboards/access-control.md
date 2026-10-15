@@ -6,27 +6,32 @@ autotag-review: '2026-07-15T16:44:26.227Z'
 TQID: 'https://experienceleague.adobe.com/km1BB-gqTl1U92LhHxbXtoH4MTA2tLXS3mPx5u9rEoQ'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: d622681e-b12a-44e4-b49f-91c12f18b52b
+    internal-label: Access control
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 619
+workflow-type: tm+mt
+source-wordcount: '619'
 ht-degree: 100%
-
 ---
-
 
 # Controllo degli accessi
 
-Adobe Brand Visibility supporta il controllo degli accessi di base, in funzione degli utenti tipo.Questa funzionalità è disponibile solo per i **clienti a pagamento** ed è abilitata su richiesta. Non è disponibile per chi usa la versione di prova.
+Adobe Brand Visibility supporta il controllo degli accessi di base, in funzione degli utenti tipo. Questa funzionalità è disponibile solo per i **clienti a pagamento** ed è abilitata su richiesta. Non è disponibile per chi usa la versione di prova.
 
 >[!IMPORTANT]
 >
@@ -44,7 +49,7 @@ Se sei assegnato al prodotto, disponi delle stesse funzionalità di un utente or
 
 ## Utenti organizzativi {#organizational-users}
 
-Gli utenti organizzativi sono utenti standard **non** assegnati al prodotto. Se sei un utente organizzativo, disponi dell’accesso **in sola lettura** alle [dashboard di Adobe Brand Visibility](/help/dashboards/dashboards-overview.md) e alle viste correlate.Si applicano le seguenti restrizioni.
+Gli utenti organizzativi sono utenti standard **non** assegnati al prodotto. Se sei un utente organizzativo, disponi dell’accesso **in sola lettura** alle [dashboard di Adobe Brand Visibility](/help/dashboards/dashboards-overview.md) e alle viste correlate. Si applicano le seguenti restrizioni.
 
 ### Configurazione cliente {#customer-configuration-restrictions}
 

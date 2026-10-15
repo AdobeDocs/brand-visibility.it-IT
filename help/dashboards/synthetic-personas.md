@@ -2,12 +2,10 @@
 title: Utenti tipo sintetici
 description: Scopri come i suggerimenti “Utente tipo sintetico” ti aiutano ad ampliare Libreria dei prompt con dei nuovi che riflettono il modo in cui i vari segmenti di pubblico interagiscono con la ricerca IA.
 source-git-commit: bef16c314ff90f929b2510f781d186bcc24299fe
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '434'
 ht-degree: 100%
-
 ---
-
 
 # Utenti tipo sintetici
 
@@ -42,7 +40,7 @@ I prompt generati coprono una varietà di intenti di ricerca, aiutandoti a monit
 I suggerimenti “Utente tipo sintetico” includono prompt rilevati in più intenti degli utenti, tra cui:
 
 * Pianificazione
-* Informativo
+* Informativa
 * Delega
 * Comparativo
 * Transazionale

@@ -2,18 +2,16 @@
 title: Area di lavoro opportunità
 description: Scopri come utilizzare l’area di lavoro Opportunità per pianificare, eseguire e tenere traccia delle iniziative di ottimizzazione per la visibilità IA, e misurare i risultati con il motore di misurazione dell’impatto.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '492'
 ht-degree: 100%
-
 ---
-
 
 # Area di lavoro opportunità
 
 L’area di lavoro Opportunità è il luogo centrale per la pianificazione, l’esecuzione e il tracciamento delle iniziative di ottimizzazione per la visibilità IA.
 
-Un’iniziativa di ottimizzazione viene rappresentata come **Strategia**, in cui varie opportunità correlate sono raggruppate in base a un obiettivo di ottimizzazione comune.Le strategie forniscono una singola area di lavoro per organizzare il lavoro, designare i responsabili (o “proprietari”) dei vari elementi, monitorare lo stato di avanzamento e misurare i risultati.
+Un’iniziativa di ottimizzazione viene rappresentata come **Strategia**, in cui varie opportunità correlate sono raggruppate in base a un obiettivo di ottimizzazione comune. Le strategie forniscono una singola area di lavoro per organizzare il lavoro, designare i responsabili (o “proprietari”) dei vari elementi, monitorare lo stato di avanzamento e misurare i risultati.
 
 L’area di lavoro Opportunità supporta flussi di lavoro di ottimizzazione automatizzati e manuali, consentendo ai team di gestire le attività di ottimizzazione relative alle opportunità sul sito e a quelle esterne ad esso.
 
@@ -50,7 +48,7 @@ L’area di lavoro Opportunità supporta tre flussi di lavoro di ottimizzazione.
 
 Per i tipi di opportunità supportati, ad esempio **Recupera visibilità dei contenuti (RCV)**, l’area di lavoro Opportunità fornisce un flusso di lavoro di ottimizzazione completamente automatizzato.
 
-Quando implementi un’opportunità RCV dalla pagina **Opportunità**, Adobe Brand Visibility crea automaticamente una strategia nell’area di lavoro Opportunità.La strategia include l’obiettivo di ottimizzazione, gli URL associati, i prompt monitorati, l’obiettivo di ottimizzazione e le misurazioni della linea di base.
+Quando implementi un’opportunità RCV dalla pagina **Opportunità**, Adobe Brand Visibility crea automaticamente una strategia nell’area di lavoro Opportunità. La strategia include l’obiettivo di ottimizzazione, gli URL associati, i prompt monitorati, l’obiettivo di ottimizzazione e le misurazioni della linea di base.
 
 Con l’avanzare dell’ottimizzazione, l’area di lavoro Opportunità aggiorna automaticamente la strategia e tiene traccia di ciascuna fase del ciclo di vita di ottimizzazione:
 
@@ -59,7 +57,7 @@ Con l’avanzare dell’ottimizzazione, l’area di lavoro Opportunità aggiorna
 * Misurazione dell’impatto
 * Esperimento completato
 
-Una volta raccolti dati sufficienti dopo l’implementazione, il motore di misurazione dell’impatto misura i risultati dell’ottimizzazione e rivela quelli principali direttamente all’interno della strategia, inclusi i miglioramenti di metriche quali Visibilità dei contenuti e Tasso di citazioni.Consulta [Motore di misurazione dell’impatto](/help/dashboards/opportunities/impact-measurement-engine.md) per i dettagli sul funzionamento di questa misurazione.
+Una volta raccolti dati sufficienti dopo l’implementazione, il motore di misurazione dell’impatto misura i risultati dell’ottimizzazione e rivela quelli principali direttamente all’interno della strategia, inclusi i miglioramenti di metriche quali Visibilità dei contenuti e Tasso di citazioni. Consulta [Motore di misurazione dell’impatto](/help/dashboards/opportunities/impact-measurement-engine.md) per i dettagli sul funzionamento di questa misurazione.
 
 ### Creare e gestire le strategie manualmente
 

@@ -2,12 +2,10 @@
 title: Panoramica della visibilità del brand
 description: Scopri come la funzione Visibilità del brand misura la visibilità IA della tua organizzazione rispetto alla strategia di prompt configurata.
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 100%
-
 ---
-
 
 # Panoramica della visibilità del brand
 

@@ -2,12 +2,10 @@
 title: Motore di misurazione dell’impatto
 description: Scopri in che modo il Motore di misurazione dell’impatto convalida l’impatto reale delle ottimizzazioni implementate tramite l’area di lavoro Opportunità.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '769'
 ht-degree: 100%
-
 ---
-
 
 # Motore di misurazione dell’impatto
 
@@ -35,7 +33,7 @@ Questo flusso di lavoro offre un’esperienza di ottimizzazione end-to-end, dall
 
 **Quanto tempo richiedono le misurazioni di ottimizzazione?**
 
-Gli esperimenti “Recupera visibilità dei contenuti” richiedono solitamente circa due settimane.Durante questo periodo, il Motore di misurazione dell’impatto valuta continuamente l’ottimizzazione implementata prima di generare l’analisi dell’impatto.
+Gli esperimenti “Recupera visibilità dei contenuti” richiedono solitamente circa due settimane. Durante questo periodo, il Motore di misurazione dell’impatto valuta continuamente l’ottimizzazione implementata prima di generare l’analisi dell’impatto.
 
 **Come selezionare gli URL da sottoporre all’ottimizzazione?**
 
@@ -71,7 +69,7 @@ No. Il Motore di misurazione dell’impatto valuta un set fisso di prompt di mis
 
 **Perché non visualizzo un’analisi dell’impatto per la mia implementazione?**
 
-L’analisi dell’impatto viene generata solo per le implementazioni idonee.Per essere idonea, un’implementazione deve:
+L’analisi dell’impatto viene generata solo per le implementazioni idonee. Per essere idonea, un’implementazione deve:
 
 * Includere almeno 20 URL dal filtro *URL ad alto impatto*
 * Riguardare un’opportunità supportata, ad esempio il recupero della visibilità dei contenuti.
@@ -80,4 +78,4 @@ Se questi criteri non sono soddisfatti, le pagine vengono comunque ottimizzate, 
 
 **Posso modificare le mie pagine durante il periodo di misurazione?**
 
-Consigliamo di evitare ulteriori modifiche ai contenuti delle pagine incluse nell’implementazione durante il periodo di misurazione.Mantenere queste pagine invariate garantisce che qualsiasi miglioramento misurato possa essere attribuito con sicurezza all’ottimizzazione implementata.
+Consigliamo di evitare ulteriori modifiche ai contenuti delle pagine incluse nell’implementazione durante il periodo di misurazione. Mantenere queste pagine invariate garantisce che qualsiasi miglioramento misurato possa essere attribuito con sicurezza all’ottimizzazione implementata.

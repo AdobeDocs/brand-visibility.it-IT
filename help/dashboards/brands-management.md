@@ -2,12 +2,10 @@
 title: Gestione dei brand
 description: Scopri come utilizzare Gestione dei brand per creare i brand, configurare i mercati, gestire gli URL e le connessioni, e organizzare i prompt.
 source-git-commit: 298beffb28570abcd06cc760fa624826d8a6809d
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1121'
 ht-degree: 100%
-
 ---
-
 
 # Gestione dei brand
 
@@ -136,7 +134,7 @@ Connetti Google Search Console per arricchire Adobe Brand Visibility con i dati 
 
 Dopo aver collegato l’account, Adobe Brand Visibility può utilizzare le metriche di Google Search Console per fornire ulteriore contesto a fini di opportunità di ottimizzazione e prestazioni di ricerca. Per ulteriori dettagli, consulta [Google Search Console](/help/dashboards/customer-configuration.md#google-console).
 
-### Analytics {#analytics}
+### Analisi {#analytics}
 
 Connetti il tuo fornitore della soluzione di analisi per misurare l’impatto sul business del traffico basato sull’IA.
 

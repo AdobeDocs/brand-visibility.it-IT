@@ -5,23 +5,29 @@ autotag-review: '2026-07-15T17:59:11.436Z'
 TQID: 'https://experienceleague.adobe.com/FfpcsoeownQ6gVm9GsNH51RPu6P0OHGu9xN2BIL1HJg'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+    internal-label: Content strategy
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 521
+workflow-type: tm+mt
+source-wordcount: '521'
 ht-degree: 100%
-
 ---
-
 
 # Nozioni di base di Adobe Brand Visibility
 
@@ -56,7 +62,7 @@ Adobe Brand Visibility offre una suite di strumenti progettati per l’ottimizza
 
 ## Chi deve utilizzare Adobe Brand Visibility?
 
-L’ottimizzazione GEO dei contenuti è per sua natura interfunzionale.Adobe Brand Visibility è progettato in quest’ottica per i diversi utenti tipo elencati di seguito:
+L’ottimizzazione GEO dei contenuti è per sua natura interfunzionale. Adobe Brand Visibility è progettato in quest’ottica per i diversi utenti tipo elencati di seguito:
 
 * **Responsabili marketing**: misurano la visibilità del brand e l’efficacia della campagna nella ricerca IA.
 * **Analisti SEO**: tengono traccia di menzioni, citazioni e altri insight relativi al brand per orientare la strategia dei contenuti.
