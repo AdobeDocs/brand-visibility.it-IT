@@ -30,7 +30,7 @@ ht-degree: 100%
 # Panoramica di Adobe Brand Visibility
 
 <!--
->[!VIDEO](https://video.tv.adobe.com/v/3492471/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492477/?captions=ita&learn=on){transcript=true}
 
 -->
 

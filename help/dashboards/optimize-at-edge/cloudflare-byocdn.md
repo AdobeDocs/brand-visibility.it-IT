@@ -88,7 +88,7 @@ Per la configurazione manuale, devi collegare manualmente il processo di lavoro 
 
 ## Opzione 1: configurazione guidata in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3502223/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502230/?captions=ita&quality=12&learn=on){transcript=true}
 
 1. Apri **Configurazione CDN** per l’URL che desideri configurare.
 2. In **Implementa le ottimizzazioni per gli agenti IA**, se necessario seleziona **Abilita**.

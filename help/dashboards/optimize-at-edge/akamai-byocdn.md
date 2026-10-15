@@ -54,7 +54,7 @@ Esistono due modi per configurare Akamai per l’ottimizzazione nella rete edge:
 
 ## Opzione 1: configurazione guidata in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497593/?captions=ita&quality=12&learn=on){transcript=true}
 
 La configurazione guidata richiede un client API Akamai EdgeGrid nel tuo account Akamai, con accesso **Property Manager (PAPI) - READ-WRITE** al gruppo e al contratto della proprietà di destinazione, nonché l’autorizzazione ad attivare le versioni delle proprietà negli ambienti Akamai di staging e produzione. Adobe Brand Visibility utilizza queste credenziali solo per la configurazione e non le memorizza.
 

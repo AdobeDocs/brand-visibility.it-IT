@@ -57,7 +57,7 @@ Esistono due modi per configurare CloudFront per l’ottimizzazione nella rete e
 
 ## Opzione 1: configurazione guidata in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502239/?captions=ita&quality=12&learn=on){transcript=true}
 
 1. Apri **Configurazione CDN** per l’URL che desideri configurare.
 2. In **Implementa le ottimizzazioni negli agenti IA**, se necessario seleziona **Abilita**.
