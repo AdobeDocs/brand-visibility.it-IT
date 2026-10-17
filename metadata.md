@@ -9,7 +9,7 @@ type: Documentation
 description: Visibilità dei brand la documentazione.
 mini-toc-levels: 2
 feature-set: LLM Optimizer
-git-repo: https://github.com/AdobeDocs/brand-visibility.it-IT
+git-repo: https://github.com/AdobeDocs/brand-visibility.en
 index: true
 recommendations: noDisplay
 source-git-commit: b5b71bffaa355d7e90d640cabf3bec49455aa00e
