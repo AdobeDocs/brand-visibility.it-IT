@@ -27,28 +27,28 @@ topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
 source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '3369'
-ht-degree: 95%
+ht-degree: 100%
 ---
 
 # Note sulla versione
 
 Adobe Brand Visibility viene aggiornato regolarmente con nuove funzioni, miglioramenti e correzioni di bug. Rivedi le note sulla versione di seguito per scoprire cosa è stato modificato in ciascuna versione.
 
-## 2026-10-09
+## 09.10.2026
 
 **Novità:**
 
 * **Affermazioni sul brand**
-  * **Cerca in tutte le attestazioni** - In Brand Claims, cerca il testo della richiesta di rimborso dall&#39;elenco Tutte le attestazioni, mantenendo sincronizzati i conteggi, i filtri e l&#39;impaginazione, in modo da poter passare direttamente a una richiesta di rimborso specifica.
+  * **Cerca in Tutte le affermazioni**: in Affermazioni sul brand, cerca il testo dell’affermazione dall’elenco Tutte le affermazioni, mantenendo sincronizzati conteggi, filtri e paginazione, per passare direttamente a un’affermazione specifica.
 * **Visibilità IA**
-  * **Scegli i prompt prima del tracciamento** - Quando tieni traccia di un argomento in AI Visibility, ora puoi scegliere i singoli prompt da aggiungere invece di aggiungere automaticamente ogni prompt, in modo che il tracciamento copra solo i prompt desiderati.
+  * **Scegli i prompt prima del tracciamento**: quando tieni traccia di un argomento in visibilità IA, ora puoi scegliere i singoli prompt da aggiungere invece di aggiungere automaticamente ogni prompt, in modo che il tracciamento copra solo i prompt desiderati.
 * **Strategia dei prompt**
-  * **Azioni suggerimento più sicure** - Le schede Suggerimenti Strategia immediata, Traccia tutto ora vengono visualizzate prima di Ignora, quindi è meno probabile che un suggerimento venga ignorato per errore.
+  * **Azioni suggerimento più sicure**: le schede di suggerimento Strategia dei prompt, Traccia tutto ora vengono visualizzate prima di Ignora, quindi è meno probabile che un suggerimento venga ignorato per errore.
 * **Libreria di prompt**
-  * **Avanzamento in background più chiaro** - Richiedi importazioni, scritture ed eliminazioni ora mostrano uno stato più affidabile mentre il lavoro continua in background, in modo da poter stabilire se le modifiche sono ancora in elaborazione o completate.
-  * **Eliminazione più sicura** - La conferma dell&#39;eliminazione ora avvisa che i dati storici verranno rimossi definitivamente e una scheda di feedback riprogettata consente di spiegare facoltativamente il motivo dell&#39;eliminazione, in modo da sapere cosa si sta rinunciando prima di confermare
+  * **Avanzamento in background più chiaro**: prompt, importazioni, scritture ed eliminazioni ora mostrano uno stato più affidabile mentre il lavoro continua in background, in modo da poter stabilire se le modifiche sono ancora in elaborazione o completate.
+  * **Eliminazione dei prompt più sicura**: la conferma dell’eliminazione ora avvisa che i dati storici verranno rimossi definitivamente e una scheda di feedback riprogettata consente di spiegare facoltativamente il motivo dell’eliminazione, in modo da sapere a cosa si sta rinunciando prima di confermare
 
 
 ## 03.10.2026
