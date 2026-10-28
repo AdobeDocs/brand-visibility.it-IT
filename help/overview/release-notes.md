@@ -27,30 +27,30 @@ topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
 source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '3516'
-ht-degree: 96%
+ht-degree: 100%
 ---
 
 # Note sulla versione
 
 Adobe Brand Visibility viene aggiornato regolarmente con nuove funzioni, miglioramenti e correzioni di bug. Rivedi le note sulla versione di seguito per scoprire cosa è stato modificato in ciascuna versione.
 
-## 2026-10-23
+## 23.10.2026
 
 **Novità:**
 
 * **Libreria di prompt**
-  * **Tag personalizzati per i clienti paganti** - I tag personalizzati nella libreria dei prompt sono ora disponibili per tutti i clienti Adobe Brand Visibility paganti, pertanto puoi assegnare tag ai prompt per organizzare librerie di prompt di grandi dimensioni in base alla tua tassonomia.
+  * **Tag personalizzati per i clienti a pagamento:** i tag personalizzati nella Libreria di prompt sono ora disponibili per tutti i clienti a pagamento di Adobe Brand Visibility, pertanto puoi assegnare tag per organizzare librerie di prompt di grandi dimensioni in base alla tua tassonomia.
 * **Opportunità e area di lavoro opportunità**
-  * **Notifiche di completamento dell&#39;esperimento** - In Opportunity Workspace, ricevi una notifica al completamento di un esperimento, con un collegamento diretto ai risultati, in modo da non dover continuare il controllo.
+  * **Notifiche di completamento dell’esperimento:** nell’area di lavoro opportunità, ora ricevi una notifica al completamento di un esperimento, con un collegamento diretto ai relativi risultati, in modo da non dover eseguire di nuovo il controllo.
 
 ## Correzioni di bug
 
-* Sono state corrette le gerarchie di tag nidificate nei file CSV della libreria Prompt che venivano danneggiate dalla codifica del foglio di calcolo.
-* È stato corretto l’URL Inspector con un marchio errato per le richieste provenienti da siti regionali che condividono un nome host.
-* Sono state corrette le opportunità di riepilogo che mostravano un filtraggio e conteggi di URL ad alto potenziale non corretti ed è stato rimosso il limite di visualizzazione nell’elenco. I limiti di distribuzione e rollback ora contano URL univoci.
-* Sono stati corretti i suggerimenti di rollback in Opportunity Workspace che riportavano erroneamente allo stato Fisso.
+* È stato risolto il problema delle gerarchie di tag nidificate nei file CSV della Libreria di prompt che venivano danneggiate dalla codifica del foglio di calcolo.
+* È stato risolto il problema relativo a Inspector URL che utilizzava un brand errato per le richieste da siti locali che condividono un nome host.
+* È stato corretto il problema relativo alle opportunità di riepilogazione che mostravano filtri e conteggi errati degli URL ad alto potenziale ed è stato rimosso il limite di visualizzazione nell’elenco. I limiti di implementazione e rollback ora contano URL univoci.
+* È stato risolto il problema relativo ai suggerimenti di rollback nell’area di lavoro opportunità che restituivano erroneamente lo stato Risolto.
 * Diverse correzioni relative alla localizzazione.
 
 
