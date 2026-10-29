@@ -1,10 +1,10 @@
 ---
 title: Gestione dei brand
 description: Scopri come utilizzare Gestione dei brand per creare i brand, configurare i mercati, gestire gli URL e le connessioni, e organizzare i prompt.
-source-git-commit: 298beffb28570abcd06cc760fa624826d8a6809d
+source-git-commit: ec33d042e340f9fceaaf10721fce2681b4fe09a5
 workflow-type: tm+mt
-source-wordcount: '1121'
-ht-degree: 100%
+source-wordcount: '2907'
+ht-degree: 39%
 ---
 
 # Gestione dei brand
@@ -185,6 +185,236 @@ Per creare una categoria:
 >Le categorie sono disponibili sia nella versione di prova che nelle esperienze avanzate. Nell’esperienza avanzata, gli **Argomenti** sono rinominati **Sottocategorie**. Gli argomenti esistenti vengono mantenuti e visualizzati come sottocategorie all’interno della categoria corrispondente dopo l’aggiornamento.
 
 ![Scheda Gestisci le categorie con un elenco di categorie, conteggi dei prompt e mercati](/help/dashboards/assets/brands-management-categories.png)
+
+## Gestire i tag personalizzati {#manage-custom-tags}
+
+>[!IMPORTANT]
+>
+>I tag personalizzati sono disponibili solo per i clienti Adobe Brand Visibility a pagamento.
+
+I tag personalizzati ti consentono di etichettare i prompt nella libreria dei prompt con termini personalizzati. È quindi possibile individuare, filtrare e gestire gruppi di prompt rilevanti per il team, oltre alla categoria e alla sottocategoria già disponibili in ogni prompt.
+
+Puoi creare e gestire i tag per ogni marchio in **Gestione marchi**. È possibile assegnarli ai prompt nella **Libreria dei prompt** o durante il monitoraggio dei nuovi prompt da **Panoramica visibilità**, **Ricerca dei prompt** e **Confronto tra mercati**.
+
+### Cosa sono i tag personalizzati? {#what-are-custom-tags}
+
+Un tag personalizzato è un’etichetta che definisci e alleghi ai prompt. Ogni prompt può contenere più tag e lo stesso tag può essere utilizzato in più prompt.
+
+I tag possono avere due livelli:
+
+* **Tag**: etichetta di livello superiore, ad esempio Linea di prodotti.
+* **Sottotag**: etichetta nidificata sotto un tag, ad esempio Linea di prodotti › Espresso e Linea di prodotti › Birra fredda.
+
+I tag appartengono a un brand. Quando crei un tag, scegli i mercati del brand (paese e lingua) in cui è disponibile.
+
+#### Tag personalizzati confrontati con le categorie {#custom-tags-compared-with-categories}
+
+Di seguito è riportato un breve confronto tra categorie e tag personalizzati:
+
+|  | Categoria e sottocategoria | Tag personalizzati |
+|---|---|---|
+| **Scopo** | Raggruppare le richieste in base a un&#39;area comune di interesse. | Etichettare i prompt in base alle dimensioni necessarie per il team. |
+| **Obbligatorio** | Ogni prompt ha una categoria. La sottocategoria è facoltativa. | Facoltativo. |
+| **Quanti per prompt** | Una categoria e al massimo una sottocategoria. | Diversi tag per prompt. |
+| **Dove gestirli** | Scheda **Categorie** in Gestione marchi. | Scheda **Tag** in Gestione marchi. |
+
+Utilizza i tag personalizzati per:
+
+* I prompt del gruppo si adattano al vostro team (indipendentemente dalla loro categoria).
+* Filtrare la libreria dei prompt in base ai prompt che appartengono a un gruppo specifico.
+* Applicare o rimuovere un&#39;etichetta in più prompt contemporaneamente.
+* Mantieni i termini della tua organizzazione quando importi o esporti le richieste come CSV.
+* Etichettare i nuovi prompt mentre li si tiene traccia, in modo che siano organizzati dall&#39;inizio.
+
+### Funzionamento dei tag personalizzati {#how-custom-tags-work}
+
+* Un amministratore crea i tag e i tag secondari per un marchio in **Gestione marchi**.
+* Gli utenti assegnano tag ai prompt nella **Libreria dei prompt**: un prompt alla volta, in modalità collettiva o tramite importazione CSV.
+* Quando tieni traccia dei nuovi prompt da **Panoramica visibilità**, **Ricerca prompt** o **Confronto mercati**, puoi aggiungere tag nella stessa finestra di dialogo.
+* Nella libreria dei prompt, la colonna **Tag** mostra i tag di ogni prompt e il filtro **Tag** limita l&#39;elenco ai prompt con i tag scelti.
+
+Quando si lavora con tag personalizzati, tieni presente quanto segue:
+
+* Per creare, modificare o eliminare i tag, vai a **Configurazione** > **Gestione marchi**, apri un marchio e seleziona la scheda **Tag**.
+* Per assegnare i tag ai prompt e filtrare per tag, passare a **Gestione prompt** > **Libreria prompt**.
+
+È necessaria l’autorizzazione per modificare la configurazione del brand per gestire i tag o modificare i tag nelle richieste. Gli utenti senza autorizzazione possono visualizzare i tag ma non possono modificarli.
+
+### Gestione dei tag in Gestione marchi {#manage-tags-in-brands-management}
+
+Nella scheda **Tag** sono elencati tutti i tag del brand. Per ogni tag, la tabella mostra quanto segue:
+
+* **Nome**: il nome del tag. Espandi un tag per visualizzarne i tag secondari.
+* **Prompts**: il numero di prompt che utilizzano il tag. Per un tag con tag secondari, questo include i prompt con tag secondari.
+* **Mercati**: i mercati in cui il tag è disponibile.
+* **Azioni**: modifica o elimina il tag.
+
+Utilizza il campo di ricerca sopra la tabella per trovare un tag per nome.
+
+![Scheda Tag in Gestione marchi in cui sono elencati tag e tag secondari con conteggi dei prompt, mercati e azioni di modifica ed eliminazione](/help/dashboards/assets/brands-management-tags-tab.png)
+
+#### Creare un tag {#create-a-tag}
+
+Per creare un tag:
+
+1. Vai a **Configurazione** > **Gestione marchi**.
+1. Seleziona l’icona Modifica sul brand.
+1. Selezionare la scheda **Tag**.
+1. Seleziona **Aggiungi tag**.
+1. In **Name**, immettere il nome del tag.
+1. In **Mercati**, seleziona i mercati in cui il tag deve essere disponibile. **Tutti i mercati** è selezionato per impostazione predefinita.
+1. Lascia **Tag principale** impostato su **Nessuno (tag di primo livello)**.
+1. Seleziona **Salva**.
+
+![Finestra di dialogo Aggiungi tag con il nome Linea di prodotti, tutti i mercati selezionati e nessun tag principale](/help/dashboards/assets/brands-management-tags-add-tag.png)
+
+#### Creare un tag secondario {#create-a-sub-tag}
+
+Segui i passaggi per creare un tag e in **Tag principale** seleziona il tag a cui appartiene il nuovo tag secondario.
+
+![Finestra di dialogo Aggiungi tag con il nome Espresso e la linea di prodotti selezionata come tag principale](/help/dashboards/assets/brands-management-tags-add-sub-tag.png)
+
+#### Regole per il nome del tag {#tag-name-rules}
+
+Quando aggiungi un nome di tag, tieni presente le seguenti regole:
+
+* Un nome può contenere fino a 100 caratteri.
+* I nomi possono contenere lettere, numeri, spazi e i seguenti caratteri: `. & - $ + ' # , ?`
+* Qualsiasi altro carattere viene sostituito da uno spazio. Se il nome viene modificato, nella finestra di dialogo verrà illustrato come verrà salvato, ad esempio `Will be saved as "Espresso Ristretto"`.
+* Alcuni nomi sono riservati per le etichette di prompt incorporate e non possono essere utilizzati: categoria, tag, intento, origine, tipo e origine.
+
+#### Modificare un tag {#edit-a-tag}
+
+Per modificare un tag:
+
+1. Nella scheda **Tag**, seleziona l&#39;icona di modifica accanto al tag.
+1. Modifica il **Nome**, **Mercati** o il **Tag principale**.
+1. Seleziona **Salva**.
+
+È possibile spostare un tag secondario in un tag padre diverso o impostarlo come tag di livello principale selezionando **Nessuno (tag di livello principale)**. Un tag con tag secondari non può essere spostato con un altro tag.
+
+Quando rinominate un tag, i prompt che lo utilizzano mantengono il tag e mostrano il nuovo nome.
+
+>[!IMPORTANT]
+>
+>Se si cancella un mercato in **Mercati**, il tag e i relativi tag secondari verranno eliminati definitivamente in tale mercato. I prompt in tale mercato perdono il tag. Adobe Brand Visibility chiederà conferma prima di eliminare il mercato.
+
+![Finestra di dialogo Modifica tag con un nome che verrà salvato con una barra sostituita da uno spazio](/help/dashboards/assets/brands-management-tags-edit-tag.png)
+
+#### Eliminare un tag {#delete-a-tag}
+
+Per eliminare un tag:
+
+1. Nella scheda **Tag**, seleziona l&#39;icona Elimina accanto al tag.
+1. Rivedi il messaggio di conferma. Elenca i mercati da cui viene eliminato il tag, eventuali tag secondari eliminati insieme a esso e il numero di prompt che lo utilizzano.
+1. Seleziona **Elimina**.
+
+Se si elimina un tag, questo viene rimosso da tutti i prompt che lo utilizzano. Le richieste stesse non vengono eliminate e conservano gli altri tag. Quando si elimina un tag, vengono eliminati anche tutti i relativi tag secondari.
+
+![Finestra di dialogo di conferma dell&#39;eliminazione del tag in cui sono elencati il mercato e il numero di prompt che utilizzano il tag](/help/dashboards/assets/brands-management-tags-delete-tag.png)
+
+### Assegna tag nella libreria dei prompt {#assign-tags-in-the-prompt-library}
+
+Per assegnare i tag nella Prompt Library, vai a **Gestione prompt** > **Prompt Library** e seleziona il marchio e il mercato. La colonna **Tag** mostra i tag in ogni prompt. Quando un prompt contiene più tag della colonna, selezionare **+ more** per visualizzarli tutti.
+
+![Richiedi libreria con una colonna Tag, un filtro Tag e i pulsanti Assegna tag e Rimuovi tag](/help/dashboards/assets/brands-management-tags-prompt-library.png)
+
+#### Aggiungi tag a un prompt {#add-tags-to-one-prompt}
+
+Per aggiungere tag a un prompt specifico:
+
+1. Nella riga del prompt, selezionare **Modifica**.
+1. In **Tag**, cercare un tag e selezionarlo. Ripeti l’operazione per aggiungere altri tag.
+1. Per rimuovere un tag, selezionare **x** sull&#39;etichetta.
+1. Seleziona **Salva**.
+
+È inoltre possibile aggiungere tag quando si crea un prompt con **Aggiungi prompt**.
+
+![Finestra di dialogo per la richiesta di modifica con il campo Tag e due tag selezionati](/help/dashboards/assets/brands-management-tags-edit-prompt.png)
+
+#### Creare un tag durante la modifica di un prompt {#create-a-tag-while-you-edit-a-prompt}
+
+Se il tag necessario non esiste ancora, puoi crearlo senza uscire dalla finestra di dialogo:
+
+1. In **Tag**, selezionare **Crea tag**.
+1. Nel pannello **Nuovo tag**, immetti un **Nome** e, per un tag secondario, scegli un **Tag principale**.
+1. Seleziona **Crea tag**. Il nuovo tag viene aggiunto al prompt.
+
+Un tag creato in questo modo è disponibile nel mercato corrente. Per renderlo disponibile in altri mercati, modificalo in **Gestione marchi**.
+
+![Finestra di dialogo per la richiesta di modifica con il pannello Nuovo tag aperto](/help/dashboards/assets/brands-management-tags-create-tag-inline.png)
+
+#### Aggiunta o rimozione di tag in molti prompt {#add-or-remove-tags-on-many-prompts}
+
+Utilizza **Assegna tag** e **Rimuovi tag** per modificare i tag in molti prompt in un unico passaggio.
+
+1. Scegliere i prompt:
+   * Per modificare prompt specifici, selezionare le relative caselle di controllo. I pulsanti mostrano il numero di prompt selezionati, ad esempio **Assegna tag (4)**.
+   * Per modificare ogni prompt nella visualizzazione corrente, non selezionare alcuna casella di controllo. La modifica si applica a tutti i prompt che corrispondono alla ricerca e ai filtri correnti.
+1. Selezionare **Assegna tag** o **Rimuovi tag**.
+1. La finestra di dialogo conferma il numero di prompt a cui si applica la modifica. Seleziona i tag da aggiungere o rimuovere.
+1. Seleziona **Assegna** o **Rimuovi**.
+
+Al termine dell’aggiornamento, nella finestra di dialogo viene visualizzato il numero di prompt aggiornati, non modificati o non riusciti, con l’indicazione del motivo. Se l&#39;intero aggiornamento non riesce, selezionare **Riprova**.
+
+![Finestra di dialogo Assegna tag con un tag selezionato per 4 prompt](/help/dashboards/assets/brands-management-tags-assign-tags.png)
+
+![Finestra di dialogo Tag aggiornati che mostra il numero di prompt aggiornati, invariati e non riusciti](/help/dashboards/assets/brands-management-tags-assign-tags-result.png)
+
+#### Filtra i prompt per tag {#filter-prompts-by-tag}
+
+Per filtrare i prompt per tag:
+
+1. Nella libreria dei prompt aprire il filtro **Tag**.
+1. Seleziona uno o più tag.
+
+L&#39;elenco mostra i prompt con **qualsiasi** dei tag selezionati. Quando si seleziona un tag contenente tag secondari, l&#39;elenco include anche i prompt contrassegnati con tali tag secondari. Per rimuovere un tag dal filtro, selezionare **x** sull&#39;etichetta corrispondente.
+
+#### Importare ed esportare tag con CSV {#import-and-export-tags-with-csv}
+
+* **Esporta CSV** include una colonna **tag** con i tag di ogni prompt.
+* **Importa CSV** legge una colonna **tag** facoltativa. Le altre colonne sono **prompt** e **category** (obbligatorio) e **subcategory** (facoltativo).
+
+Nella colonna **tag**:
+
+* Separare i tag con un punto e virgola (`;`).
+* Scrivere un tag secondario come `Tag > Sub-tag`.
+
+Esempio: `Product line > Espresso; Campaign > Holiday 2026`
+
+Se un tag nel file non esiste ancora, verrà creato durante l’importazione.
+
+### Assegna tag quando tieni traccia dei prompt {#assign-tags-when-you-track-prompts}
+
+Quando tieni traccia di un argomento da **Panoramica visibilità**, **Ricerca richiesta** o **Confronto mercato**, puoi assegnare i tag ai nuovi prompt nello stesso passaggio. Non è più necessario aprire la libreria di richieste in seguito per assegnare loro i tag.
+
+1. Apri **Panoramica visibilità**, **Ricerca richiesta** o **Confronto mercato**.
+1. In un argomento o in una riga di prompt, selezionare **Traccia**.
+
+   ![Tabella degli argomenti di confronto del mercato con un pulsante Track su ogni riga](/help/dashboards/assets/brands-management-tags-market-comparison-track.png)
+
+1. Nella finestra di dialogo, seleziona le richieste da aggiungere, quindi scegli il **Marchio**, **Mercato**, **Lingua** e **Categoria**. Il campo **Tag** viene visualizzato dopo aver scelto il marchio e il mercato.
+1. In **Tag** selezionare uno o più tag. Puoi anche selezionare **Crea tag** per creare un nuovo tag.
+1. Seleziona **Aggiungi prompt**.
+
+![Aggiungi argomento alla finestra di dialogo di configurazione con il campo Tag e un tag selezionato](/help/dashboards/assets/brands-management-tags-track-dialog.png)
+
+Considera questi punti:
+
+* I tag selezionati vengono applicati a **tutti** i prompt aggiunti in quel passaggio. Per assegnare ai prompt tag diversi, tenerli traccia separatamente o modificarne i tag in un secondo momento nella libreria dei prompt.
+* I tag sono specifici per un marchio e un mercato. Se modifichi il brand o il mercato nella finestra di dialogo, i tag selezionati vengono cancellati.
+* Se un prompt tracciato è già presente nella libreria dei prompt, i relativi tag vengono sostituiti con i tag selezionati nella finestra di dialogo. Se non selezioni alcun tag, i tag personalizzati esistenti vengono rimossi.
+
+### Limiti tag personalizzati {#custom-tag-limits}
+
+| Limite | Valore |
+|---|---|
+| Lunghezza nome tag | 100 caratteri |
+| Livelli di tag | Tag e un livello di tag secondario |
+| Tag per prompt | 50, incluse la categoria e la sottocategoria del prompt |
+| Tag in un filtro della libreria dei prompt | 50 |
+
+Per ulteriori informazioni sulla libreria dei prompt, vedere [Libreria dei prompt](/help/dashboards/prompt-management.md#prompt-library).
 
 ## Tenere traccia di altri brand {#track-other-brands}
 
