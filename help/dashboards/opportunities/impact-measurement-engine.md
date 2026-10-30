@@ -19,7 +19,7 @@ Per i tipi di opportunità supportati, ad esempio **Recupera Visibilità dei con
 1. Confronta i risultati prima e dopo l’ottimizzazione.
 1. Genera un’analisi di impatto nell’area di lavoro Opportunità.
 
-Questo flusso di lavoro offre un’esperienza di ottimizzazione end-to-end, dalla fase del consiglio a quella dell’impatto quantificabile, con il minimo sforzo manuale. [Visualizza la procedura dettagliata della demo](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
+Questo flusso di lavoro offre un’esperienza di ottimizzazione end-to-end, dalla fase del consiglio a quella dell’impatto quantificabile, con il minimo sforzo manuale. [Visualizza la procedura dettagliata della demo](https://experienceleague.adobe.com/it/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
 
 ![Scheda Strategia nell’area di lavoro Opportunità dei risultati chiave e del processo di ottimizzazione di una strategia Recupera visibilità dei contenuti completata](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
 
