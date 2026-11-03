@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: ba8633ee723c87e2a36d0f6e25f9ff47fc425353
 workflow-type: tm+mt
-source-wordcount: '1234'
-ht-degree: 100%
+source-wordcount: '1366'
+ht-degree: 83%
 ---
 
 # Avvio rapido
@@ -52,14 +52,48 @@ Il processo di onboarding inizia con l’onboarding del dominio e del nome del t
 
 ### Consentire a Adobe Brand Visibility di accedere alle pagine pubbliche
 
-Per fornire contenuti accurati e consigli tecnici, Adobe Brand Visibility richiede l’accesso alle tue pagine pubbliche. Puoi consentirne l’accesso tramite un crawler interno sicuro, l’agente utente Spacecat/1.0.
+Per fornire contenuti accurati e consigli tecnici, Adobe Brand Visibility richiede l’accesso alle tue pagine pubbliche. Ciò si ottiene tramite un crawler interno sicuro (agente utente Spacecat/1.0) e il servizio di IA per la gestione dei contenuti.
 
-Requisiti di configurazione:
+Il servizio di IA per la gestione dei contenuti analizza i contenuti disponibili pubblicamente per creare una knowledge base che potenzi funzionalità quali le opportunità di domande frequenti, il fact-checking delle dichiarazioni dei marchi e i consigli sui contenuti.
 
-* Aggiungi l’agente utente Spacecat/1.0 all’elenco Consentiti del file robots.txt del tuo sito o nelle regole di gestione del traffico da bot.
-* Assicurati che le pagine non siano bloccate a livello di dominio o CDN. Le pagine bloccate non possono essere indicizzate, pertanto non è possibile generare attività di ottimizzazione e insight per esse.
+#### Requisiti di configurazione
 
-Se la visibilità dei contenuti ha un punteggio basso nella dashboard, verifica che il crawler abbia accesso ai tuoi domini. L’accesso limitato è infatti una delle cause più comuni per un’indicizzazione incompleta.
+* Aggiungi l&#39;agente utente `Spacecat/1.0` al elenco Consentiti di gestione del traffico da bot o nel file robots.txt del tuo sito.
+* Inserire nell&#39;elenco Consentiti gli indirizzi IP e gli intervalli CIDR elencati di seguito nella configurazione della rete CDN, del firewall o della gestione del traffico da bot per consentire ai servizi Adobe Brand Visibility di accedere alle pagine pubbliche.
+* Assicurati che le pagine pubbliche non siano bloccate a livello di dominio o CDN. Un accesso limitato può impedire a Adobe Brand Visibility di analizzare i contenuti e generare informazioni approfondite e consigli sull’ottimizzazione.
+
+#### Indirizzi IP da
+
+Per garantire che Adobe Brand Visibility possa accedere ai contenuti rivolti al pubblico, inserisce nell&#39;elenco Consentiti i seguenti indirizzi IP e intervalli di CIDR:
+
+* `20.14.237.169`
+* `20.14.237.68`
+* `20.14.237.145`
+* `20.14.237.180`
+* `52.138.118.227`
+* `4.152.82.80/28`
+* `4.153.64.32/28`
+* `4.152.81.16/28`
+* `4.152.81.32/28`
+* `4.152.81.48/28`
+* `4.152.81.64/28`
+* `4.152.81.80/28`
+* `4.152.81.96/28`
+* `4.152.81.112/28`
+* `4.152.81.128/28`
+* `4.152.81.144/28`
+* `4.152.81.160/28`
+* `4.152.81.176/28`
+* `4.152.81.192/28`
+* `4.152.81.208/28`
+* `4.152.81.224/28`
+* `4.152.81.240/28`
+
+#### Risoluzione dei problemi di accesso
+
+Se la visibilità dei contenuti appare in basso nel dashboard o mancano i consigli previsti, verifica che Adobe Brand Visibility abbia accesso alle pagine pubbliche.L’accesso limitato è una causa comune dell’indicizzazione incompleta e può influenzare funzionalità come le opportunità di domande frequenti, la verifica dei fatti delle dichiarazioni dei marchi e i consigli sui contenuti.
+
+Inoltre, assicurati che l&#39;agente utente `Spacecat/1.0` e gli indirizzi IP elencati sopra siano consentiti dalle configurazioni di controllo di accesso applicabili del tuo sito.
 
 ## Passaggio 1: onboarding di dominio e nome del brand {#step-1-onboard-your-domain}
 
