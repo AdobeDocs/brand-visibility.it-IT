@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 84fb5f9c8c30ef1d8f781350e8891b17b62c46bf
+source-git-commit: ba8633ee723c87e2a36d0f6e25f9ff47fc425353
 workflow-type: tm+mt
-source-wordcount: '1365'
+source-wordcount: '1366'
 ht-degree: 83%
 ---
 
@@ -91,11 +91,9 @@ Per garantire che Adobe Brand Visibility possa accedere ai contenuti rivolti al 
 
 #### Risoluzione dei problemi di accesso
 
-Se la visibilità dei contenuti appare in basso nel dashboard o mancano i consigli previsti, verifica che Adobe Brand Visibility abbia accesso alle pagine pubbliche.
+Se la visibilità dei contenuti appare in basso nel dashboard o mancano i consigli previsti, verifica che Adobe Brand Visibility abbia accesso alle pagine pubbliche.L’accesso limitato è una causa comune dell’indicizzazione incompleta e può influenzare funzionalità come le opportunità di domande frequenti, la verifica dei fatti delle dichiarazioni dei marchi e i consigli sui contenuti.
 
-L’accesso limitato è una causa comune dell’indicizzazione incompleta e può influenzare funzionalità come le opportunità di domande frequenti, la verifica dei fatti delle dichiarazioni dei marchi e i consigli sui contenuti.
-
-Verificare che l&#39;agente utente `Spacecat/1.0` e gli indirizzi IP elencati sopra siano consentiti dalle configurazioni di controllo di accesso applicabili del sito.
+Inoltre, assicurati che l&#39;agente utente `Spacecat/1.0` e gli indirizzi IP elencati sopra siano consentiti dalle configurazioni di controllo di accesso applicabili del tuo sito.
 
 ## Passaggio 1: onboarding di dominio e nome del brand {#step-1-onboard-your-domain}
 
