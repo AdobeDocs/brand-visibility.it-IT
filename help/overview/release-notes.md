@@ -26,15 +26,37 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
-workflow-type: ht
-source-wordcount: '3516'
-ht-degree: 100%
+source-git-commit: fa5546de3f373966eb0ec4086c2abaa2637b4974
+workflow-type: tm+mt
+source-wordcount: '3779'
+ht-degree: 93%
 ---
 
 # Note sulla versione
 
 Adobe Brand Visibility viene aggiornato regolarmente con nuove funzioni, miglioramenti e correzioni di bug. Rivedi le note sulla versione di seguito per scoprire cosa è stato modificato in ciascuna versione.
+
+## 2026-10-30
+
+**Novità:**
+
+* **Panoramica**
+  * Una pagina Getting Started dedicata riunisce l’avanzamento della configurazione e la libreria dei tutorial, sostituendo il banner di configurazione in Overview (Panoramica), per tenere traccia della configurazione e trovare i tutorial in un’unica posizione.
+* **Libreria di prompt**
+  * **Importazioni CSV tracciate** - Le importazioni CSV richieste vengono ora eseguite come processo in background tracciato per ogni organizzazione e le importazioni accettate in precedenza possono essere recuperate, in modo che le importazioni accettate non vadano perse a metà strada.
+  * **Categorie facoltative** - Le categorie sono ora facoltative quando si aggiungono, si modificano e si importano i prompt, pertanto è possibile aggiungere i prompt senza prima assegnarne uno.
+* **Strategia dei prompt**
+  * **Scheda Allineamento intento argomento riprogettato** - La scheda ora mostra i requisiti di dati minimi e valutazioni delle lacune più fruibili, con espansioni alle richieste dietro ogni risultato, in modo da poter vedere il motivo per cui un argomento classifica le prestazioni e cosa aggiungere.
+* **Opportunità Workspace**
+  * **Generazione rapporti estesi sugli esperimenti** - I rapporti sugli esperimenti ora mostrano lo stato di avanzamento per le estensioni di misurazione automatica, con rapporti selezionabili, risultati specifici per finestra ed esportazione PDF.
+  * **CSV delle richieste migliorate** - È ora possibile scaricare tutte le richieste migliorate come CSV dai rapporti sulle prestazioni, in modo da poterle rivedere o riutilizzare al di fuori dell&#39;app.
+  * **Misurazione dell&#39;impatto per sommario e riepiloghi** - Nel Workspace delle opportunità, il motore di misurazione dell&#39;impatto misura ora le ottimizzazioni del sommario e dei riepiloghi, tenendo traccia delle modifiche della frequenza di citazione dopo la distribuzione, in modo da poter vedere se tali ottimizzazioni stanno migliorando la visibilità AI.
+
+## Correzioni di bug
+
+* Visibilità AI fissa visualizzata come percentuale o quota dei punteggi di altri modelli; ora viene visualizzata come punteggio da 0 a 100 con modifiche in punti.
+* È stato corretto un arresto anomalo durante la creazione di un tag in Aggiungi prompt nella libreria dei prompt.
+* Diverse correzioni relative alla localizzazione.
 
 ## 23.10.2026
 
