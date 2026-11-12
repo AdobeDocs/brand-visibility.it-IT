@@ -19,19 +19,19 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 61c004b4f63f393b2946294d218d9fca5f7979bd
+source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
 workflow-type: tm+mt
-source-wordcount: '1604'
+source-wordcount: '1630'
 ht-degree: 0%
 ---
 
 # Tag H1 e Meta
 
-## Perché i tag H1 e meta sono importanti
+L’intestazione H1, il titolo della pagina e la metadescrizione sono tra le prime cose che i motori di ricerca leggono per capire di cosa si tratta una pagina. I tag chiari e mirati consentono di classificare le pagine in base alle ricerche rilevanti e di ottenere più clic dai risultati della ricerca. Le classificazioni possono anche avere importanza per le risposte AI: per alcuni prompt, i motori di risposta AI eseguono le proprie ricerche web per trovare le origini, in modo che le pagine che si classificano bene per tali ricerche siano più facili da trovare. Quando questi tag sono mancanti o troppo lunghi e vaghi, anche le pagine di valore possono essere trascurate. I tag H1 e Meta individuano le pagine che presentano il maggior numero di margini di miglioramento e suggeriscono riscritture per i tag. Supporta sia SEO (classificazione nella ricerca tradizionale) che GEO (ottimizzazione dei motori generativi: scoperti dai motori di risposta AI durante la ricerca sul web).
 
-L’intestazione H1, il titolo della pagina e la metadescrizione sono tra le prime cose che i motori di ricerca leggono per capire di cosa si tratta una pagina. I tag chiari e mirati consentono di classificare le pagine in base alle ricerche rilevanti e di ottenere più clic dai risultati della ricerca. Le classificazioni possono anche avere importanza per le risposte AI: per alcuni prompt, i motori di risposta AI eseguono le proprie ricerche web per trovare le origini, in modo che le pagine che si classificano bene per tali ricerche siano più facili da trovare. Quando questi tag non sono presenti, è possibile ignorare le pagine troppo lunghe o vaghe, anche quelle importanti. H1 &amp; Meta Tags individua le pagine con più spazio per migliorare e suggerisce una riscrittura di tutti e tre i tag. Supporta sia SEO (classificazione nella ricerca tradizionale) che GEO (generative engine optimization: reperibile dai motori di risposta AI durante la ricerca sul web).
-
-Questa opportunità è attualmente in versione beta. In ABV viene visualizzato come **[beta] Optimize H1 &amp; Metatags**.
+>[!NOTE]
+>
+>Questa opportunità è attualmente in versione beta. In Adobe Brand Visibility viene visualizzato come **[Beta] Optimize H1 &amp; Metatags**.
 
 ## Requisiti per l’utilizzo dei tag H1 e Meta
 
@@ -40,21 +40,21 @@ I tag H1 e Meta sono attualmente disponibili per i clienti che soddisfano **entr
 - **Dimensione sito Web:** Il sito Web contiene meno di 10.000 pagine.
 - **Tipo di azienda:** La tua azienda non è un&#39;azienda di e-commerce.
 
-## Su quali pagine ci concentriamo
+## Quali sono le pagine principali
 
-ABV classifica le pagine del sito in base all’intento di ricerca: conversione, commerciale (confronto e valutazione) e informativa. I tag H1 e Meta coprono tutti e tre e sono personalizzati per riscrivere ciascuno secondo le intenzioni della pagina. Le pagine di navigazione e i tipi di pagina esclusi, come le pagine di utilità, non sono inclusi.
+Adobe Brand Visibility classifica le pagine del sito in base all’intento di ricerca: conversione, commerciale (confronto e valutazione) e informativa. I tag H1 e Meta coprono tutti e tre e sono personalizzati in base alle finalità della pagina. Le pagine di navigazione e i tipi di pagina esclusi (come le pagine di utilità) non sono inclusi.
 
-## Come scegliere le pagine da ottimizzare
+## Come vengono selezionate le pagine per l’ottimizzazione
 
-1. **Associa ogni pagina a un cluster di parole chiave.** ABV raggruppa le pagine in cluster di argomenti in base alle ricerche da esse eseguite, utilizzando i dati di ricerca di Semrush. Il cluster fornisce la parola chiave primaria della pagina. I nomi dei marchi (tuoi o dei tuoi concorrenti) vengono esclusi. Una pagina che non appartiene a un cluster rilevante viene ignorata anziché ricevere una parola chiave.
+1. **Associa ogni pagina a un cluster di parole chiave.** Adobe Brand Visibility raggruppa le pagine in cluster di argomenti in base alle ricerche che eseguono, utilizzando i dati di ricerca di Semrush. Il cluster fornisce la parola chiave primaria della pagina. I nomi dei marchi (tuoi o di quelli dei tuoi concorrenti) vengono filtrati. Una pagina che non appartiene a un cluster rilevante viene ignorata anziché ricevere una parola chiave.
 2. **Scegliere la pagina migliore per parola chiave.** Quando diverse pagine sono indirizzate allo stesso cluster, viene ottimizzato solo il candidato più forte, in modo che le pagine non competano tra loro per la stessa ricerca.
-3. **Controlla la classificazione corrente.** ABV esamina le pagine che si collocano tra le posizioni 4 e 100 per la parola chiave corrispondente e le pagine che non sono ancora in classifica. Alle pagine nelle posizioni da 4 a 20 viene assegnata la priorità, in quanto piccoli miglioramenti consentono di spostare una pagina nella prima pagina dei risultati o in una pagina successiva. Le pagine che non sono ancora in classifica sono incluse con priorità inferiore. Le pagine già nei primi 3 vengono lasciate sole.
-4. **Conferma che la pagina possa essere indicizzata.** Prima che venga generato qualsiasi suggerimento, ABV conferma il caricamento della pagina, non viene contrassegnato come noindex, non viene bloccato da robots.txt e non viene reindirizzato a un altro sito. Una riscrittura non può aiutare una pagina che i motori di ricerca e i motori di risposta AI non possono visualizzare.
+3. **Controlla la classificazione corrente.** Adobe Brand Visibility esamina le pagine che si trovano tra le posizioni 4 e 100 per la parola chiave e le pagine che non sono ancora in classifica. Alle pagine nelle posizioni da 4 a 20 viene assegnata la priorità, in quanto piccoli miglioramenti consentono di spostare una pagina nella prima pagina dei risultati o in una pagina successiva. Le pagine che non sono ancora in classifica sono incluse con priorità inferiore. Le pagine già nei primi 3 vengono lasciate sole.
+4. **Conferma che la pagina possa essere indicizzata.** Prima che venga generato qualsiasi suggerimento, Adobe Brand Visibility conferma il caricamento della pagina, non viene contrassegnata come noindex, non viene bloccata da robots.txt e non viene reindirizzata a un altro sito. Una riscrittura non può aiutare una pagina che i motori di ricerca e i motori di risposta AI non possono visualizzare.
 5. **Assegna priorità per opportunità.** Le pagine sono classificate per volume di ricerca moltiplicato per il gap tra la percentuale di click-through che la pagina potrebbe guadagnare in una posizione migliore e la percentuale di guadagno attuale. Le opportunità più importanti vengono visualizzate per prime.
 
-## Cosa controlla
+## Cosa viene verificato dopo aver selezionato una pagina per l’ottimizzazione
 
-Per ogni pagina selezionata, ABV controlla l&#39;H1, il titolo e la metadescrizione rispetto ai seguenti target:
+Per ogni pagina selezionata, Adobe Brand Visibility rivede l&#39;H1, il titolo e la metadescrizione rispetto ai seguenti target:
 
 | Tag | Lunghezza ideale | Lunghezza massima |
 |---|---|---|
@@ -80,30 +80,32 @@ Quando un tag non presenta problemi ma la riscrittura rappresenta comunque un ch
 - **Intento di ricerca:** le pagine di conversione ottengono frame commerciali che incoraggiano l&#39;azione, mentre le pagine informative rimangono informative.
 - **Tipo di pagina:** La lunghezza H1 è sintonizzata sul tipo di pagina, ad esempio più breve per una home page. I suggerimenti sono attualmente generati in inglese.
 
-## I risultati ottenuti
+## Consegna
 
 Suggerimenti su H1, titolo e meta descrizione per ogni pagina, ciascuno con una breve motivazione che spiega la modifica. Ogni suggerimento viene controllato automaticamente prima di essere visualizzato: le lunghezze devono rientrare nelle destinazioni, la parola chiave primaria deve essere presente dove previsto e i termini non supportati dalla pagina vengono contrassegnati. Un suggerimento che manca la lunghezza target ottiene un ulteriore tentativo. Se un tag non può essere migliorato in modo sicuro, viene mantenuto il valore corrente.
 
-Per ogni pagina, la tabella dei suggerimenti mostra la **pagina**, i relativi **problemi** e il relativo **traffico agente (4 settimane)**. Espandi una riga per visualizzare, per ogni tag:
+Per ogni pagina, la tabella dei suggerimenti mostra **Pagina**, **Problemi** e **Traffico agente (4 settimane)**. Espandi una riga per visualizzare, per ogni tag:
 
-- **Parola chiave primaria**, **Classificazione corrente** della pagina e relativo **Volume di ricerca**.
+- **Parola chiave primaria**, **Classificazione corrente** della pagina e **Volume di ricerca**.
 - Il **valore corrente** e il **valore suggerito**, contrassegnati **IA generati**.
 
 ## Revisione e implementazione
 
+Per ogni suggerimento è possibile:
+
 - **Modifica prima della distribuzione:** utilizza **Modifica suggerimento** per modificare eventuali valori suggeriti. Puoi anche utilizzare **Apri in AEM Editor** per visualizzare o modificare la pagina nell&#39;istanza di authoring.
-- **Distribuisci all&#39;origine:** selezionare i suggerimenti desiderati e scegliere **Distribuisci ottimizzazioni**. ABV scrive la modifica nell’origine di contenuto. In AEM as a Cloud Service, è possibile aggiornare H1, titolo e metadescrizione. In Edge Delivery Services è possibile aggiornare il titolo e la metadescrizione, ma non l’H1. Ogni modifica viene testata prima di essere applicata al sito live e i suggerimenti distribuiti vengono spostati nella scheda Fisso. Se il sito non è connesso a un’istanza di authoring AEM o a un’origine di contenuto Edge Delivery Services, la scelta Distribuisci ottimizzazioni consente di contattare Adobe per configurarlo.
+- **Distribuisci all&#39;origine:** selezionare i suggerimenti desiderati e scegliere **Distribuisci ottimizzazioni**. Adobe Brand Visibility scrive la modifica nell’origine di contenuto. In AEM as a Cloud Service, è possibile aggiornare H1, il titolo e la metadescrizione. In Edge Delivery Services è possibile aggiornare il titolo e la metadescrizione, ma non l’H1. Ogni modifica viene testata prima di essere applicata al sito live e i suggerimenti distribuiti vengono spostati nella scheda Fisso. Se il sito non è connesso a un’istanza di authoring AEM o a un’origine di contenuto Edge Delivery Services, la scelta Distribuisci ottimizzazioni consente di contattare Adobe per configurarlo.
 - **Gestisci suggerimenti:** scegli **Contrassegna come Fisso** se hai apportato tu la modifica oppure **Ignora suggerimenti** per ignorare i suggerimenti. I suggerimenti ignorati vengono mantenuti nella scheda **Suggerimenti ignorati**.
 
 ## Implementazione dell’ottimizzazione
 
-I tag H1 e Meta applicano gli aggiornamenti approvati di intestazione e metadati direttamente all’origine del contenuto. Le modifiche diventano parte del contenuto creato anziché una versione separata della pagina trasmessa al server Edge di.
+L’opportunità Tag H1 e Meta applica gli aggiornamenti approvati di intestazione e metadati direttamente all’origine di contenuto. Le modifiche diventano parte del contenuto creato anziché una versione separata della pagina trasmessa al server Edge di.
 
 L’implementazione è disponibile solo per i suggerimenti idonei sui siti con un’origine di contenuto connessa e supportata. Devi disporre delle autorizzazioni necessarie per aggiornare il contenuto interessato.
 
 | Origine contenuti | Aggiornamenti supportati |
 |---|---|
-| Adobe Experience Manager as a Cloud Service | Intestazione H1, titolo pagina e metadescrizione |
+| Adobe Experience Manager as a Cloud Service | Intestazione H1, titolo pagina e descrizione meta |
 | Edge Delivery Services con un&#39;origine Google Docs supportata | Titolo pagina e descrizione meta nel blocco Metadati della pagina. La distribuzione H1 non è supportata tramite questo flusso di lavoro basato su documenti. |
 
 1. Seleziona i suggerimenti da applicare.
@@ -111,7 +113,9 @@ L’implementazione è disponibile solo per i suggerimenti idonei sui siti con u
 3. Rivedi gli aggiornamenti selezionati nella finestra di dialogo di revisione della distribuzione.
 4. Selezionare **Distribuisci all&#39;origine** per inviare gli aggiornamenti.
 
-**Nota:** la distribuzione di un&#39;ottimizzazione aggiorna l&#39;origine del contenuto. Non pubblica automaticamente le modifiche sul sito live.
+>[!NOTE]
+>
+>La distribuzione di un’ottimizzazione aggiorna l’origine di contenuto. Non pubblica automaticamente le modifiche sul sito live.
 
 ### Revisione delle modifiche all&#39;origine
 
@@ -121,7 +125,9 @@ Per AEM as a Cloud Service, apri la pagina interessata in AEM Author e controlla
 
 Per i siti Edge Delivery Services basati su Google Docs supportati, controlla il titolo e la descrizione nel blocco Metadati del documento di origine. Genera o aggiorna l’anteprima della pagina tramite il flusso di lavoro abituale, quindi controlla i valori aggiornati prima di pubblicare.
 
-**Nota:** alcuni modelli di AEM utilizzano lo stesso campo di origine per l&#39;intestazione H1 e il titolo della pagina. Cambiare uno può anche cambiare l&#39;altro. Rivedi eventuali informazioni sui campi condivisi nel suggerimento e controlla entrambi i valori durante la revisione dell’aggiornamento.
+>[!NOTE]
+>
+>Alcuni modelli di AEM utilizzano lo stesso campo sorgente per l’intestazione H1 e il titolo della pagina. Cambiare uno può anche cambiare l&#39;altro. Rivedi eventuali informazioni sui campi condivisi nel suggerimento e controlla entrambi i valori durante la revisione dell’aggiornamento.
 
 ### Pubblicazione del contenuto aggiornato
 
