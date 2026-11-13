@@ -25,17 +25,13 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3ac176f6fb8f593a826b2bc721f8c3b0fadee327
 workflow-type: tm+mt
-source-wordcount: '779'
+source-wordcount: '744'
 ht-degree: 100%
 ---
 
 # Aggiungere riepiloghi delle trascrizioni multimediali
-
->[!NOTE]
->
-> **Accesso anticipato:** l’opportunità Aggiungi riepiloghi delle trascrizioni multimediali è disponibile in Accesso anticipato. La disponibilità, l’idoneità e le parti del flusso di lavoro possono cambiare con il progredire della funzionalità. Se hai domande sull’accesso, contatta il team Adobe Account.
 
 L’opportunità Aggiungi riepiloghi delle trascrizioni multimediali identifica le pagine in cui informazioni importanti si trovano all’interno di video o altri file multimediali senza trascrizioni o brevi riepiloghi testuali che gli agenti IA possono leggere. Introduce **riepiloghi delle trascrizioni generati dall’IA** basati sul contesto dei file multimediali e della pagina circostante. Consente di recuperare informazioni chiave sul brand che altrimenti verrebbero perse rendendo i contenuti multimediali comprensibili agli agenti IA.
 
