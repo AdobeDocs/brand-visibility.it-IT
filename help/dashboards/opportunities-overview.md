@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 0e3a16897948407a2b9c5a2a9f96b56cb5fc8c88
 workflow-type: tm+mt
-source-wordcount: '1431'
-ht-degree: 93%
+source-wordcount: '1503'
+ht-degree: 89%
 ---
 
 # Opportunità di ottimizzazione
@@ -70,6 +70,7 @@ Di seguito è riportata una tabella delle opportunità attualmente supportate:
 | [Arricchisci il catalogo prodotti (Beta)](/help/dashboards/opportunities/enrich-product-catalog.md) | Contenuto (nel sito), Adobe Commerce | Identifica i prodotti del catalogo Commerce i cui nomi o descrizioni sono troppo generici, tecnicamente densi o ambigui per consentire l’interpretazione da parte degli LLM. Mostra PDP valutati, contesto del traffico da IA agentica e arricchimenti narrativi generati dall’IA. | Rivedi e modifica i nomi e le descrizioni dei prodotti proposti, quindi implementa le ottimizzazioni per pubblicare gli aggiornamenti direttamente nel catalogo Adobe Commerce (con rollback da Suggerimenti risolti). |
 | [Arricchisci pagine dettagli prodotto](/help/dashboards/opportunities/enrich-product-detail-pages.md) | GEO tecnica, Adobe Commerce | Per le vetrine Adobe Commerce, confronta i dati completi del catalogo con quelli a cui gli agenti IA possono accedere in ciascuna pagina dei dettagli del prodotto; mette in evidenza le PDP in cui varianti, specifiche, attributi e campi catalogo correlati non sono presenti nell’HTML visibile dall’agente, con priorità per il traffico da IA agentica. | Evidenzia le informazioni del catalogo recuperabili che non sono visibili agli agenti e il motivo per cui sono importanti per l’individuazione dei prodotti basata su LLM; implementale con l’ottimizzazione nella rete edge per fornire al traffico da IA agentica un’istantanea HTML con pre-rendering completo e ottimizzata per l’IA al livello edge della rete CDN, in modo che gli agenti ricevano dal catalogo un contesto avanzato sui prodotti senza che sia necessario apportare modifiche al CMS o al catalogo. |
 | [H1 e tag Meta (Beta)](/help/dashboards/opportunities/h1-meta-tags.md) | Contenuto (nel sito) | Identifica le pagine con il maggior margine di miglioramento in relazione alla loro intestazione H1. Questa funzione controlla diversi aspetti, tra cui: titolo della pagina, meta description, tag mancanti, tag troppo lunghi o troppo brevi, mancanza di una parola chiave primaria o pagine che includono più H1. Mostra gli URL interessati, le classificazioni correnti e il traffico agente. | Rivedi e modifica H1 generato dall’intelligenza artificiale, il titolo e la metadescrizione vengono riscritti e quindi distribuiti alla sorgente su AEM as a Cloud Service o Edge Delivery Services. |
+| [Aggiornamento contenuto](/help/dashboards/opportunities/content-freshness.md) | Contenuto (nel sito) | Identifica post di blog informativi obsoleti il cui ultimo aggiornamento effettivo risale a più di 90 giorni fa, il che può ridurre le classificazioni di ricerca e la frequenza con cui i motori di risposta di IA li citano. Mostra gli URL interessati, le parole chiave primarie e le classificazioni correnti. | Rivedi e modifica gli aggiornamenti generati dall’intelligenza artificiale del paragrafo di apertura, inclusa la parola chiave primaria e un collegamento di prodotto rilevante, quindi distribuiscili alla sorgente su AEM as a Cloud Service. |
 
 ## Area di lavoro opportunità
 
