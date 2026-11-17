@@ -19,19 +19,15 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
-source-wordcount: '1630'
+source-wordcount: '1613'
 ht-degree: 0%
 ---
 
 # Tag H1 e Meta
 
 L’intestazione H1, il titolo della pagina e la metadescrizione sono tra le prime cose che i motori di ricerca leggono per capire di cosa si tratta una pagina. I tag chiari e mirati consentono di classificare le pagine in base alle ricerche rilevanti e di ottenere più clic dai risultati della ricerca. Le classificazioni possono anche avere importanza per le risposte AI: per alcuni prompt, i motori di risposta AI eseguono le proprie ricerche web per trovare le origini, in modo che le pagine che si classificano bene per tali ricerche siano più facili da trovare. Quando questi tag sono mancanti o troppo lunghi e vaghi, anche le pagine di valore possono essere trascurate. I tag H1 e Meta individuano le pagine che presentano il maggior numero di margini di miglioramento e suggeriscono riscritture per i tag. Supporta sia SEO (classificazione nella ricerca tradizionale) che GEO (ottimizzazione dei motori generativi: scoperti dai motori di risposta AI durante la ricerca sul web).
-
->[!NOTE]
->
->Questa opportunità è attualmente in versione beta. In Adobe Brand Visibility viene visualizzato come **[Beta] Optimize H1 &amp; Metatags**.
 
 ## Requisiti per l’utilizzo dei tag H1 e Meta
 
