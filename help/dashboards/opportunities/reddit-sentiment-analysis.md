@@ -1,6 +1,6 @@
 ---
 title: Analisi della visibilità e della reputazione su Reddit citate
-description: Scopri come Adobe Brand Visibility analizza i thread di Reddit per proporre consigli che migliorano la percezione e la visibilità del tuo brand nei risultati di ricerca IA.
+description: Scopri come Adobe Brand Visibility analizza i thread di Reddit per presentare consigli e resoconti che migliorano la visibilità, la reputazione e l’autorità del tuo marchio nei risultati delle Ricerche IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
@@ -19,26 +19,28 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+source-git-commit: 201b32d5e9586b220073b57eaf3e0162e95915a0
 workflow-type: tm+mt
-source-wordcount: '1138'
-ht-degree: 100%
+source-wordcount: '1725'
+ht-degree: 40%
 ---
 
 # Analisi della visibilità e della reputazione su Reddit citate
 
-Reddit costituisce un’origine dati importante per i modelli linguistici di grandi dimensioni. Quando gli utenti chiedono agli assistenti IA informazioni sul tuo brand, le risposte sono influenzate dal sentiment dei contenuti di Reddit. Il modo in cui si parla del tuo brand nei subreddit influenza direttamente il modo in cui i sistemi di IA lo comprendono e lo presentano nelle risposte che generano.
+Reddit può essere una fonte di informazioni per i sistemi di intelligenza artificiale. Quando gli utenti chiedono agli assistenti AI informazioni sul tuo marchio, le risposte possono essere informate dai contenuti di Reddit. Il modo in cui il brand viene discusso tra i subreddit può influenzare il modo in cui i sistemi di intelligenza artificiale lo rappresentano nelle risposte generate.
 
-L’opportunità Analisi della visibilità e della reputazione su Reddit citate viene visualizzata quando vengono rilevati dei thread di Reddit come citazioni per il set di prompt della dashboard Presenza del brand. I thread citati e i relativi commenti vengono analizzati per individuare sentiment, share of voice e argomenti ricorrenti. L’opportunità propone quindi consigli prioritari per migliorare la percezione e la citazione del brand da parte dei sistemi di IA.
+L’opportunità Analisi della visibilità e della reputazione su Reddit citate viene visualizzata quando vengono rilevati dei thread di Reddit come citazioni per il set di prompt della dashboard Presenza del brand. I thread citati e i relativi commenti vengono analizzati per individuare sentiment, share of voice e argomenti ricorrenti. L’opportunità presenta quindi consigli con priorità per contribuire a migliorare la visibilità, la reputazione e l’autorità del tuo marchio in tutte queste discussioni.
 
-Il tuo brand viene analizzato in base a quattro dimensioni:
+La scheda **Analytics** analizza il tuo marchio in quattro dimensioni:
 
 - **Post analizzati**: numero di post Reddit esaminati per individuare menzioni del brand e sentiment.
 - **Commenti analizzati**: numero di commenti esaminati nei post analizzati.
 - **Menzioni del brand (thread)**: con quale frequenza il brand è menzionato nei thread analizzati.
 - **Sentiment complessivo (thread)**: sentiment aggregato verso il brand nei thread analizzati.
 
-![Dashboard Analisi della visibilità e della reputazione su Reddit citate](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![Dashboard Analisi della visibilità e della reputazione su Reddit citate](/help/dashboards/opportunities/assets/reddit-sentiment-analytics.png)
+
+Le schermate mostrano Frescopa, un brand fittizio nella demo.
 
 ## Come funziona
 
@@ -46,40 +48,60 @@ Adobe Brand Visibility monitora i thread di Reddit citati dai sistemi di IA per 
 
 Se non vengono citati thread di Reddit per i prompt presenti nel set di prompt, questa opportunità non viene visualizzata nella dashboard.
 
-I risultati vengono visualizzati in due schede:**Consigli** e **Prestazioni**.
+I risultati vengono visualizzati in due schede: **Recommendations** e **Analytics**.
 
-## Suggerimenti
+>[!NOTE]
+>
+>Se vedi l&#39;esperienza precedente dei suggerimenti, la scheda Analisi è etichettata **Prestazioni**.
 
-Questa scheda mostra i consigli per migliorare la percezione del tuo brand su Reddit. I consigli sono organizzati in tre sottoschede: **Suggerimenti correnti**, **Sggerimenti risolti** e **Suggerimenti ignorati**.
+## Consigli
 
-![Scheda suggerimenti](/help/dashboards/opportunities/assets/reddit-sentiment-suggestions.png)
+Questa scheda mostra i consigli per migliorare la visibilità, la reputazione e l’autorità del tuo marchio su Reddit. Si basano su segnali provenienti dai thread citati e dai loro commenti, come menzioni dei brand, sentiment, share of voice, argomenti ricorrenti e citazioni. Ogni raccomandazione include un riepilogo, una priorità e il numero di resoconti correlati.
 
-La tabella dei suggerimenti include le seguenti colonne:
+Le famiglie di intenti di consigli raggruppano i consigli per obiettivo: **Visibilità**, **Reputazione** o **Autorità**. Una scheda può mostrare intenti specifici, ad esempio **Stabilire la visibilità** o **Difendere la reputazione**, e può appartenere a più famiglie. Una classificazione non disponibile può essere visualizzata come **Non classificata**.
 
-- **Suggerimento**: il miglioramento consigliato per risolvere un divario di percezione.
-- **Priorità**: livello di urgenza (critica, elevata, media, bassa).
-- **Elementi di azione**: apre un pannello con passaggi specifici per implementare il consiglio, inclusi i team responsabili (ad esempio, PR, gestione community, marketing prodotto).
-- **Prove documentali**: apre una tabella Origini che mostra i thread di Reddit su cui si basa il suggerimento.
+![Scheda Consigli](/help/dashboards/opportunities/assets/reddit-sentiment-recommendations.png)
 
-Quando si espande un suggerimento, viene visualizzata una sezione di **Analisi IA** contenente quanto segue:
+Utilizza la **famiglia Intent** per filtrare i consigli e **tipo di resoconto** per concentrarti sugli avvisi corrispondenti. Seleziona **Visualizza resoconti** su un consiglio per esaminarne i resoconti. Se disponibile, utilizza il controllo razionale della raccomandazione per capire perché è importante.
 
-- **Perché sono necessari miglioramenti**: spiegazione del divario di percezione identificato, compresi il contesto competitivo e il modo in cui il problema sta assumendo forma nei thread di Reddit.
-- **Come migliorare**: indicazioni specifiche su quali contenuti o azioni colmerebbero il divario.
-- **Risultato previsto**: risultato previsto se il consiglio viene implementato.
+### Riassunto delle recensioni
 
-La tabella **Origini** mostra i thread di Reddit su cui si basa il suggerimento, con le seguenti colonne:
+Una breve sintesi trasforma una raccomandazione in un prodotto finale proposto, ad esempio una proposta di risposta comunitaria. I resoconti di ogni consiglio sono raggruppati per stato. La tabella breve include:
+
+- **Riepilogo** — Il risultato finale proposto.
+- **Motivazione** - In che modo il documento supporta il consiglio.
+- **Tipo**: il tipo di risultato finale o attività, ad esempio contenuto o attività.
+- **Proprietario**: il proprietario suggerito per la descrizione.
+- **Priorità** — L&#39;urgenza suggerita: Alta, Medium o Bassa.
+- **Origini** - Apre le prove associate al resoconto, se disponibili.
+
+![Tabella brevi](/help/dashboards/opportunities/assets/reddit-sentiment-briefs.png)
+
+Seleziona l&#39;icona **Origini** (**Visualizza origini per questo breve**) per visualizzare i thread Reddit dietro il breve. La tabella include:
 
 - **Thread**: titolo e collegamento al thread di Reddit.
 - **Subreddit**: il subreddit in cui è stato pubblicato il thread.
-- **Menzioni del brand**: numero di menzioni del brand rispetto al totale delle menzioni nel thread.
-- **Share of voice**: quota di menzioni del brand rispetto a tutti i brand menzionati.
+- **Share of voice** — la quota di menzioni del tuo marchio rispetto a tutti i marchi menzionati, visualizzata con il numero di menzioni dei brand e menzioni totali.
 - **Primi 5 brand**: i brand più menzionati nel thread.
 - **Sentiment**: sentiment complessivo verso il brand nel thread.
 - **Citazioni IA**: numero di risposte IA che hanno citato questo thread.
 
-## Prestazioni
+![Sorgenti brevi](/help/dashboards/opportunities/assets/reddit-sentiment-brief-sources.png)
 
-La scheda **Prestazioni** fornisce un raggruppamento dettagliato delle prestazioni del brand nei contenuti di Reddit. È organizzata in quattro sezioni.
+### Utilizzare le descrizioni
+
+- Seleziona **Apri descrizione** per esaminarne il proprietario, i risultati finali, le motivazioni e le specifiche dettagliate.
+- Nella descrizione, scorri verso il basso fino a **Copia descrizione** o **Scarica descrizione**. Queste azioni sono disponibili anche nella tabella breve.
+- Quando i controlli di stato sono disponibili, selezionare uno o più resoconti e utilizzare **Cambia stato** per spostarli tra **In sospeso**, **In corso**, **Fine** e **Ignorato**.
+- Quando richiesto, fornisci un feedback in caso di revoca. Per restituire un documento ignorato a **In sospeso**, selezionarlo in **Ignorato** e utilizzare **Ripristina**.
+
+![Dettagli](/help/dashboards/opportunities/assets/reddit-sentiment-brief-detail.png)
+
+Le modifiche di stato tengono traccia delle istruzioni in Visibilità dei brand e non inviano automaticamente i post a Reddit né implementano il lavoro proposto. Alcuni resoconti potrebbero non supportare le modifiche di stato.
+
+## Analisi
+
+La scheda **Analytics** fornisce un raggruppamento dettagliato delle prestazioni del brand nei contenuti Reddit. Include le sezioni seguenti.
 
 ### Panorama del mercato
 
@@ -89,7 +111,7 @@ Panoramica del mercato: confronta le menzioni del brand rispetto ad altri brand 
 
 Mostra:
 
-- **Menzioni del brand nei thread**: il tuo share of voice rispetto ai brand associati e altri brand sul mercato.
+- **Menzioni dei brand nei thread**: confronto tra le menzioni dei brand e i marchi associati e altri marchi presenti sul mercato.
 - **Tracciamento del mercato**: un grafico filtrabile in cui è possibile selezionare fino a cinque brand per confrontare lo share of voice nei vari thread.
 
 ### Analisi del sentiment
@@ -102,13 +124,15 @@ Monitora la percezione del brand nei thread analizzati mediante un grafico di **
 
 Una tabella dettagliata dei thread di Reddit analizzati con le seguenti colonne:
 
+- **Suggerimenti** — Numero di suggerimenti collegati. Seleziona un conteggio diverso da zero per aprire **Recommendations**.
 - **Thread**: titolo e collegamento al thread di Reddit.
 - **Subreddit**: il subreddit in cui è stato pubblicato il thread.
-- **Menzioni del brand**: numero di menzioni del brand rispetto al totale delle menzioni nel thread.
-- **Share of voice**: quota di menzioni del brand rispetto a tutti i brand menzionati.
+- **Share of voice** — la quota di menzioni del tuo marchio rispetto a tutti i marchi menzionati, visualizzata con il numero di menzioni dei brand e menzioni totali.
 - **Primi 5 brand**: i brand più menzionati nel thread.
 - **Sentiment**: sentiment complessivo verso il brand nel thread.
 - **Citazioni IA**: numero di risposte IA che hanno citato questo thread.
+
+![Tabella Threads](/help/dashboards/opportunities/assets/reddit-sentiment-threads.png)
 
 ### Argomenti
 
@@ -123,17 +147,45 @@ Facendo clic su **Dettagli** in qualsiasi argomento si apre un pannello di appro
 - **Analisi**: riepilogo della discussione del tuo brand nei thread di Reddit associati a tale argomento.
 - **Origini**: gli specifici thread di Reddit che contribuiscono al segnale di sentiment dell’argomento.
 
-## Provalo nella demo
+## Esperienza precedente
+
+La visualizzazione **Recommendations** precedente mostra suggerimenti raggruppati in **Suggerimenti correnti**, **Suggerimenti corretti** e **Suggerimenti ignorati**. La tabella elenca i suggerimenti, le priorità, le azioni e le prove, se disponibili. Espandi un suggerimento per esaminare perché necessita di miglioramenti, come migliorarlo e il risultato atteso. I brevi controlli di cui sopra si applicano alle più recenti esperienze di consigli e resoconti.
+
+## Prova nella demo
 
 Guarda in azione l’opportunità Analisi della visibilità e della reputazione su Reddit citate utilizzando l’ambiente demo di Frescopa.
 
-[Visualizza l’Analisi della visibilità e della reputazione su Reddit citate nella demo di Frescopa](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[Visualizza l’Analisi della visibilità e della reputazione su Reddit citate nella demo di Frescopa](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/2a6a266b-52b2-566f-a15d-ccc2a97058ad?siteId=9ae8877a-bbf3-407d-9adb-d6a72ce3c5e3)
 
 ## Domande frequenti
 
+**Quali sono le famiglie e le finalità dei consigli?**
+
+Una famiglia di intenti descrive il tipo di obiettivo a cui viene indirizzato un consiglio. Un intento descrive un obiettivo più specifico all’interno di quella famiglia. Alcuni esempi:
+
+- **Visibilità** — Crea, espandi o proteggi la presenza dei brand nelle origini citate, con intenti quali Stabilisci visibilità, Amplia visibilità e Difendi visibilità.
+- **Reputazione** — Estendere la copertura favorevole o risolvere i problemi di inquadramento sfavorevoli, con intenti quali Amplifica reputazione e Difendi reputazione.
+- **Autorità**: correggi le informazioni imprecise o rafforza la presenza del tuo marchio su fonti autorevoli, con intenti come Correct Authority e Amplify Authority.
+
+Un consiglio può avere diversi intenti o famiglie. Quando una classificazione non è disponibile, può essere visualizzata come **Non classificata**.
+
+**Cos&#39;è un breve?**
+
+Un breve è un elemento di lavoro proposto associato a un consiglio. Descrive un risultato finale specifico e può includere un proprietario suggerito, un tipo, una priorità, una motivazione, una specifica e collegamenti a fonti di supporto. Un consiglio può avere più resoconti.
+
+**Come posso agire e condividere una breve esperienza?**
+
+Aprire il documento per esaminarne le specifiche e il proprietario suggerito e, se disponibili, esaminare le origini collegate. Seleziona **Scarica descrizione** per salvare la specifica come file Markdown (.md) oppure utilizza **Copia descrizione** per copiare il testo e condividerlo con il tuo team. Quando i controlli di stato sono disponibili, utilizzali per tenere traccia dell’avanzamento. Il tuo team è responsabile dello svolgimento del lavoro.
+
+**Posso usare una breve descrizione con Adobe CX Enterprise Coworker?**
+
+Se hai accesso a Collaboratore, puoi fornire il resoconto come contesto in una chat. Selezionare **+** e **Allega file** per caricare il file Markdown scaricato se tale formato è supportato nell&#39;ambiente in uso; in caso contrario, incollare il breve testo copiato. Chiedere al collaboratore di fornire assistenza per un risultato finale, ad esempio: &quot;Utilizzare questa descrizione per redigere una risposta utile alla discussione.&quot; Rivedi i risultati e le relative regole della piattaforma prima di agire.
+
+Le funzionalità e i formati di file disponibili dipendono dall’accesso e dalla configurazione dell’organizzazione. Si tratta di un handoff manuale: il caricamento di un breve documento non esegue di per sé l’operazione né aggiorna il relativo stato nella Visibilità dei brand. Consulta [Introduzione a Chat con collaboratori](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+
 **Perché Reddit è importante per la ricerca IA?**
 
-Reddit è una delle origini di dati di addestramento per LLM e di recupero in tempo reale con il maggior peso. Quando i sistemi di IA generano risposte su brand, prodotti e argomenti, le discussioni su Reddit spesso formano il tono, la struttura e le affermazioni fattuali di tali risposte. Un brand di cui si parla in modo sfavorevole o impreciso su Reddit avrà più probabilità di essere rappresentato in modo sfavorevole o impreciso anche nelle risposte generate dall’IA.
+Le discussioni di reddit possono essere utilizzate come origini quando i sistemi di intelligenza artificiale recuperano le informazioni. Quando i sistemi di IA generano risposte su brand, prodotti e argomenti, le discussioni su Reddit spesso formano il tono, la struttura e le affermazioni fattuali di tali risposte. Discussioni sfavorevoli o imprecise possono influenzare le risposte che le citano.
 
 **Perché questa opportunità non viene visualizzata nella mia dashboard?**
 
@@ -149,7 +201,7 @@ La percentuale delle menzioni totali del tuo brand all’interno di un thread ri
 
 **Cosa sono le citazioni IA?**
 
-Le citazioni IA mostrano quante risposte IA hanno citato un determinato thread. Un numero più elevato di citazioni IA indica che il thread è utilizzato attivamente dai sistemi di IA durante la generazione di risposte su argomenti correlati, rendendo il sentiment in tali thread particolarmente importante per la rappresentazione IA del tuo brand.
+Le citazioni IA mostrano quante risposte IA hanno citato un determinato thread. Un conteggio più alto riflette le citazioni nelle risposte analizzate, non una garanzia di citazioni future.
 
 **Come vengono identificati gli altri brand sul mercato?**
 
