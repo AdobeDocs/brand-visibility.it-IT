@@ -26,15 +26,38 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fa5546de3f373966eb0ec4086c2abaa2637b4974
+source-git-commit: d0cf4452d13533465966189fc4593c63e7279357
 workflow-type: tm+mt
-source-wordcount: '3779'
-ht-degree: 93%
+source-wordcount: '4062'
+ht-degree: 87%
 ---
 
 # Note sulla versione
 
 Adobe Brand Visibility viene aggiornato regolarmente con nuove funzioni, miglioramenti e correzioni di bug. Rivedi le note sulla versione di seguito per scoprire cosa è stato modificato in ciascuna versione.
+
+## 2026-11-20
+
+**Novità:**
+
+* **Opportunità**
+  * **Brief di esecuzione per opportunità fuori sede** - Raccomandazioni fuori sede per Reddit, YouTube e le citate fonti di terze parti ora includono resoconti di esecuzione che descrivono cosa fare e perché è importante avere prove di supporto per la community e il team PR. I resoconti possono essere copiati o scaricati per essere condivisi con i team che eseguono il lavoro.
+  * **Opportunità di aggiornamento dei contenuti** - Aggiorna i contenuti obsoleti con le parole chiave di destinazione e i collegamenti alle relative pagine di prodotto e distribuisci gli aggiornamenti con Ottimizza in Source.
+  * **Opportunità H1 e metatag**: ottimizzazione di H1, metatitoli e metadescrizioni intorno alle parole chiave di destinazione per una più chiara individuazione dei contenuti e distribuzione degli aggiornamenti con Ottimizza in Source.
+* **Traffico da IA agentica**
+  * **Monitoraggio degli agenti personali** - I clienti che utilizzano Adobe Managed CDN (Fastly) ora ottengono informazioni sul traffico dagli agenti personali, tra cui l&#39;agente ChatGPT e Meta Muse, fornendo visibilità sulle pagine del sito web a cui accedono questi agenti, sui volumi di traffico e sulle percentuali di successo delle richieste per aiutare i brand a comprendere l&#39;attività degli agenti.
+* **Integrazioni**
+  * **Connessioni Analytics più semplici** - I flussi di connessione di Google Search Console e GA4 aprono le schede di accesso in modo affidabile e forniscono errori di connessione più chiari.
+* **Prompt Library e Prompt Strategy**
+  * **Raccomandazioni specifiche per il mercato** - Prompt Strategy ora raggruppa e filtra i suggerimenti in base al mercato di generazione, mantiene le decisioni di accettazione/esclusione specifiche per il mercato, se supportate, e allinea i riquadri di integrità della libreria Prompt al mercato selezionato.
+  * **Mercati predefiniti** - Gli utenti con autorizzazioni di configurazione del brand possono avviare un mercato predefinito, che si apre automaticamente a meno che non sia esplicitamente selezionato un mercato diverso.
+* **Visibilità IA**
+  * **Visibilità solo sito** - I domini idonei possono escludere i sottodomini dalle analisi e dalle esportazioni di visibilità AI supportate, con metriche di solo dominio radice chiaramente etichettate e spiegazione degli ambiti non supportati.
+  * **Esportazioni di argomenti selettivi** - Visibilità IA, Confronto mercato e Ricerca richiesta consentono ora di raccogliere gli argomenti tra le pagine ed esportare solo gli argomenti selezionati.
+
+## Correzioni di bug
+
+* Diverse correzioni relative alla localizzazione.
 
 ## 2026-10-30
 
