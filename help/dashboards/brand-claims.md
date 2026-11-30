@@ -1,7 +1,7 @@
 ---
 title: Affermazioni sul brand
 description: Scopri in che modo Brand Claims in Adobe Brand Visibility rivela ciò che i sistemi di intelligenza artificiale dicono sul tuo marchio e verifica i fatti delle dichiarazioni rispetto alle prove, in modo da identificare le percezioni, dare priorità alle dichiarazioni e agire.
-source-git-commit: 32edaa22039f2ef284f9ca010d3dc890f3c12231
+source-git-commit: 986d237443f7c1abc785db0c71624825d7277a18
 workflow-type: tm+mt
 source-wordcount: '3092'
 ht-degree: 11%
@@ -54,7 +54,7 @@ Le dichiarazioni possono essere analizzate utilizzando i seguenti segnali:
 
 Questi segnali aiutano a distinguere le singole affermazioni da percezioni ricorrenti che possono richiedere attenzione.
 
-### Funzionamento della verifica dei fatti {#how-fact-checking-works}
+## Funzionamento della verifica dei fatti {#how-fact-checking-works}
 
 La funzione di verifica dei fatti consente di comprendere se le dichiarazioni rilasciate dai sistemi di intelligenza artificiale sul marchio sono supportate da elementi di prova.
 

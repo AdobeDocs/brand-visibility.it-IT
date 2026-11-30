@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Migliora la visibilità del brand con Adobe Brand Visibility. Tieni traccia delle menzioni, scopri insight e domina la ricerca basata sull’IA. Assumi il controllo della visibilità e inizia subito a ottimizzarla.
 color: red
-source-git-commit: bbcea4183f0383e8131e5786211361cc753efc65
+source-git-commit: 2ca46fa9167d0a39c25f4f73915f33578efa831b
 workflow-type: tm+mt
-source-wordcount: '246'
-ht-degree: 95%
+source-wordcount: '250'
+ht-degree: 94%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -23,6 +23,7 @@ ht-degree: 95%
   + [Panoramica delle dashboard](/help/dashboards/dashboards-overview.md)
   + [Visibilità IA](/help/dashboards/ai-visibility.md)
   + [Gestione dei prompt](/help/dashboards/prompt-management.md)
+  + [Dashboard panoramica](/help/dashboards/overview-dashboard.md)
   + MCP ABV{#mcp}
     + [MCP ABV](/help/dashboards/abv-mcp.md)
     + [Chiedi ad ABV in azione](/help/dashboards/abv-mcp/ask-abv-in-action.md)
@@ -53,6 +54,7 @@ ht-degree: 95%
     + [Arricchire il catalogo prodotti](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [Arricchire le pagine dettagli prodotto](/help/dashboards/opportunities/enrich-product-detail-pages.md)
     + [Tag H1 e Meta](/help/dashboards/opportunities/h1-meta-tags.md)
+  + [Viste personalizzate](/help/dashboards/custom-views.md)
   + [Gestione dei brand](/help/dashboards/brands-management.md)
   + [Configurazione cliente](/help/dashboards/customer-configuration.md)
   + [Collaborazione](/help/dashboards/collaboration.md)
