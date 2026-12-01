@@ -26,15 +26,28 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: d0cf4452d13533465966189fc4593c63e7279357
+source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
 workflow-type: tm+mt
-source-wordcount: '4062'
-ht-degree: 87%
+source-wordcount: '4344'
+ht-degree: 81%
 ---
 
 # Note sulla versione
 
 Adobe Brand Visibility viene aggiornato regolarmente con nuove funzioni, miglioramenti e correzioni di bug. Rivedi le note sulla versione di seguito per scoprire cosa è stato modificato in ciascuna versione.
+
+## 2026-11-30
+
+**Novità:**
+* **MCP e Chiedi ad ABV**
+  * **ABV MCP Server per i clienti paganti** - Connetti Adobe Brand Visibility ad assistenti AI esterni come ChatGPT, Claude e Microsoft Copilot per accedere a informazioni sulle visibilità dei brand, analizzare le prestazioni tra le piattaforme AI, identificare opportunità di ottimizzazione e intervenire direttamente nell&#39;assistente AI preferito.
+  * **Chiedi ad ABV di pagare i clienti** - Introduzione di un assistente di IA per la conversazione nel prodotto che consente agli utenti di esplorare i dati di visibilità dei brand, scoprire informazioni approfondite, comprendere i driver delle prestazioni e identificare i consigli utilizzabili utilizzando un linguaggio naturale. Gli utenti possono inoltre caricare documenti, PDF e immagini per fornire ulteriore contesto per l’analisi. Per salvare le analisi utilizzate di frequente come ricette private riutilizzabili, chiedi all’assistente di salvarle ed eseguirle nuovamente per nome per semplificare i flussi di lavoro di analisi ricorrenti.
+* **Pagina Panoramica avanzata**
+  * Una dashboard di panoramica riprogettata consente ai clienti di comprendere le prestazioni del brand sulle piattaforme AI, cosa potrebbe determinare cambiamenti delle prestazioni e dove concentrarsi successivamente. I clienti possono esplorare le tendenze del traffico da referral insieme alle implementazioni di ottimizzazione ed eventi di intelligenza artificiale esterni, analizzare i cambiamenti delle prestazioni utilizzando Ask ABV e scoprire le azioni consigliate in base alla loro strategia tempestiva più recente, alle affermazioni sul brand e alle opportunità di ottimizzazione.
+* **Dashboard personalizzati**
+  * I clienti paganti possono creare dashboard personalizzate che riuniscono metriche per presenza dei brand, sentiment, prestazioni competitive, traffico agentato, traffico da referral e opportunità di ottimizzazione. I clienti possono sfruttare dashboard preconfigurate o crearne di proprie con visualizzazioni, dimensioni, filtri e annotazioni di eventi personalizzabili, per soddisfare le loro esigenze specifiche di analisi e reporting.
+* **Verifica dei fatti per le richieste di marchio**
+  * Identifica dichiarazioni imprecise o fuorvianti fatte da ChatGPT sul tuo marchio. La verifica dei fatti convalida automaticamente le richieste di rimborso relative a contenuti di proprietà del brand e fonti di terze parti autorevoli, fornisce prove di supporto e affianca consigli di ottimizzazione in loco e fuori sede per risolvere eventuali inesattezze. Disponibile per i clienti paganti.
 
 ## 2026-11-20
 
