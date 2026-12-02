@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Migliora la visibilità del brand con Adobe Brand Visibility. Tieni traccia delle menzioni, scopri insight e domina la ricerca basata sull’IA. Assumi il controllo della visibilità e inizia subito a ottimizzarla.
 color: red
-source-git-commit: 2ca46fa9167d0a39c25f4f73915f33578efa831b
+source-git-commit: 03ca32f620fbd22315e3787cee33efba59a6280c
 workflow-type: tm+mt
-source-wordcount: '250'
-ht-degree: 94%
+source-wordcount: '253'
+ht-degree: 93%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -50,7 +50,7 @@ ht-degree: 94%
     + [Analisi Wikipedia](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [Analisi della visibilità e della reputazione su YouTube citate](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
     + [Analisi della visibilità e della reputazione su Reddit citate](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
-    + [Analisi della visibilità e della reputazione delle origini web citate](/help/dashboards/opportunities/cited-sentiment-analysis.md)
+    + [Analisi della visibilità e della reputazione delle fonti web citate](/help/dashboards/opportunities/cited-sentiment-analysis.md)
     + [Arricchire il catalogo prodotti](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [Arricchire le pagine dettagli prodotto](/help/dashboards/opportunities/enrich-product-detail-pages.md)
     + [Tag H1 e Meta](/help/dashboards/opportunities/h1-meta-tags.md)
@@ -82,6 +82,7 @@ ht-degree: 94%
   + [Controllo degli accessi](/help/dashboards/access-control.md)
   + [Integrazione con Adobe Analytics](/help/dashboards/adobe-analytics-integration.md)
   + [Integrazione con Google Analytics](/help/dashboards/google-analytics-integration.md)
+  + [Integrazione con Adobe Commerce](/help/dashboards/adobe-commerce-integration.md)
   + [Integrazione con Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md)
   + [Suggerimenti per Semrush](/help/dashboards/semrush-suggestions.md)
   + [Tentativo di citazione](/help/dashboards/citation-attempt.md)

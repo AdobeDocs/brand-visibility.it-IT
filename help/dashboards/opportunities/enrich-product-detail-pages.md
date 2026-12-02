@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 2d7e602237eaca26edfca66190c0afac2302bcbe
 workflow-type: tm+mt
-source-wordcount: '1216'
-ht-degree: 100%
+source-wordcount: '1234'
+ht-degree: 98%
 ---
 
 # Arricchire le pagine dettagli prodotto
@@ -78,7 +78,7 @@ L’ottimizzazione viene fornita esclusivamente agli agenti utente IA tramite il
 >
 >L’implementazione delle ottimizzazioni richiede (1) la connessione di Adobe Brand Visibility ad Adobe Commerce e (2) il completamento del processo di onboarding dell’ottimizzazione nella rete edge.
 
-Se l’istanza Commerce non è ancora collegata ad Adobe Brand Visibility, il sistema ti reindirizzerà alla configurazione della connessione prima di poter applicare gli arricchimenti.
+Se l’istanza Commerce non è ancora collegata ad Adobe Brand Visibility, il sistema ti reindirizzerà alla configurazione della connessione prima di poter applicare gli arricchimenti. [Ulteriori informazioni](../adobe-commerce-integration.md) su come connettere Adobe Commerce su Cloud o Adobe Commerce Optimizer a Adobe Brand Visibility.
 
 Se non hai ancora effettuato l’onboarding, facendo clic su **Implementa ottimizzazioni** ti consentirà di passare al processo di onboarding. Per informazioni complete su come funziona l’ottimizzazione nella rete edge, sui provider CDN supportati e sul processo di onboarding, consulta la pagina [Ottimizzazione nella rete edge](https://experienceleague.adobe.com/it/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge).
 
