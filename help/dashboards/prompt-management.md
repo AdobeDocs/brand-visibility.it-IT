@@ -1,10 +1,10 @@
 ---
 title: Gestione dei prompt
 description: In Adobe Brand Visibility (precedentemente LLM Optimizer), scopri come utilizzare Gestione dei prompt per definire, organizzare e gestire i prompt utilizzati per misurare la visibilità del tuo brand sulle piattaforme IA.
-source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
+source-git-commit: c89be284f69762d1c0c5b394bb5a87427c74c85e
 workflow-type: tm+mt
-source-wordcount: '1249'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # Gestione dei prompt {#prompt-management}
@@ -22,6 +22,12 @@ Utilizza Gestione dei prompt per: {#use-prompt-management-to}
 * Creare e perfezionare la strategia dei prompt.
 * Gestire i prompt utilizzati per misurare la visibilità.
 * Monitorare la copertura dei prompt in tutte le categorie, gli intenti e gli URL tracciati.
+
+## Prompt Strategy (Prompt Strategy) - Salta le supposizioni
+
+Questo video illustra la strategia di prompt, come basarsi sulla strategia di prompt di Brand Visibility invece di creare un set di prompt sintetico da zero e come utilizzare la strategia di prompt in Adobe Brand Visibility.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
 
 ## Funzionalità nella gestione dei prompt {#capabilities}
 
