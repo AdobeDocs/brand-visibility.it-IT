@@ -46,7 +46,7 @@ Questa pagina descrive in dettaglio quanto segue:
 
 Questo video spiega perché i bot e gli agenti di intelligenza artificiale non possono leggere una pagina come fanno gli esseri umani, perché l’inoltro di registro CDN sblocca la visibilità nel traffico di intelligenza artificiale o agente e come questa visibilità abilita l’ottimizzazione in Edge.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507117/?captions=ita&learn=on){transcript=true}
 
 ## Inoltro del registro CDN {#cdn-setup}
 
