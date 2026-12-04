@@ -2,6 +2,7 @@
 title: Recupera visibilità dei contenuti
 description: Scopri come Adobe Brand Visibility identifica le pagine in cui i contenuti importanti sono nascosti agli agenti IA e come recuperarne la visibilità utilizzando l’ottimizzazione basata su rete edge.
 feature: Opportunities
+nudge: edit
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
@@ -25,10 +26,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 48f036b083651e9e05d7f931106306a7e50a42e0
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 100%
+source-wordcount: '971'
+ht-degree: 95%
 ---
 
 # Recupera visibilità dei contenuti
@@ -45,7 +46,7 @@ Mette subito in evidenza tre metriche chiave:
 
 ![Dashboard Recupera visibilità dei contenuti](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-Per una panoramica video di questa opportunità, puoi guardare [Recupera visibilità dei contenuti](https://www.youtube.com/watch?v=BigPyJssFCw).
+Per una panoramica video di questa opportunità, puoi guardare [Recupera visibilità dei contenuti](https://experienceleague.adobe.com/it/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
 
 Questa opportunità può essere ottimizzata mediante l’[ottimizzazione nella rete edge](/help/dashboards/optimize-at-edge/overview.md). Le ottimizzazioni sono fornite esclusivamente agli agenti IA, senza alcun impatto sui visitatori umani (consegna solo a bot). Le ottimizzazioni sono quindi applicate a livello CDN senza dover apportare variazioni al CMS e possono avere effetto in pochi minuti senza coinvolgere gli sviluppatori, garantendo un’implementazione rapida e a basso rischio.
 
@@ -86,6 +87,12 @@ Dopo aver rivisto i suggerimenti e selezionato gli URL da ottimizzare, fai clic 
 >Per implementare le ottimizzazioni, deve essere stato completato il processo di onboarding della funzionalità di ottimizzazione nella rete edge. Se non hai ancora effettuato l’onboarding, facendo clic su **Implementa ottimizzazioni** ti consentirà di passare al processo di onboarding. Per informazioni complete su come funziona l’ottimizzazione nella rete edge, sui provider CDN supportati e sul processo di onboarding, consulta la pagina [Ottimizzazione nella rete edge](/help/dashboards/optimize-at-edge/overview.md).
 
 ![Finestra di dialogo Implementa nella rete edge](/help/dashboards/opportunities/assets/recover-content-visibility-deploy.png)
+
+## Ripristino di visibilità dei contenuti: scelta delle pagine corrette
+
+Questo video spiega perché Recover Visibility richiede un volume (oltre 20 URL) per funzionare e come configurarlo correttamente.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509018/?captions=ita&learn=on){transcript=true}
 
 ## Provalo nella demo
 
