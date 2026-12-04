@@ -45,7 +45,7 @@ Mette subito in evidenza tre metriche chiave:
 
 ![Dashboard Recupera visibilità dei contenuti](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-Per una panoramica video di questa opportunità, puoi guardare [Recupera visibilità dei contenuti](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
+Per una panoramica video di questa opportunità, puoi guardare [Recupera visibilità dei contenuti](https://experienceleague.adobe.com/it/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
 
 Questa opportunità può essere ottimizzata mediante l’[ottimizzazione nella rete edge](/help/dashboards/optimize-at-edge/overview.md). Le ottimizzazioni sono fornite esclusivamente agli agenti IA, senza alcun impatto sui visitatori umani (consegna solo a bot). Le ottimizzazioni sono quindi applicate a livello CDN senza dover apportare variazioni al CMS e possono avere effetto in pochi minuti senza coinvolgere gli sviluppatori, garantendo un’implementazione rapida e a basso rischio.
 
