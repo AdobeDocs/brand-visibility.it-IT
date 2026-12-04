@@ -91,7 +91,7 @@ Dopo aver rivisto i suggerimenti e selezionato gli URL da ottimizzare, fai clic 
 
 Questo video spiega perché Recover Visibility richiede un volume (oltre 20 URL) per funzionare e come configurarlo correttamente.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509018/?captions=ita&learn=on){transcript=true}
 
 ## Provalo nella demo
 
