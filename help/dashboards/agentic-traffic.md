@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
 workflow-type: tm+mt
-source-wordcount: '1253'
-ht-degree: 100%
+source-wordcount: '1298'
+ht-degree: 96%
 ---
 
 # Traffico da IA agentica {#agentic-traffic}
@@ -41,6 +41,12 @@ Questa pagina descrive in dettaglio quanto segue:
 * [Tendenze traffico da IA agentica](#agentic-trends)
 * [Risultati migliori e peggiori](#top-bottom-movers)
 * [Analisi prestazioni URL e agente utente](#user-url-performance)
+
+## Perché l’inoltro dei registri CDN è importante per gli addetti al marketing
+
+Questo video spiega perché i bot e gli agenti di intelligenza artificiale non possono leggere una pagina come fanno gli esseri umani, perché l’inoltro di registro CDN sblocca la visibilità nel traffico di intelligenza artificiale o agente e come questa visibilità abilita l’ottimizzazione in Edge.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507117/?captions=ita&learn=on){transcript=true}
 
 ## Inoltro del registro CDN {#cdn-setup}
 

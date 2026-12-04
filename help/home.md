@@ -30,15 +30,16 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
+source-git-commit: f498e583c354701acc33f9a8a4208c1f3711e7f5
 workflow-type: tm+mt
 source-wordcount: '719'
 ht-degree: 100%
 ---
 # Adobe Brand Visibility
 
-Adobe Brand Visibility è un’applicazione basata sull’IA generativa perla Generative Engine Optimization, concepita per aiutare i brand a migliorare la propria visibilità, accuratezza e influenza in ambienti di ricerca basati sull’IA. Fornisce insight sulla presenza del brand nelle risposte generate dall’IA, offre consigli prescrittivi sui contenuti e automatizza le correzioni per l’ottimizzazione.
+>[!VIDEO](https://video.tv.adobe.com/v/3507108/?captions=ita&learn=on){transcript=true}
 
+Adobe Brand Visibility è un’applicazione basata sull’IA generativa perla Generative Engine Optimization, concepita per aiutare i brand a migliorare la propria visibilità, accuratezza e influenza in ambienti di ricerca basati sull’IA. Fornisce insight sulla presenza del brand nelle risposte generate dall’IA, offre consigli prescrittivi sui contenuti e automatizza le correzioni per l’ottimizzazione.
 
 >[!NOTE]
 >
