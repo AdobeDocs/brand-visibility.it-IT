@@ -21,7 +21,7 @@ Utilizza l’attività che corrisponde all’origine del catalogo:
 
 - [[!DNL Adobe Commerce Cloud] o una distribuzione locale oppure  [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
-- [Piattaforma commerce di terze parti](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)
+- [Piattaforma commerce di terze parti](https://experienceleague.adobe.com/it/docs/commerce/abv-integration/overview)
 
 ## Prerequisiti comuni
 
