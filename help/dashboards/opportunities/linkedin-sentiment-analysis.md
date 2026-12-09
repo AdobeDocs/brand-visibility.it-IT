@@ -156,7 +156,7 @@ Aprire il documento per esaminarne le specifiche e il proprietario suggerito e, 
 
 Se hai accesso a Collaboratore, puoi fornire il resoconto come contesto in una chat. Select **+** e **Allega file** per caricare il file Markdown scaricato se tale formato è supportato nell&#39;ambiente in uso; in caso contrario, incolla il breve testo copiato. Chiedi a Collaboratore di aiutarti con un risultato finale, ad esempio: &quot;Utilizza questa descrizione per redigere una risposta al post di LinkedIn&quot;. Rivedi i risultati e le relative regole della piattaforma prima di agire.
 
-Le funzionalità e i formati di file disponibili dipendono dall’accesso e dalla configurazione dell’organizzazione. Si tratta di un handoff manuale: il caricamento di un breve documento non esegue di per sé l’operazione né aggiorna il relativo stato nella Visibilità dei brand. Consulta [Introduzione a Chat con collaboratori](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+Le funzionalità e i formati di file disponibili dipendono dall’accesso e dalla configurazione dell’organizzazione. Si tratta di un handoff manuale: il caricamento di un breve documento non esegue di per sé l’operazione né aggiorna il relativo stato nella Visibilità dei brand. Consulta [Introduzione a Chat con collaboratori](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide).
 
 **Perché LinkedIn è importante per le Ricerche IA?**
 
