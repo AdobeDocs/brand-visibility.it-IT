@@ -26,15 +26,22 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
+source-git-commit: a5c9d0734c65763c16d1d1db1e67323d6925e86e
 workflow-type: tm+mt
-source-wordcount: '4344'
-ht-degree: 81%
+source-wordcount: '4435'
+ht-degree: 80%
 ---
 
 # Note sulla versione
 
 Adobe Brand Visibility viene aggiornato regolarmente con nuove funzioni, miglioramenti e correzioni di bug. Rivedi le note sulla versione di seguito per scoprire cosa è stato modificato in ciascuna versione.
+
+## 2026-12-02
+
+**Novità:**
+
+* **Limiti di richiesta**
+  * Adobe Brand Visibility ora applica limiti rapidi in base all’allocazione tempestiva prevista dal contratto del cliente, condivisa tra tutti i marchi e i mercati all’interno della propria organizzazione. I clienti possono visualizzare i raggruppamenti relativi all’utilizzo immediato, alla capacità rimanente e all’allocazione per marchio e mercato direttamente nella Libreria prompt. I banner interni al prodotto nella libreria dei prompt avvisano i clienti quando si avvicinano o hanno raggiunto il limite di prompt. Una volta raggiunto il limite, i clienti devono eliminare i prompt esistenti o acquistare una capacità di prompt aggiuntiva prima di poter aggiungere o importare nuovi prompt.
 
 ## 2026-11-30
 
