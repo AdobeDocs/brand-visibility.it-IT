@@ -150,7 +150,7 @@ Gli elementi di verifica dei fatti vengono visualizzati una volta che almeno una
 >
 >La verifica dei fatti segnala solo le affermazioni che possono essere sostenute da prove. I risultati non rappresentano un elenco completo delle dichiarazioni imprecise sul tuo marchio.
 
-### Origini primarie {#primary-sources}
+### Fonti primarie {#primary-sources}
 
 **Origini principali** identifica le origini che contribuiscono a determinare le percezioni generate dall’IA relative al brand.
 
@@ -379,7 +379,7 @@ Queste etichette rappresentano lo stesso risultato.
 
 ### Cosa significa Contraddetto e cosa devo fare? {#faq-contradicted}
 
-**Contraddetto** significa che le prove recuperate rifiutano l&#39;attestazione. Seleziona **Dettagli** per esaminare le prove e le pagine di origine associate. Utilizza la scheda **Recommendations** per rivedere le azioni consigliate per risolvere il problema.
+**Contraddetto** significa che le prove recuperate rifiutano l&#39;attestazione. Select **Dettagli** per esaminare le prove e le relative pagine di origine. Utilizza la scheda **Recommendations** per rivedere le azioni consigliate per risolvere il problema.
 
 ### Quali origini vengono utilizzate per il controllo dei fatti? {#faq-sources}
 

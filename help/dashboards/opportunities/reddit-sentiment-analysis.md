@@ -62,7 +62,7 @@ Le famiglie di intenti di consigli raggruppano i consigli per obiettivo: **Visib
 
 ![Scheda Consigli](/help/dashboards/opportunities/assets/reddit-sentiment-recommendations.png)
 
-Utilizza la **famiglia Intent** per filtrare i consigli e **tipo di resoconto** per concentrarti sugli avvisi corrispondenti. Seleziona **Visualizza resoconti** su un consiglio per esaminarne i resoconti. Se disponibile, utilizza il controllo razionale della raccomandazione per capire perché è importante.
+Utilizza la **famiglia Intent** per filtrare i consigli e **tipo di resoconto** per concentrarti sugli avvisi corrispondenti. **Visualizza le descrizioni** di Select su un consiglio per esaminarne le descrizioni. Se disponibile, utilizza il controllo razionale della raccomandazione per capire perché è importante.
 
 ### Riassunto delle recensioni
 
@@ -77,7 +77,7 @@ Una breve sintesi trasforma una raccomandazione in un prodotto finale proposto, 
 
 ![Tabella brevi](/help/dashboards/opportunities/assets/reddit-sentiment-briefs.png)
 
-Seleziona l&#39;icona **Origini** (**Visualizza origini per questo breve**) per visualizzare i thread Reddit dietro il breve. La tabella include:
+Select l&#39;icona **Origini** (**Visualizza origini per questa descrizione**) per visualizzare i thread Reddit dietro la descrizione. La tabella include:
 
 - **Thread**: titolo e collegamento al thread di Reddit.
 - **Subreddit**: il subreddit in cui è stato pubblicato il thread.
@@ -90,7 +90,7 @@ Seleziona l&#39;icona **Origini** (**Visualizza origini per questo breve**) per 
 
 ### Utilizzare le descrizioni
 
-- Seleziona **Apri descrizione** per esaminarne il proprietario, i risultati finali, le motivazioni e le specifiche dettagliate.
+- Select **Apri il documento** per esaminarne il proprietario, i risultati finali, le motivazioni e le specifiche dettagliate.
 - Nella descrizione, scorri verso il basso fino a **Copia descrizione** o **Scarica descrizione**. Queste azioni sono disponibili anche nella tabella breve.
 - Quando i controlli di stato sono disponibili, selezionare uno o più resoconti e utilizzare **Cambia stato** per spostarli tra **In sospeso**, **In corso**, **Fine** e **Ignorato**.
 - Quando richiesto, fornisci un feedback in caso di revoca. Per restituire un documento ignorato a **In sospeso**, selezionarlo in **Ignorato** e utilizzare **Ripristina**.
@@ -124,7 +124,7 @@ Monitora la percezione del brand nei thread analizzati mediante un grafico di **
 
 Una tabella dettagliata dei thread di Reddit analizzati con le seguenti colonne:
 
-- **Suggerimenti** — Numero di suggerimenti collegati. Seleziona un conteggio diverso da zero per aprire **Recommendations**.
+- **Suggerimenti** — Numero di suggerimenti collegati. Select ha un conteggio diverso da zero per aprire **Recommendations**.
 - **Thread**: titolo e collegamento al thread di Reddit.
 - **Subreddit**: il subreddit in cui è stato pubblicato il thread.
 - **Share of voice** — la quota di menzioni del tuo marchio rispetto a tutti i marchi menzionati, visualizzata con il numero di menzioni dei brand e menzioni totali.
@@ -175,11 +175,11 @@ Un breve è un elemento di lavoro proposto associato a un consiglio. Descrive un
 
 **Come posso agire e condividere una breve esperienza?**
 
-Aprire il documento per esaminarne le specifiche e il proprietario suggerito e, se disponibili, esaminare le origini collegate. Seleziona **Scarica descrizione** per salvare la specifica come file Markdown (.md) oppure utilizza **Copia descrizione** per copiare il testo e condividerlo con il tuo team. Quando i controlli di stato sono disponibili, utilizzali per tenere traccia dell’avanzamento. Il tuo team è responsabile dello svolgimento del lavoro.
+Aprire il documento per esaminarne le specifiche e il proprietario suggerito e, se disponibili, esaminare le origini collegate. Select **Scarica la descrizione** per salvare la specifica come file Markdown (.md) oppure utilizza **Copia descrizione** per copiare il testo e condividerlo con il tuo team. Quando i controlli di stato sono disponibili, utilizzali per tenere traccia dell’avanzamento. Il tuo team è responsabile dello svolgimento del lavoro.
 
 **Posso usare una breve descrizione con Adobe CX Enterprise Coworker?**
 
-Se hai accesso a Collaboratore, puoi fornire il resoconto come contesto in una chat. Selezionare **+** e **Allega file** per caricare il file Markdown scaricato se tale formato è supportato nell&#39;ambiente in uso; in caso contrario, incollare il breve testo copiato. Chiedere al collaboratore di fornire assistenza per un risultato finale, ad esempio: &quot;Utilizzare questa descrizione per redigere una risposta utile alla discussione.&quot; Rivedi i risultati e le relative regole della piattaforma prima di agire.
+Se hai accesso a Collaboratore, puoi fornire il resoconto come contesto in una chat. Select **+** e **Allega file** per caricare il file Markdown scaricato se tale formato è supportato nell&#39;ambiente in uso; in caso contrario, incolla il breve testo copiato. Chiedere al collaboratore di fornire assistenza per un risultato finale, ad esempio: &quot;Utilizzare questa descrizione per redigere una risposta utile alla discussione.&quot; Rivedi i risultati e le relative regole della piattaforma prima di agire.
 
 Le funzionalità e i formati di file disponibili dipendono dall’accesso e dalla configurazione dell’organizzazione. Si tratta di un handoff manuale: il caricamento di un breve documento non esegue di per sé l’operazione né aggiorna il relativo stato nella Visibilità dei brand. Consulta [Introduzione a Chat con collaboratori](https://experienceleague.adobe.com/it/docs/coworker/content/chat/ui-guide).
 
