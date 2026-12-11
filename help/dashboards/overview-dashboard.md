@@ -52,7 +52,7 @@ Utilizza il dashboard Panoramica per:
 
 1. Accedi a Adobe Brand Visibility.
 1. Passa a **Panoramica**.
-1. Seleziona il brand da analizzare utilizzando il selettore **Brand** nella parte superiore della pagina.
+1. Select il brand che desideri analizzare utilizzando il selettore **Brand** nella parte superiore della pagina.
 
 Il dashboard Panoramica include tre sezioni:
 
@@ -171,9 +171,9 @@ Seleziona **Visualizza tutte le origini** per esplorare le origini dati disponib
 
 Il grafico Distribuzione Sentiment mostra il raggruppamento in percentuale dei sentiment positivi, neutri e negativi associati al brand nel tempo.
 
-Seleziona **Dettagli** per esplorare ulteriori informazioni.
+Select **Dettagli** per ulteriori informazioni.
 
-Seleziona **Esporta** per esportare i dati del grafico.
+Select **Esporta** per esportare i dati del grafico.
 
 ### Confronto di mercato {#market-comparison}
 
@@ -181,9 +181,9 @@ Il confronto di mercato ti consente di confrontare le menzioni e le citazioni de
 
 Il grafico mostra menzioni settimanali e citazioni univoche aggregate per il periodo di reporting.
 
-Seleziona **Dettagli** per ulteriori informazioni sulla concorrenza.
+Select **Dettagli** per ulteriori informazioni sulla concorrenza.
 
-Seleziona **Esporta** per esportare i dati del grafico.
+Select **Esporta** per esportare i dati del grafico.
 
 ### Tendenze traffico {#trial-traffic-trends}
 
@@ -194,9 +194,9 @@ Il grafico include:
 * **Traffico agente:** Traffico dagli agenti di IA sul sito Web.
 * **Traffico da referral:** traffico verso il sito Web proveniente dalle piattaforme di intelligenza artificiale.
 
-Seleziona **Dettagli** per esplorare ulteriori informazioni sul traffico.
+Select **Dettagli** per esplorare ulteriori informazioni sul traffico.
 
-Seleziona **Esporta** per esportare i dati del grafico.
+Select **Esporta** per esportare i dati del grafico.
 
 ### Opportunità più recenti {#latest-opportunities}
 
@@ -204,6 +204,6 @@ Nella sezione Opportunità più recenti sono visualizzate le tre opportunità di
 
 Ogni opportunità include nome, categoria e breve descrizione.
 
-Seleziona una singola opportunità per esplorarla ulteriormente.
+Select offre l&#39;opportunità di approfondire la conoscenza di questo prodotto.
 
-Seleziona **Dettagli** per esplorare altre opportunità.
+Select **Dettagli** per esplorare altre opportunità.

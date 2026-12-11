@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
 source-wordcount: '1613'
-ht-degree: 0%
+ht-degree: 1%
 ---
 
 # Tag H1 e Meta
@@ -85,7 +85,7 @@ Per ogni pagina, la tabella dei suggerimenti mostra **Pagina**, **Problemi** e *
 - **Parola chiave primaria**, **Classificazione corrente** della pagina e **Volume di ricerca**.
 - Il **valore corrente** e il **valore suggerito**, contrassegnati **IA generati**.
 
-## Revisione e implementazione
+## Rivedi e implementa
 
 Per ogni suggerimento è possibile:
 
@@ -104,10 +104,10 @@ L’implementazione è disponibile solo per i suggerimenti idonei sui siti con u
 | Adobe Experience Manager as a Cloud Service | Intestazione H1, titolo pagina e descrizione meta |
 | Edge Delivery Services con un&#39;origine Google Docs supportata | Titolo pagina e descrizione meta nel blocco Metadati della pagina. La distribuzione H1 non è supportata tramite questo flusso di lavoro basato su documenti. |
 
-1. Seleziona i suggerimenti da applicare.
-2. Selezionare **Distribuisci ottimizzazioni**.
+1. Select i suggerimenti che desideri applicare.
+2. **Ottimizzazioni distribuzione** di Select.
 3. Rivedi gli aggiornamenti selezionati nella finestra di dialogo di revisione della distribuzione.
-4. Selezionare **Distribuisci all&#39;origine** per inviare gli aggiornamenti.
+4. Select **Distribuisci all&#39;origine** per inviare gli aggiornamenti.
 
 >[!NOTE]
 >
