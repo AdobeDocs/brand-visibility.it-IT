@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
+source-git-commit: 751fa85eedd6c8c27caeb31a084e503e0bb39368
 workflow-type: tm+mt
-source-wordcount: '1298'
-ht-degree: 96%
+source-wordcount: '1347'
+ht-degree: 93%
 ---
 
 # Traffico da IA agentica {#agentic-traffic}
@@ -46,7 +46,13 @@ Questa pagina descrive in dettaglio quanto segue:
 
 Questo video spiega perché i bot e gli agenti di intelligenza artificiale non possono leggere una pagina come fanno gli esseri umani, perché l’inoltro di registro CDN sblocca la visibilità nel traffico di intelligenza artificiale o agente e come questa visibilità abilita l’ottimizzazione in Edge.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507117/?captions=ita&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+
+## Perché l&#39;inoltro dei registri CDN è importante per i professionisti IT
+
+Questo video ti aiuta a capire quali dati Adobe Brand Visibility raccoglie dai registri CDN (e quali no) e ti guida attraverso la configurazione dell’inoltro dei registri CDN in modo da poter abilitare le informazioni sul traffico AI mantenendo il controllo dei dati.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510623/?learn=on){transcript=true}
 
 ## Inoltro del registro CDN {#cdn-setup}
 
