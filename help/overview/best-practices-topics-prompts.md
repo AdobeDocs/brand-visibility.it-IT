@@ -43,18 +43,25 @@ topic_v2:
     internal-label: Administration
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 9945af6b609ca568011b6a959f583cd1ed3a6bf4
 workflow-type: tm+mt
-source-wordcount: '1488'
-ht-degree: 100%
+source-wordcount: '1642'
+ht-degree: 86%
 ---
 # Best practice per la configurazione di categorie, argomenti, prompt e altri brand di cui tenere traccia
 
 Questa sezione descrive le best practice per decidere come desideri impostare categorie, argomenti, prompt e altri brand di cui tenere traccia. Include inoltre informazioni sulla libreria di prompt di settore, sviluppata da Adobe con un’ampia ricerca condotta con la collaborazione di esperti del settore.
 
-Questa configurazione costituisce un primo passo fondamentale. Le decisioni prese determinano il modo in cui le informazioni vengono adattate al contesto del tuo business. Eventuali modifiche future apportate alle categorie reimposteranno i dati storici.
+Questa configurazione costituisce un primo passo fondamentale. Le decisioni prese determinano il modo in cui le informazioni vengono adattate al contesto del tuo business. Il modo in cui le modifiche alle categorie influiscono sui dati storici dipende dalla versione di Adobe Brand Visibility utilizzata:
 
-Nella dashboard [[!UICONTROL Gestione dei brand]](/help/dashboards/customer-configuration.md) puoi definire in che modo il tuo brand verrà monitorato e analizzato nella piattaforma LLM Optimizer.
+* **Prova:** la modifica delle categorie dei prompt può causare la perdita di dati cronologici.
+* **Pagato (con tecnologia Semrush):** Gli aggiornamenti di categoria e tag mantengono l&#39;ID del prompt e i dati cronologici, a condizione che non si eliminino e non si aggiungano nuovamente i prompt.
+
+>[!NOTE]
+>
+>I tag personalizzati sono ora generalmente disponibili per i clienti a pagamento (con tecnologia Semrush). I tag personalizzati sono l’approccio consigliato per organizzare e raggruppare i prompt, sostituendo categorie e sottocategorie legacy. Per ulteriori dettagli, vedere [Gestione tag personalizzati](/help/dashboards/brands-management.md#manage-custom-tags).
+
+Nel dashboard [[!UICONTROL Gestione dei marchi]](/help/dashboards/brands-management.md) puoi definire il modo in cui il tuo marchio viene monitorato e analizzato all&#39;interno della piattaforma Adobe Brand Visibility.
 
 Qui puoi personalizzare le categorie (ad esempio, unità di business o linee di prodotti), tenere traccia di altri brand e aggiungere alias di menzione del brand per acquisire tutte le varianti del tuo brand nei prompt. Questa configurazione fa sì che la piattaforma possa personalizzare gli insight in base al tuo contesto di business, per un’analisi accurata della visibilità, del traffico e delle opportunità.
 
@@ -118,7 +125,14 @@ Quando decidi come impostare le categorie, considera sia i tuoi obiettivi, sia c
 
 >[!IMPORTANT]
 >
-> Assicurati che le categorie siano impostate correttamente fin dall’inizio: eventuali modifiche apportate in un secondo tempo alle categorie, infatti, reimposteranno i dati storici. In altre parole, se apporti delle modifiche, perderai i dati storici precedenti alla modifica.
+> Assicurati che le categorie siano configurate correttamente fin dall’inizio. Il modo in cui le modifiche alle categorie influiscono sui dati storici dipende dalla versione di Adobe Brand Visibility utilizzata:
+>
+> * **Prova:** la modifica delle categorie dei prompt può causare la perdita di dati cronologici.
+> * **Pagato (con tecnologia Semrush):** Gli aggiornamenti di categoria e tag mantengono l&#39;ID del prompt e i dati cronologici, a condizione che non si eliminino e non si aggiungano nuovamente i prompt.
+
+>[!NOTE]
+>
+>Per i clienti a pagamento (con tecnologia Semrush), i tag personalizzati sono generalmente disponibili e rappresentano l’approccio consigliato per organizzare e raggruppare i prompt, sostituire le categorie e le sottocategorie legacy. Per ulteriori dettagli, vedere [Gestione tag personalizzati](/help/dashboards/brands-management.md#manage-custom-tags).
 
 Di seguito trovi una panoramica dei tipi di approcci possibili e quando scegliere un particolare approccio:
 
@@ -225,7 +239,8 @@ Grazie all’opzione di tracciamento di altri brand, puoi scoprire con quale fre
 
 ## Ulteriori informazioni
 
-* In [Gestione dei marchi](/help/dashboards/customer-configuration.md) puoi configurare le categorie e altri brand di cui tenere traccia.
-* In [Libreria dei prompt](/help/dashboards/customer-configuration.md) puoi configurare i tuoi argomenti e prompt.
+* In [Gestione dei marchi](/help/dashboards/brands-management.md) puoi configurare le categorie e altri brand di cui tenere traccia.
+* [Gestire i tag personalizzati](/help/dashboards/brands-management.md#manage-custom-tags) descrive come i clienti a pagamento creano e assegnano tag personalizzati per organizzare e raggruppare le richieste.
+* In [Gestione prompt](/help/dashboards/prompt-management.md) è possibile configurare argomenti e prompt.
 * [Best practice di Adobe Brand Visibility](/help/tutorials/best-practices.md) descrive le best practice per l’ottimizzazione LLM
 
