@@ -52,7 +52,7 @@ Questo video spiega perché i bot e gli agenti di intelligenza artificiale non p
 
 Questo video ti aiuta a capire quali dati Adobe Brand Visibility raccoglie dai registri CDN (e quali no) e ti guida attraverso la configurazione dell’inoltro dei registri CDN in modo da poter abilitare le informazioni sul traffico AI mantenendo il controllo dei dati.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510623/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3510641/?captions=ita&learn=on){transcript=true}
 
 ## Inoltro del registro CDN {#cdn-setup}
 
